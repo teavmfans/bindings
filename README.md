@@ -13,7 +13,17 @@ Java bindings for [TeaVM](https://teavm.org), generated from each library's own 
 
 ## Use
 
-Snapshots are on Maven Central's snapshot repository; there is no release yet.
+The Cloudflare binding is on Maven Central:
+
+```xml
+<dependency>
+    <groupId>io.github.teavmfans</groupId>
+    <artifactId>teavmfans-ts-cloudflare_workers_types</artifactId>
+    <version>5.20261007.1-1</version>
+</dependency>
+```
+
+The ProseMirror bindings are snapshots for now, so Maven needs Central's snapshot repository:
 
 ```xml
 <repositories>

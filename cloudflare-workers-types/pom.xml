@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.teavmfans</groupId>
     <artifactId>teavmfans-ts-cloudflare_workers_types</artifactId>
-    <version>5.20261007.1-1-SNAPSHOT</version>
+    <version>5.20261007.1-1</version>
     <name>teavmfans-ts-cloudflare_workers_types</name>
     <description>TeaVM bindings for the npm package @cloudflare/workers-types, generated from its TypeScript declarations</description>
     <url>https://github.com/teavmfans/bindings</url>
@@ -41,9 +41,13 @@
         <ts2jso.patch.sha256>5f47702e3fba1a92c8299a80901c69c1d7a7f2bc4a17072d4d8254e329ed3fbe</ts2jso.patch.sha256>
     </properties>
     <dependencies>
-        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.2-SNAPSHOT</version></dependency>
+        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.2</version></dependency>
     </dependencies>
     <build>
+        <resources>
+            <resource><directory>src/main/resources</directory></resource>
+            <resource><directory>target/generated-resources/ts2jso</directory></resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>

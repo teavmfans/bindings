@@ -42,11 +42,15 @@
         <ts2jso.patch.sha256>d3584d9e57ca923b04efb27f4adb20ca5fe64c00b3d836c4e38f95d0ae2784a5</ts2jso.patch.sha256>
     </properties>
     <dependencies>
-        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.2-SNAPSHOT</version></dependency>
+        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.2</version></dependency>
         <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts-prosemirror_model</artifactId><version>1.25.13-1-SNAPSHOT</version></dependency>
         <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts-prosemirror_transform</artifactId><version>1.13.0-1-SNAPSHOT</version></dependency>
     </dependencies>
     <build>
+        <resources>
+            <resource><directory>src/main/resources</directory></resource>
+            <resource><directory>target/generated-resources/ts2jso</directory></resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
