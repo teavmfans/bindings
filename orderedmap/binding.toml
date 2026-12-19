@@ -1,0 +1,14 @@
+# The TypeScript declarations of orderedmap as TeaVM bindings.
+npm = "orderedmap"
+version = "2.1.1"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.orderedmap"
+artifact = "teavmfans-ts-orderedmap"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+allowed = []
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"

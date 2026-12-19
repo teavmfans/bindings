@@ -1,0 +1,3 @@
+# Written by ts2jso learn: declared in TypeScript, but not there in bun 1.5.0.
+# A class listed here gets no constructor and no instanceof; a method or function is left out.
+

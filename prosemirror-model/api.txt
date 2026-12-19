@@ -1,0 +1,643 @@
+teavmfans.ts.prosemirror_model.AttributeSpec interface
+teavmfans.ts.prosemirror_model.AttributeSpec.default_(): JSObject
+teavmfans.ts.prosemirror_model.AttributeSpec.default_(JSObject): AttributeSpec
+teavmfans.ts.prosemirror_model.AttributeSpec.validate(): AttributeSpecValidateOrString
+teavmfans.ts.prosemirror_model.AttributeSpec.validate(AttributeSpecValidate): AttributeSpec
+teavmfans.ts.prosemirror_model.AttributeSpec.validate(String): AttributeSpec
+teavmfans.ts.prosemirror_model.AttributeSpecValidate functor
+teavmfans.ts.prosemirror_model.AttributeSpecValidate.call(JSObject): void
+teavmfans.ts.prosemirror_model.AttributeSpecValidate.js(AttributeSpecValidate): JSFunction static
+teavmfans.ts.prosemirror_model.AttributeSpecValidateOrString union
+teavmfans.ts.prosemirror_model.AttributeSpecValidateOrString.OfAttributeSpecValidate(AttributeSpecValidate)
+teavmfans.ts.prosemirror_model.AttributeSpecValidateOrString.Str(String)
+teavmfans.ts.prosemirror_model.BooleanOrString union
+teavmfans.ts.prosemirror_model.BooleanOrString.Bool(boolean)
+teavmfans.ts.prosemirror_model.BooleanOrString.Str(String)
+teavmfans.ts.prosemirror_model.ContentMatch class
+teavmfans.ts.prosemirror_model.ContentMatch()
+teavmfans.ts.prosemirror_model.ContentMatch.defaultType(): NodeType
+teavmfans.ts.prosemirror_model.ContentMatch.edge(int): MatchEdge
+teavmfans.ts.prosemirror_model.ContentMatch.edgeCount(): int
+teavmfans.ts.prosemirror_model.ContentMatch.fillBefore(Fragment): Fragment
+teavmfans.ts.prosemirror_model.ContentMatch.fillBefore(Fragment, boolean): Fragment
+teavmfans.ts.prosemirror_model.ContentMatch.fillBefore(Fragment, boolean, int): Fragment
+teavmfans.ts.prosemirror_model.ContentMatch.findWrapping(NodeType): JSArrayReader<NodeType>
+teavmfans.ts.prosemirror_model.ContentMatch.matchFragment(Fragment): ContentMatch
+teavmfans.ts.prosemirror_model.ContentMatch.matchFragment(Fragment, int): ContentMatch
+teavmfans.ts.prosemirror_model.ContentMatch.matchFragment(Fragment, int, int): ContentMatch
+teavmfans.ts.prosemirror_model.ContentMatch.matchType(NodeType): ContentMatch
+teavmfans.ts.prosemirror_model.ContentMatch.validEnd(): boolean
+teavmfans.ts.prosemirror_model.DOMOutputSpec union
+teavmfans.ts.prosemirror_model.DOMOutputSpec.OfArray(JSArray<JSObject>)
+teavmfans.ts.prosemirror_model.DOMOutputSpec.OfDOMOutputSpecDom(DOMOutputSpecDom)
+teavmfans.ts.prosemirror_model.DOMOutputSpec.OfElement(Element)
+teavmfans.ts.prosemirror_model.DOMOutputSpecDom interface
+teavmfans.ts.prosemirror_model.DOMOutputSpecDom.contentDOM(): Element
+teavmfans.ts.prosemirror_model.DOMOutputSpecDom.contentDOM(Element): DOMOutputSpecDom
+teavmfans.ts.prosemirror_model.DOMOutputSpecDom.dom(): Element
+teavmfans.ts.prosemirror_model.DOMOutputSpecDom.dom(Element): DOMOutputSpecDom
+teavmfans.ts.prosemirror_model.DOMParser class
+teavmfans.ts.prosemirror_model.DOMParser(Schema, JSArrayReader<?>)
+teavmfans.ts.prosemirror_model.DOMParser.fromSchema(Schema): DOMParser static
+teavmfans.ts.prosemirror_model.DOMParser.parse(Node): Node
+teavmfans.ts.prosemirror_model.DOMParser.parse(Node, ParseOptions): Node
+teavmfans.ts.prosemirror_model.DOMParser.parseSlice(Node): Slice
+teavmfans.ts.prosemirror_model.DOMParser.parseSlice(Node, ParseOptions): Slice
+teavmfans.ts.prosemirror_model.DOMParser.rules(): JSArrayReader<JSObject>
+teavmfans.ts.prosemirror_model.DOMParser.schema(): Schema
+teavmfans.ts.prosemirror_model.DOMSerializer class
+teavmfans.ts.prosemirror_model.DOMSerializer(JSRecord<JSFunction>, JSRecord<JSFunction>)
+teavmfans.ts.prosemirror_model.DOMSerializer.fromSchema(Schema): DOMSerializer static
+teavmfans.ts.prosemirror_model.DOMSerializer.marks(): JSRecord<JSFunction>
+teavmfans.ts.prosemirror_model.DOMSerializer.marksFromSchema(Schema): JSRecord<JSFunction> static
+teavmfans.ts.prosemirror_model.DOMSerializer.nodes(): JSRecord<JSFunction>
+teavmfans.ts.prosemirror_model.DOMSerializer.nodesFromSchema(Schema): JSRecord<JSFunction> static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, DOMOutputSpecDom): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, DOMOutputSpecDom, String): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, Element): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, Element, String): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, JSArray<?>): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.renderSpec(Document, JSArray<?>, String): DOMSerializerRenderSpec static
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeFragment(Fragment): DocumentFragmentOrHTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions): DocumentFragmentOrHTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions, DocumentFragment): DocumentFragmentOrHTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions, HTMLElement): DocumentFragmentOrHTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeNode(Node): HTMLElementOrText
+teavmfans.ts.prosemirror_model.DOMSerializer.serializeNode(Node, DOMSerializerSerializeNodeOptions): HTMLElementOrText
+teavmfans.ts.prosemirror_model.DOMSerializerMarks functor
+teavmfans.ts.prosemirror_model.DOMSerializerMarks.call(Mark, boolean): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerMarks.js(DOMSerializerMarks): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerMarksFromSchema functor
+teavmfans.ts.prosemirror_model.DOMSerializerMarksFromSchema.call(Mark, boolean): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerMarksFromSchema.js(DOMSerializerMarksFromSchema): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerNewMarks functor
+teavmfans.ts.prosemirror_model.DOMSerializerNewMarks.call(Mark, boolean): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerNewMarks.js(DOMSerializerNewMarks): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerNewNodes functor
+teavmfans.ts.prosemirror_model.DOMSerializerNewNodes.call(Node): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerNewNodes.js(DOMSerializerNewNodes): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerNodes functor
+teavmfans.ts.prosemirror_model.DOMSerializerNodes.call(Node): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerNodes.js(DOMSerializerNodes): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerNodesFromSchema functor
+teavmfans.ts.prosemirror_model.DOMSerializerNodesFromSchema.call(Node): JSObject
+teavmfans.ts.prosemirror_model.DOMSerializerNodesFromSchema.js(DOMSerializerNodesFromSchema): JSFunction static
+teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec interface
+teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec.contentDOM(): HTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec.contentDOM(HTMLElement): DOMSerializerRenderSpec
+teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec.dom(): HTMLElement
+teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec.dom(HTMLElement): DOMSerializerRenderSpec
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeFragmentOptions interface
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeFragmentOptions.document(): Document
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeFragmentOptions.document(Document): DOMSerializerSerializeFragmentOptions
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeNodeOptions interface
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeNodeOptions.document(): Document
+teavmfans.ts.prosemirror_model.DOMSerializerSerializeNodeOptions.document(Document): DOMSerializerSerializeNodeOptions
+teavmfans.ts.prosemirror_model.DocumentFragmentOrHTMLElement union
+teavmfans.ts.prosemirror_model.DocumentFragmentOrHTMLElement.OfDocumentFragment(DocumentFragment)
+teavmfans.ts.prosemirror_model.DocumentFragmentOrHTMLElement.OfHTMLElement(HTMLElement)
+teavmfans.ts.prosemirror_model.Fragment class
+teavmfans.ts.prosemirror_model.Fragment()
+teavmfans.ts.prosemirror_model.Fragment.addToEnd(Node): Fragment
+teavmfans.ts.prosemirror_model.Fragment.addToStart(Node): Fragment
+teavmfans.ts.prosemirror_model.Fragment.append(Fragment): Fragment
+teavmfans.ts.prosemirror_model.Fragment.child(int): Node
+teavmfans.ts.prosemirror_model.Fragment.childCount(): int
+teavmfans.ts.prosemirror_model.Fragment.content(): JSArrayReader<Node>
+teavmfans.ts.prosemirror_model.Fragment.cut(int): Fragment
+teavmfans.ts.prosemirror_model.Fragment.cut(int, int): Fragment
+teavmfans.ts.prosemirror_model.Fragment.descendants(FragmentDescendantsF): void
+teavmfans.ts.prosemirror_model.Fragment.empty(): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.eq(Fragment): boolean
+teavmfans.ts.prosemirror_model.Fragment.findDiffEnd(Fragment): FragmentFindDiffEnd
+teavmfans.ts.prosemirror_model.Fragment.findDiffEnd(Fragment, int): FragmentFindDiffEnd
+teavmfans.ts.prosemirror_model.Fragment.findDiffEnd(Fragment, int, int): FragmentFindDiffEnd
+teavmfans.ts.prosemirror_model.Fragment.findDiffStart(Fragment): Integer
+teavmfans.ts.prosemirror_model.Fragment.findDiffStart(Fragment, int): Integer
+teavmfans.ts.prosemirror_model.Fragment.firstChild(): Node
+teavmfans.ts.prosemirror_model.Fragment.forEach(FragmentForEachF): void
+teavmfans.ts.prosemirror_model.Fragment.from(): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.from(Fragment): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.from(JSArrayReader<Node>): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.from(Node): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.fromArray(JSArrayReader<Node>): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.fromJSON(Schema, JSObject): Fragment static
+teavmfans.ts.prosemirror_model.Fragment.lastChild(): Node
+teavmfans.ts.prosemirror_model.Fragment.maybeChild(int): Node
+teavmfans.ts.prosemirror_model.Fragment.nodesBetween(int, int, FragmentNodesBetweenF): void
+teavmfans.ts.prosemirror_model.Fragment.nodesBetween(int, int, FragmentNodesBetweenF, int): void
+teavmfans.ts.prosemirror_model.Fragment.nodesBetween(int, int, FragmentNodesBetweenF, int, Node): void
+teavmfans.ts.prosemirror_model.Fragment.replaceChild(int, Node): Fragment
+teavmfans.ts.prosemirror_model.Fragment.size(): int
+teavmfans.ts.prosemirror_model.Fragment.textBetween(int, int): String
+teavmfans.ts.prosemirror_model.Fragment.textBetween(int, int, String): String
+teavmfans.ts.prosemirror_model.Fragment.textBetween(int, int, String, FragmentTextBetweenLeafText): String
+teavmfans.ts.prosemirror_model.Fragment.textBetween(int, int, String, String): String
+teavmfans.ts.prosemirror_model.Fragment.toJSON(): JSObject
+teavmfans.ts.prosemirror_model.FragmentDescendantsF functor
+teavmfans.ts.prosemirror_model.FragmentDescendantsF.call(Node, int, Node, int): boolean
+teavmfans.ts.prosemirror_model.FragmentDescendantsF.js(FragmentDescendantsF): JSFunction static
+teavmfans.ts.prosemirror_model.FragmentFindDiffEnd interface
+teavmfans.ts.prosemirror_model.FragmentFindDiffEnd.a(): int
+teavmfans.ts.prosemirror_model.FragmentFindDiffEnd.a(int): FragmentFindDiffEnd
+teavmfans.ts.prosemirror_model.FragmentFindDiffEnd.b(): int
+teavmfans.ts.prosemirror_model.FragmentFindDiffEnd.b(int): FragmentFindDiffEnd
+teavmfans.ts.prosemirror_model.FragmentForEachF functor
+teavmfans.ts.prosemirror_model.FragmentForEachF.call(Node, int, int): void
+teavmfans.ts.prosemirror_model.FragmentForEachF.js(FragmentForEachF): JSFunction static
+teavmfans.ts.prosemirror_model.FragmentNodesBetweenF functor
+teavmfans.ts.prosemirror_model.FragmentNodesBetweenF.call(Node, int, Node, int): boolean
+teavmfans.ts.prosemirror_model.FragmentNodesBetweenF.js(FragmentNodesBetweenF): JSFunction static
+teavmfans.ts.prosemirror_model.FragmentTextBetweenLeafText functor
+teavmfans.ts.prosemirror_model.FragmentTextBetweenLeafText.call(Node): String
+teavmfans.ts.prosemirror_model.FragmentTextBetweenLeafText.js(FragmentTextBetweenLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.Functions statics
+teavmfans.ts.prosemirror_model.Functions.of(AttributeSpecValidate): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerMarks): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerMarksFromSchema): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerNewMarks): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerNewNodes): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerNodes): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(DOMSerializerNodesFromSchema): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(FragmentDescendantsF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(FragmentForEachF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(FragmentNodesBetweenF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(FragmentTextBetweenLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(MarkSpecToDOM): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeDescendantsF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeForEachF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeNodesBetweenF): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeSpecLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeSpecToDOM): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeSpecToDebugString): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(NodeTextBetweenLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(ResolvedPosBlockRangePred): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(StyleParseRuleClearMark): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(StyleParseRuleGetAttrs): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(TagParseRuleContentElement): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(TagParseRuleGetAttrs): JSFunction static
+teavmfans.ts.prosemirror_model.Functions.of(TagParseRuleGetContent): JSFunction static
+teavmfans.ts.prosemirror_model.GenericParseRule interface
+teavmfans.ts.prosemirror_model.GenericParseRule.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.GenericParseRule.attrs(JSRecord<?>): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.closeParent(): Boolean
+teavmfans.ts.prosemirror_model.GenericParseRule.closeParent(boolean): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.consuming(): Boolean
+teavmfans.ts.prosemirror_model.GenericParseRule.consuming(boolean): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.context(): String
+teavmfans.ts.prosemirror_model.GenericParseRule.context(String): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.ignore(): Boolean
+teavmfans.ts.prosemirror_model.GenericParseRule.ignore(boolean): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.mark(): String
+teavmfans.ts.prosemirror_model.GenericParseRule.mark(String): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.priority(): Integer
+teavmfans.ts.prosemirror_model.GenericParseRule.priority(int): GenericParseRule
+teavmfans.ts.prosemirror_model.GenericParseRule.skip(): Boolean
+teavmfans.ts.prosemirror_model.GenericParseRule.skip(boolean): GenericParseRule
+teavmfans.ts.prosemirror_model.HTMLElementOrStringOrTagParseRuleContentElement union
+teavmfans.ts.prosemirror_model.HTMLElementOrStringOrTagParseRuleContentElement.OfHTMLElement(HTMLElement)
+teavmfans.ts.prosemirror_model.HTMLElementOrStringOrTagParseRuleContentElement.OfTagParseRuleContentElement(TagParseRuleContentElement)
+teavmfans.ts.prosemirror_model.HTMLElementOrStringOrTagParseRuleContentElement.Str(String)
+teavmfans.ts.prosemirror_model.HTMLElementOrText union
+teavmfans.ts.prosemirror_model.HTMLElementOrText.OfHTMLElement(HTMLElement)
+teavmfans.ts.prosemirror_model.HTMLElementOrText.OfText(Text)
+teavmfans.ts.prosemirror_model.Mark class
+teavmfans.ts.prosemirror_model.Mark()
+teavmfans.ts.prosemirror_model.Mark.addToSet(JSArrayReader<Mark>): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.Mark.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.Mark.eq(Mark): boolean
+teavmfans.ts.prosemirror_model.Mark.fromJSON(Schema, JSObject): Mark static
+teavmfans.ts.prosemirror_model.Mark.isInSet(JSArrayReader<Mark>): boolean
+teavmfans.ts.prosemirror_model.Mark.none(): JSArrayReader<Mark> static
+teavmfans.ts.prosemirror_model.Mark.removeFromSet(JSArrayReader<Mark>): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.Mark.sameSet(JSArrayReader<Mark>, JSArrayReader<Mark>): boolean static
+teavmfans.ts.prosemirror_model.Mark.setFrom(): JSArrayReader<Mark> static
+teavmfans.ts.prosemirror_model.Mark.setFrom(JSArrayReader<Mark>): JSArrayReader<Mark> static
+teavmfans.ts.prosemirror_model.Mark.setFrom(Mark): JSArrayReader<Mark> static
+teavmfans.ts.prosemirror_model.Mark.toJSON(): JSObject
+teavmfans.ts.prosemirror_model.Mark.type(): MarkType
+teavmfans.ts.prosemirror_model.MarkSpec interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.MarkSpec.attrs(): JSRecord<AttributeSpec>
+teavmfans.ts.prosemirror_model.MarkSpec.attrs(JSRecord<AttributeSpec>): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.code(): Boolean
+teavmfans.ts.prosemirror_model.MarkSpec.code(boolean): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.excludes(): String
+teavmfans.ts.prosemirror_model.MarkSpec.excludes(String): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.group(): String
+teavmfans.ts.prosemirror_model.MarkSpec.group(String): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.inclusive(): Boolean
+teavmfans.ts.prosemirror_model.MarkSpec.inclusive(boolean): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.parseDOM(): JSArrayReader<JSObject>
+teavmfans.ts.prosemirror_model.MarkSpec.parseDOM(JSArrayReader<?>): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.spanning(): Boolean
+teavmfans.ts.prosemirror_model.MarkSpec.spanning(boolean): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpec.toDOM(): MarkSpecToDOM
+teavmfans.ts.prosemirror_model.MarkSpec.toDOM(MarkSpecToDOM): MarkSpec
+teavmfans.ts.prosemirror_model.MarkSpecOrderedMapOrMarkSpecRecord union
+teavmfans.ts.prosemirror_model.MarkSpecOrderedMapOrMarkSpecRecord.OfMarkSpecOrderedMap(OrderedMap<MarkSpec>)
+teavmfans.ts.prosemirror_model.MarkSpecOrderedMapOrMarkSpecRecord.OfMarkSpecRecord(JSRecord<MarkSpec>)
+teavmfans.ts.prosemirror_model.MarkSpecToDOM functor
+teavmfans.ts.prosemirror_model.MarkSpecToDOM.call(Mark, boolean): JSObject
+teavmfans.ts.prosemirror_model.MarkSpecToDOM.js(MarkSpecToDOM): JSFunction static
+teavmfans.ts.prosemirror_model.MarkType class
+teavmfans.ts.prosemirror_model.MarkType()
+teavmfans.ts.prosemirror_model.MarkType.create(): Mark
+teavmfans.ts.prosemirror_model.MarkType.create(JSRecord<?>): Mark
+teavmfans.ts.prosemirror_model.MarkType.excludes(MarkType): boolean
+teavmfans.ts.prosemirror_model.MarkType.isInSet(JSArrayReader<Mark>): Mark
+teavmfans.ts.prosemirror_model.MarkType.name(): String
+teavmfans.ts.prosemirror_model.MarkType.removeFromSet(JSArrayReader<Mark>): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.MarkType.schema(): Schema
+teavmfans.ts.prosemirror_model.MarkType.spec(): MarkSpec
+teavmfans.ts.prosemirror_model.MatchEdge interface
+teavmfans.ts.prosemirror_model.MatchEdge.next(): ContentMatch
+teavmfans.ts.prosemirror_model.MatchEdge.next(ContentMatch): MatchEdge
+teavmfans.ts.prosemirror_model.MatchEdge.type(): NodeType
+teavmfans.ts.prosemirror_model.MatchEdge.type(NodeType): MatchEdge
+teavmfans.ts.prosemirror_model.Node class
+teavmfans.ts.prosemirror_model.Node()
+teavmfans.ts.prosemirror_model.Node.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.Node.canAppend(Node): boolean
+teavmfans.ts.prosemirror_model.Node.canReplace(int, int): boolean
+teavmfans.ts.prosemirror_model.Node.canReplace(int, int, Fragment): boolean
+teavmfans.ts.prosemirror_model.Node.canReplace(int, int, Fragment, int): boolean
+teavmfans.ts.prosemirror_model.Node.canReplace(int, int, Fragment, int, int): boolean
+teavmfans.ts.prosemirror_model.Node.canReplaceWith(int, int, NodeType): boolean
+teavmfans.ts.prosemirror_model.Node.canReplaceWith(int, int, NodeType, JSArrayReader<Mark>): boolean
+teavmfans.ts.prosemirror_model.Node.check(): void
+teavmfans.ts.prosemirror_model.Node.child(int): Node
+teavmfans.ts.prosemirror_model.Node.childAfter(int): NodeChildAfter
+teavmfans.ts.prosemirror_model.Node.childBefore(int): NodeChildBefore
+teavmfans.ts.prosemirror_model.Node.childCount(): int
+teavmfans.ts.prosemirror_model.Node.children(): JSArrayReader<Node>
+teavmfans.ts.prosemirror_model.Node.content(): Fragment
+teavmfans.ts.prosemirror_model.Node.contentMatchAt(int): ContentMatch
+teavmfans.ts.prosemirror_model.Node.copy(): Node
+teavmfans.ts.prosemirror_model.Node.copy(Fragment): Node
+teavmfans.ts.prosemirror_model.Node.cut(int): Node
+teavmfans.ts.prosemirror_model.Node.cut(int, int): Node
+teavmfans.ts.prosemirror_model.Node.descendants(NodeDescendantsF): void
+teavmfans.ts.prosemirror_model.Node.eq(Node): boolean
+teavmfans.ts.prosemirror_model.Node.firstChild(): Node
+teavmfans.ts.prosemirror_model.Node.forEach(NodeForEachF): void
+teavmfans.ts.prosemirror_model.Node.fromJSON(Schema, JSObject): Node static
+teavmfans.ts.prosemirror_model.Node.hasMarkup(NodeType): boolean
+teavmfans.ts.prosemirror_model.Node.hasMarkup(NodeType, JSRecord<?>): boolean
+teavmfans.ts.prosemirror_model.Node.hasMarkup(NodeType, JSRecord<?>, JSArrayReader<Mark>): boolean
+teavmfans.ts.prosemirror_model.Node.inlineContent(): boolean
+teavmfans.ts.prosemirror_model.Node.isAtom(): boolean
+teavmfans.ts.prosemirror_model.Node.isBlock(): boolean
+teavmfans.ts.prosemirror_model.Node.isInline(): boolean
+teavmfans.ts.prosemirror_model.Node.isLeaf(): boolean
+teavmfans.ts.prosemirror_model.Node.isText(): boolean
+teavmfans.ts.prosemirror_model.Node.isTextblock(): boolean
+teavmfans.ts.prosemirror_model.Node.lastChild(): Node
+teavmfans.ts.prosemirror_model.Node.mark(JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Node.marks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.Node.maybeChild(int): Node
+teavmfans.ts.prosemirror_model.Node.nodeAt(int): Node
+teavmfans.ts.prosemirror_model.Node.nodeSize(): int
+teavmfans.ts.prosemirror_model.Node.nodesBetween(int, int, NodeNodesBetweenF): void
+teavmfans.ts.prosemirror_model.Node.nodesBetween(int, int, NodeNodesBetweenF, int): void
+teavmfans.ts.prosemirror_model.Node.rangeHasMark(int, int, Mark): boolean
+teavmfans.ts.prosemirror_model.Node.rangeHasMark(int, int, MarkType): boolean
+teavmfans.ts.prosemirror_model.Node.replace(int, int, Slice): Node
+teavmfans.ts.prosemirror_model.Node.resolve(int): ResolvedPos
+teavmfans.ts.prosemirror_model.Node.sameMarkup(Node): boolean
+teavmfans.ts.prosemirror_model.Node.slice(int): Slice
+teavmfans.ts.prosemirror_model.Node.slice(int, int): Slice
+teavmfans.ts.prosemirror_model.Node.slice(int, int, boolean): Slice
+teavmfans.ts.prosemirror_model.Node.text(): String
+teavmfans.ts.prosemirror_model.Node.textBetween(int, int): String
+teavmfans.ts.prosemirror_model.Node.textBetween(int, int, String): String
+teavmfans.ts.prosemirror_model.Node.textBetween(int, int, String, NodeTextBetweenLeafText): String
+teavmfans.ts.prosemirror_model.Node.textBetween(int, int, String, String): String
+teavmfans.ts.prosemirror_model.Node.textContent(): String
+teavmfans.ts.prosemirror_model.Node.toJSON(): JSObject
+teavmfans.ts.prosemirror_model.Node.type(): NodeType
+teavmfans.ts.prosemirror_model.NodeChildAfter interface
+teavmfans.ts.prosemirror_model.NodeChildAfter.index(): int
+teavmfans.ts.prosemirror_model.NodeChildAfter.index(int): NodeChildAfter
+teavmfans.ts.prosemirror_model.NodeChildAfter.node(): Node
+teavmfans.ts.prosemirror_model.NodeChildAfter.node(Node): NodeChildAfter
+teavmfans.ts.prosemirror_model.NodeChildAfter.offset(): int
+teavmfans.ts.prosemirror_model.NodeChildAfter.offset(int): NodeChildAfter
+teavmfans.ts.prosemirror_model.NodeChildBefore interface
+teavmfans.ts.prosemirror_model.NodeChildBefore.index(): int
+teavmfans.ts.prosemirror_model.NodeChildBefore.index(int): NodeChildBefore
+teavmfans.ts.prosemirror_model.NodeChildBefore.node(): Node
+teavmfans.ts.prosemirror_model.NodeChildBefore.node(Node): NodeChildBefore
+teavmfans.ts.prosemirror_model.NodeChildBefore.offset(): int
+teavmfans.ts.prosemirror_model.NodeChildBefore.offset(int): NodeChildBefore
+teavmfans.ts.prosemirror_model.NodeDescendantsF functor
+teavmfans.ts.prosemirror_model.NodeDescendantsF.call(Node, int, Node, int): boolean
+teavmfans.ts.prosemirror_model.NodeDescendantsF.js(NodeDescendantsF): JSFunction static
+teavmfans.ts.prosemirror_model.NodeForEachF functor
+teavmfans.ts.prosemirror_model.NodeForEachF.call(Node, int, int): void
+teavmfans.ts.prosemirror_model.NodeForEachF.js(NodeForEachF): JSFunction static
+teavmfans.ts.prosemirror_model.NodeNodesBetweenF functor
+teavmfans.ts.prosemirror_model.NodeNodesBetweenF.call(Node, int, Node, int): boolean
+teavmfans.ts.prosemirror_model.NodeNodesBetweenF.js(NodeNodesBetweenF): JSFunction static
+teavmfans.ts.prosemirror_model.NodeRange class
+teavmfans.ts.prosemirror_model.NodeRange(ResolvedPos, ResolvedPos, int)
+teavmfans.ts.prosemirror_model.NodeRange.$from(): ResolvedPos
+teavmfans.ts.prosemirror_model.NodeRange.$to(): ResolvedPos
+teavmfans.ts.prosemirror_model.NodeRange.depth(): int
+teavmfans.ts.prosemirror_model.NodeRange.end(): int
+teavmfans.ts.prosemirror_model.NodeRange.endIndex(): int
+teavmfans.ts.prosemirror_model.NodeRange.parent(): Node
+teavmfans.ts.prosemirror_model.NodeRange.start(): int
+teavmfans.ts.prosemirror_model.NodeRange.startIndex(): int
+teavmfans.ts.prosemirror_model.NodeSpec interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.NodeSpec.atom(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.atom(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.attrs(): JSRecord<AttributeSpec>
+teavmfans.ts.prosemirror_model.NodeSpec.attrs(JSRecord<AttributeSpec>): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.code(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.code(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.content(): String
+teavmfans.ts.prosemirror_model.NodeSpec.content(String): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.defining(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.defining(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.definingAsContext(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.definingAsContext(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.definingForContent(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.definingForContent(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.draggable(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.draggable(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.group(): String
+teavmfans.ts.prosemirror_model.NodeSpec.group(String): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.inline(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.inline(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.isolating(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.isolating(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.leafText(): NodeSpecLeafText
+teavmfans.ts.prosemirror_model.NodeSpec.leafText(NodeSpecLeafText): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.linebreakReplacement(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.linebreakReplacement(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.marks(): String
+teavmfans.ts.prosemirror_model.NodeSpec.marks(String): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.parseDOM(): JSArrayReader<TagParseRule>
+teavmfans.ts.prosemirror_model.NodeSpec.parseDOM(JSArrayReader<TagParseRule>): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.selectable(): Boolean
+teavmfans.ts.prosemirror_model.NodeSpec.selectable(boolean): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.toDOM(): NodeSpecToDOM
+teavmfans.ts.prosemirror_model.NodeSpec.toDOM(NodeSpecToDOM): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.toDebugString(): NodeSpecToDebugString
+teavmfans.ts.prosemirror_model.NodeSpec.toDebugString(NodeSpecToDebugString): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpec.whitespace(): String
+teavmfans.ts.prosemirror_model.NodeSpec.whitespace(String): NodeSpec
+teavmfans.ts.prosemirror_model.NodeSpecLeafText functor
+teavmfans.ts.prosemirror_model.NodeSpecLeafText.call(Node): String
+teavmfans.ts.prosemirror_model.NodeSpecLeafText.js(NodeSpecLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.NodeSpecOrderedMapOrNodeSpecRecord union
+teavmfans.ts.prosemirror_model.NodeSpecOrderedMapOrNodeSpecRecord.OfNodeSpecOrderedMap(OrderedMap<NodeSpec>)
+teavmfans.ts.prosemirror_model.NodeSpecOrderedMapOrNodeSpecRecord.OfNodeSpecRecord(JSRecord<NodeSpec>)
+teavmfans.ts.prosemirror_model.NodeSpecToDOM functor
+teavmfans.ts.prosemirror_model.NodeSpecToDOM.call(Node): JSObject
+teavmfans.ts.prosemirror_model.NodeSpecToDOM.js(NodeSpecToDOM): JSFunction static
+teavmfans.ts.prosemirror_model.NodeSpecToDebugString functor
+teavmfans.ts.prosemirror_model.NodeSpecToDebugString.call(Node): String
+teavmfans.ts.prosemirror_model.NodeSpecToDebugString.js(NodeSpecToDebugString): JSFunction static
+teavmfans.ts.prosemirror_model.NodeTextBetweenLeafText functor
+teavmfans.ts.prosemirror_model.NodeTextBetweenLeafText.call(Node): String
+teavmfans.ts.prosemirror_model.NodeTextBetweenLeafText.js(NodeTextBetweenLeafText): JSFunction static
+teavmfans.ts.prosemirror_model.NodeType class
+teavmfans.ts.prosemirror_model.NodeType()
+teavmfans.ts.prosemirror_model.NodeType.allowedMarks(JSArrayReader<Mark>): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.NodeType.allowsMarkType(MarkType): boolean
+teavmfans.ts.prosemirror_model.NodeType.allowsMarks(JSArrayReader<Mark>): boolean
+teavmfans.ts.prosemirror_model.NodeType.compatibleContent(NodeType): boolean
+teavmfans.ts.prosemirror_model.NodeType.contentMatch(): ContentMatch
+teavmfans.ts.prosemirror_model.NodeType.contentMatch(ContentMatch): void
+teavmfans.ts.prosemirror_model.NodeType.create(): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, Fragment): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, JSArrayReader<Node>): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, Node): Node
+teavmfans.ts.prosemirror_model.NodeType.create(JSRecord<?>, Node, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, Fragment): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, JSArrayReader<Node>): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, Node): Node
+teavmfans.ts.prosemirror_model.NodeType.createAndFill(JSRecord<?>, Node, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, Fragment): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, JSArrayReader<Node>): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, Node): Node
+teavmfans.ts.prosemirror_model.NodeType.createChecked(JSRecord<?>, Node, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.NodeType.hasRequiredAttrs(): boolean
+teavmfans.ts.prosemirror_model.NodeType.inlineContent(): boolean
+teavmfans.ts.prosemirror_model.NodeType.inlineContent(boolean): void
+teavmfans.ts.prosemirror_model.NodeType.isAtom(): boolean
+teavmfans.ts.prosemirror_model.NodeType.isBlock(): boolean
+teavmfans.ts.prosemirror_model.NodeType.isBlock(boolean): void
+teavmfans.ts.prosemirror_model.NodeType.isInGroup(String): boolean
+teavmfans.ts.prosemirror_model.NodeType.isInline(): boolean
+teavmfans.ts.prosemirror_model.NodeType.isLeaf(): boolean
+teavmfans.ts.prosemirror_model.NodeType.isText(): boolean
+teavmfans.ts.prosemirror_model.NodeType.isText(boolean): void
+teavmfans.ts.prosemirror_model.NodeType.isTextblock(): boolean
+teavmfans.ts.prosemirror_model.NodeType.markSet(): JSArrayReader<MarkType>
+teavmfans.ts.prosemirror_model.NodeType.markSet(JSArrayReader<MarkType>): void
+teavmfans.ts.prosemirror_model.NodeType.name(): String
+teavmfans.ts.prosemirror_model.NodeType.schema(): Schema
+teavmfans.ts.prosemirror_model.NodeType.spec(): NodeSpec
+teavmfans.ts.prosemirror_model.NodeType.validContent(Fragment): boolean
+teavmfans.ts.prosemirror_model.NodeType.whitespace(): String
+teavmfans.ts.prosemirror_model.ParseOptions interface
+teavmfans.ts.prosemirror_model.ParseOptions.context(): ResolvedPos
+teavmfans.ts.prosemirror_model.ParseOptions.context(ResolvedPos): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.findPositions(): JSArray<ParseOptionsFindPositions>
+teavmfans.ts.prosemirror_model.ParseOptions.findPositions(JSArray<ParseOptionsFindPositions>): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.from(): Integer
+teavmfans.ts.prosemirror_model.ParseOptions.from(int): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.preserveWhitespace(): BooleanOrString
+teavmfans.ts.prosemirror_model.ParseOptions.preserveWhitespace(String): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.preserveWhitespace(boolean): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.to(): Integer
+teavmfans.ts.prosemirror_model.ParseOptions.to(int): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.topMatch(): ContentMatch
+teavmfans.ts.prosemirror_model.ParseOptions.topMatch(ContentMatch): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptions.topNode(): Node
+teavmfans.ts.prosemirror_model.ParseOptions.topNode(Node): ParseOptions
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions interface
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.node(): Node
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.node(Node): ParseOptionsFindPositions
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.offset(): int
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.offset(int): ParseOptionsFindPositions
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.pos(): Integer
+teavmfans.ts.prosemirror_model.ParseOptionsFindPositions.pos(int): ParseOptionsFindPositions
+teavmfans.ts.prosemirror_model.ReplaceError class : JSError
+teavmfans.ts.prosemirror_model.ReplaceError()
+teavmfans.ts.prosemirror_model.ResolvedPos class
+teavmfans.ts.prosemirror_model.ResolvedPos()
+teavmfans.ts.prosemirror_model.ResolvedPos.after(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.after(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.before(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.before(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.blockRange(): NodeRange
+teavmfans.ts.prosemirror_model.ResolvedPos.blockRange(ResolvedPos): NodeRange
+teavmfans.ts.prosemirror_model.ResolvedPos.blockRange(ResolvedPos, ResolvedPosBlockRangePred): NodeRange
+teavmfans.ts.prosemirror_model.ResolvedPos.depth(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.depth(int): void
+teavmfans.ts.prosemirror_model.ResolvedPos.doc(): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.end(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.end(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.index(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.index(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.indexAfter(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.indexAfter(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.marks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.ResolvedPos.marksAcross(ResolvedPos): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_model.ResolvedPos.max(ResolvedPos): ResolvedPos
+teavmfans.ts.prosemirror_model.ResolvedPos.min(ResolvedPos): ResolvedPos
+teavmfans.ts.prosemirror_model.ResolvedPos.node(): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.node(int): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.nodeAfter(): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.nodeBefore(): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.parent(): Node
+teavmfans.ts.prosemirror_model.ResolvedPos.parentOffset(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.pos(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.posAtIndex(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.posAtIndex(int, int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.sameParent(ResolvedPos): boolean
+teavmfans.ts.prosemirror_model.ResolvedPos.sharedDepth(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.start(): int
+teavmfans.ts.prosemirror_model.ResolvedPos.start(int): int
+teavmfans.ts.prosemirror_model.ResolvedPos.textOffset(): int
+teavmfans.ts.prosemirror_model.ResolvedPosBlockRangePred functor
+teavmfans.ts.prosemirror_model.ResolvedPosBlockRangePred.call(Node): boolean
+teavmfans.ts.prosemirror_model.ResolvedPosBlockRangePred.js(ResolvedPosBlockRangePred): JSFunction static
+teavmfans.ts.prosemirror_model.Schema class
+teavmfans.ts.prosemirror_model.Schema(SchemaSpec)
+teavmfans.ts.prosemirror_model.Schema.cached(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_model.Schema.cached(JSRecord<?>): void
+teavmfans.ts.prosemirror_model.Schema.linebreakReplacement(): NodeType
+teavmfans.ts.prosemirror_model.Schema.linebreakReplacement(NodeType): void
+teavmfans.ts.prosemirror_model.Schema.mark(MarkType): Mark
+teavmfans.ts.prosemirror_model.Schema.mark(MarkType, JSRecord<?>): Mark
+teavmfans.ts.prosemirror_model.Schema.mark(String): Mark
+teavmfans.ts.prosemirror_model.Schema.mark(String, JSRecord<?>): Mark
+teavmfans.ts.prosemirror_model.Schema.markFromJSON(JSObject): Mark
+teavmfans.ts.prosemirror_model.Schema.marks(): JSRecord<MarkType>
+teavmfans.ts.prosemirror_model.Schema.marks(JSRecord<MarkType>): void
+teavmfans.ts.prosemirror_model.Schema.node(NodeType): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, Fragment): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, Fragment, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, JSArrayReader<Node>): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, Node): Node
+teavmfans.ts.prosemirror_model.Schema.node(NodeType, JSRecord<?>, Node, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.node(String): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, Fragment): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, Fragment, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, JSArrayReader<Node>): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, Node): Node
+teavmfans.ts.prosemirror_model.Schema.node(String, JSRecord<?>, Node, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.nodeFromJSON(JSObject): Node
+teavmfans.ts.prosemirror_model.Schema.nodes(): JSRecord<NodeType>
+teavmfans.ts.prosemirror_model.Schema.nodes(JSRecord<NodeType>): void
+teavmfans.ts.prosemirror_model.Schema.spec(): SchemaSpec2
+teavmfans.ts.prosemirror_model.Schema.spec(SchemaSpec2): void
+teavmfans.ts.prosemirror_model.Schema.text(String): Node
+teavmfans.ts.prosemirror_model.Schema.text(String, JSArrayReader<Mark>): Node
+teavmfans.ts.prosemirror_model.Schema.topNodeType(): NodeType
+teavmfans.ts.prosemirror_model.Schema.topNodeType(NodeType): void
+teavmfans.ts.prosemirror_model.SchemaSpec interface
+teavmfans.ts.prosemirror_model.SchemaSpec.marks(): MarkSpecOrderedMapOrMarkSpecRecord
+teavmfans.ts.prosemirror_model.SchemaSpec.marks(JSRecord<MarkSpec>): SchemaSpec
+teavmfans.ts.prosemirror_model.SchemaSpec.marks(OrderedMap<MarkSpec>): SchemaSpec
+teavmfans.ts.prosemirror_model.SchemaSpec.nodes(): NodeSpecOrderedMapOrNodeSpecRecord
+teavmfans.ts.prosemirror_model.SchemaSpec.nodes(JSRecord<NodeSpec>): SchemaSpec
+teavmfans.ts.prosemirror_model.SchemaSpec.nodes(OrderedMap<NodeSpec>): SchemaSpec
+teavmfans.ts.prosemirror_model.SchemaSpec.topNode(): String
+teavmfans.ts.prosemirror_model.SchemaSpec.topNode(String): SchemaSpec
+teavmfans.ts.prosemirror_model.SchemaSpec2 interface
+teavmfans.ts.prosemirror_model.SchemaSpec2.marks(): OrderedMap<MarkSpec>
+teavmfans.ts.prosemirror_model.SchemaSpec2.marks(OrderedMap<MarkSpec>): SchemaSpec2
+teavmfans.ts.prosemirror_model.SchemaSpec2.nodes(): OrderedMap<NodeSpec>
+teavmfans.ts.prosemirror_model.SchemaSpec2.nodes(OrderedMap<NodeSpec>): SchemaSpec2
+teavmfans.ts.prosemirror_model.SchemaSpec2.topNode(): String
+teavmfans.ts.prosemirror_model.SchemaSpec2.topNode(String): SchemaSpec2
+teavmfans.ts.prosemirror_model.Slice class
+teavmfans.ts.prosemirror_model.Slice(Fragment, int, int)
+teavmfans.ts.prosemirror_model.Slice.content(): Fragment
+teavmfans.ts.prosemirror_model.Slice.empty(): Slice static
+teavmfans.ts.prosemirror_model.Slice.eq(Slice): boolean
+teavmfans.ts.prosemirror_model.Slice.fromJSON(Schema, JSObject): Slice static
+teavmfans.ts.prosemirror_model.Slice.maxOpen(Fragment): Slice static
+teavmfans.ts.prosemirror_model.Slice.maxOpen(Fragment, boolean): Slice static
+teavmfans.ts.prosemirror_model.Slice.openEnd(): int
+teavmfans.ts.prosemirror_model.Slice.openStart(): int
+teavmfans.ts.prosemirror_model.Slice.size(): int
+teavmfans.ts.prosemirror_model.Slice.toJSON(): JSObject
+teavmfans.ts.prosemirror_model.StyleParseRule interface : GenericParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.attrs(JSRecord<?>): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.clearMark(): StyleParseRuleClearMark
+teavmfans.ts.prosemirror_model.StyleParseRule.clearMark(StyleParseRuleClearMark): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.closeParent(boolean): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.consuming(boolean): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.context(String): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.getAttrs(): StyleParseRuleGetAttrs
+teavmfans.ts.prosemirror_model.StyleParseRule.getAttrs(StyleParseRuleGetAttrs): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.ignore(boolean): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.mark(String): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.priority(int): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.skip(boolean): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.style(): String
+teavmfans.ts.prosemirror_model.StyleParseRule.style(String): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRule.tag(): JSObject
+teavmfans.ts.prosemirror_model.StyleParseRule.tag(JSObject): StyleParseRule
+teavmfans.ts.prosemirror_model.StyleParseRuleClearMark functor
+teavmfans.ts.prosemirror_model.StyleParseRuleClearMark.call(Mark): boolean
+teavmfans.ts.prosemirror_model.StyleParseRuleClearMark.js(StyleParseRuleClearMark): JSFunction static
+teavmfans.ts.prosemirror_model.StyleParseRuleGetAttrs functor
+teavmfans.ts.prosemirror_model.StyleParseRuleGetAttrs.call(String): JSObject
+teavmfans.ts.prosemirror_model.StyleParseRuleGetAttrs.js(StyleParseRuleGetAttrs): JSFunction static
+teavmfans.ts.prosemirror_model.TagParseRule interface : GenericParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.attrs(JSRecord<?>): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.closeParent(boolean): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.consuming(boolean): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.contentElement(): HTMLElementOrStringOrTagParseRuleContentElement
+teavmfans.ts.prosemirror_model.TagParseRule.contentElement(HTMLElement): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.contentElement(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.contentElement(TagParseRuleContentElement): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.context(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.getAttrs(): TagParseRuleGetAttrs
+teavmfans.ts.prosemirror_model.TagParseRule.getAttrs(TagParseRuleGetAttrs): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.getContent(): TagParseRuleGetContent
+teavmfans.ts.prosemirror_model.TagParseRule.getContent(TagParseRuleGetContent): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.ignore(boolean): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.mark(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.namespace(): String
+teavmfans.ts.prosemirror_model.TagParseRule.namespace(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.node(): String
+teavmfans.ts.prosemirror_model.TagParseRule.node(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.preserveWhitespace(): BooleanOrString
+teavmfans.ts.prosemirror_model.TagParseRule.preserveWhitespace(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.preserveWhitespace(boolean): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.priority(int): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.skip(boolean): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRule.tag(): String
+teavmfans.ts.prosemirror_model.TagParseRule.tag(String): TagParseRule
+teavmfans.ts.prosemirror_model.TagParseRuleContentElement functor
+teavmfans.ts.prosemirror_model.TagParseRuleContentElement.call(HTMLElement): HTMLElement
+teavmfans.ts.prosemirror_model.TagParseRuleContentElement.js(TagParseRuleContentElement): JSFunction static
+teavmfans.ts.prosemirror_model.TagParseRuleGetAttrs functor
+teavmfans.ts.prosemirror_model.TagParseRuleGetAttrs.call(HTMLElement): JSObject
+teavmfans.ts.prosemirror_model.TagParseRuleGetAttrs.js(TagParseRuleGetAttrs): JSFunction static
+teavmfans.ts.prosemirror_model.TagParseRuleGetContent functor
+teavmfans.ts.prosemirror_model.TagParseRuleGetContent.call(Node, Schema): Fragment
+teavmfans.ts.prosemirror_model.TagParseRuleGetContent.js(TagParseRuleGetContent): JSFunction static

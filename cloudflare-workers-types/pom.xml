@@ -41,7 +41,7 @@
         <ts2jso.patch.sha256>5f47702e3fba1a92c8299a80901c69c1d7a7f2bc4a17072d4d8254e329ed3fbe</ts2jso.patch.sha256>
     </properties>
     <dependencies>
-        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.1-SNAPSHOT</version></dependency>
+        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-ts2jso-runtime</artifactId><version>0.2-SNAPSHOT</version></dependency>
     </dependencies>
     <build>
         <plugins>

@@ -1,0 +1,16 @@
+{"id":"MapLike","status":"generated","ts":"Record<string, T> | OrderedMap<T>","java":["teavmfans.ts.orderedmap.MapLike"],"line":31}
+{"id":"OrderedMap","status":"generated","java":["teavmfans.ts.orderedmap.OrderedMap"],"line":1}
+{"id":"OrderedMap.addBefore","status":"generated","ts":"addBefore(place: string, key: string, value: T) => OrderedMap<T>","java":["OrderedMap.addBefore(String, String, T): OrderedMap<T>"]}
+{"id":"OrderedMap.addToEnd","status":"generated","ts":"addToEnd(key: string, value: T) => OrderedMap<T>","java":["OrderedMap.addToEnd(String, T): OrderedMap<T>"]}
+{"id":"OrderedMap.addToStart","status":"generated","ts":"addToStart(key: string, value: T) => OrderedMap<T>","java":["OrderedMap.addToStart(String, T): OrderedMap<T>"]}
+{"id":"OrderedMap.append","status":"generated","ts":"append(map: MapLike<T>) => OrderedMap<T>","java":["OrderedMap.append(JSRecord<T>): OrderedMap<T>","OrderedMap.append(OrderedMap<T>): OrderedMap<T>"]}
+{"id":"OrderedMap.forEach","status":"generated","ts":"forEach(fn: (key: string, value: T) => any) => void","java":["OrderedMap.forEach(OrderedMapForEachFn<T>): void"]}
+{"id":"OrderedMap.get","status":"generated","ts":"get(key: string) => T | undefined","java":["OrderedMap.get(String): T"]}
+{"id":"OrderedMap.prepend","status":"generated","ts":"prepend(map: MapLike<T>) => OrderedMap<T>","java":["OrderedMap.prepend(JSRecord<T>): OrderedMap<T>","OrderedMap.prepend(OrderedMap<T>): OrderedMap<T>"]}
+{"id":"OrderedMap.remove","status":"generated","ts":"remove(key: string) => OrderedMap<T>","java":["OrderedMap.remove(String): OrderedMap<T>"]}
+{"id":"OrderedMap.size","status":"generated","ts":"readonly size: number","java":["OrderedMap.size(): int"]}
+{"id":"OrderedMap.subtract","status":"generated","ts":"subtract(map: MapLike<T>) => OrderedMap<T>","java":["OrderedMap.subtract(JSRecord<T>): OrderedMap<T>","OrderedMap.subtract(OrderedMap<T>): OrderedMap<T>"]}
+{"id":"OrderedMap.toObject","status":"generated","ts":"toObject() => Record<string, T>","java":["OrderedMap.toObject(): JSRecord<T>"]}
+{"id":"OrderedMap.update","status":"generated","ts":"update(key: string, value: T, newKey?: string) => OrderedMap<T>","java":["OrderedMap.update(String, T): OrderedMap<T>","OrderedMap.update(String, T, String): OrderedMap<T>"]}
+{"id":"OrderedMap::from","status":"generated","ts":"from<T>(map: MapLike<T>) => OrderedMap<T>","java":["OrderedMap.from(JSRecord<T>): OrderedMap<T> static","OrderedMap.from(OrderedMap<T>): OrderedMap<T> static"]}
+{"id":"OrderedMapForEachFn","status":"generated","ts":"(key: string, value: T) => any","java":["teavmfans.ts.orderedmap.OrderedMapForEachFn"]}

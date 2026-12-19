@@ -1,0 +1,408 @@
+{"id":"DOMEventMap","status":"simplified","reasons":["parent:HTMLElementEventMap"],"accepted":"a list of the browser's event names; only its names matter, and they are strings","java":["teavmfans.ts.prosemirror_view.DOMEventMap"],"line":629}
+{"id":"DOMEventMap.[index]","status":"generated","ts":"[event: string]: any"}
+{"id":"DOMNode","status":"generated","ts":"InstanceType<typeof Node>","line":5}
+{"id":"Decoration","status":"generated","java":["teavmfans.ts.prosemirror_view.Decoration"],"line":13}
+{"id":"Decoration.from","status":"generated","ts":"readonly from: number","java":["Decoration.from(): int"]}
+{"id":"Decoration.spec","status":"generated","ts":"get spec(): any","java":["Decoration.spec(): JSObject"]}
+{"id":"Decoration.to","status":"generated","ts":"readonly to: number","java":["Decoration.to(): int"]}
+{"id":"Decoration::inline","status":"generated","ts":"inline(from: number, to: number, attrs: DecorationAttrs, spec?: { inclusiveStart?: boolean; inclusiveEnd?: boolean; [key: string]: any }) => Decoration","java":["Decoration.inline(int, int, DecorationAttrs): Decoration static","Decoration.inline(int, int, DecorationAttrs, DecorationInlineSpec): Decoration static"]}
+{"id":"Decoration::node","status":"generated","ts":"node(from: number, to: number, attrs: DecorationAttrs, spec?: any) => Decoration","java":["Decoration.node(int, int, DecorationAttrs): Decoration static","Decoration.node(int, int, DecorationAttrs, JSObject): Decoration static"]}
+{"id":"Decoration::widget","status":"generated","ts":"widget(pos: number, toDOM: WidgetConstructor, spec?: { side?: number; relaxedSide?: boolean; marks?: readonly Mark[]; stopEvent?: (event: Event) => boolean; ignoreSelection?: boolean; key?: string; destroy?: (node: DOMNode) => void; [key: string]: any }) => Decoration","java":["Decoration.widget(int, WidgetConstructorFunction): Decoration static","Decoration.widget(int, Node): Decoration static","Decoration.widget(int, WidgetConstructorFunction, DecorationWidgetSpec): Decoration static","Decoration.widget(int, Node, DecorationWidgetSpec): Decoration static"]}
+{"id":"DecorationAttrs","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationAttrs"],"line":142}
+{"id":"DecorationAttrs.[index]","status":"generated","ts":"[attribute: string]: string | undefined"}
+{"id":"DecorationAttrs.class","status":"generated","ts":"class?: string","java":["DecorationAttrs.class_(): String","DecorationAttrs.class_(String): DecorationAttrs"]}
+{"id":"DecorationAttrs.nodeName","status":"generated","ts":"nodeName?: string","java":["DecorationAttrs.nodeName(): String","DecorationAttrs.nodeName(String): DecorationAttrs"]}
+{"id":"DecorationAttrs.style","status":"generated","ts":"style?: string","java":["DecorationAttrs.style(): String","DecorationAttrs.style(String): DecorationAttrs"]}
+{"id":"DecorationGroup","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.prosemirror_view.DecorationGroup"],"line":238}
+{"id":"DecorationGroup.eq","status":"generated","ts":"eq(other: DecorationGroup) => boolean","java":["DecorationGroup.eq(DecorationGroup): boolean"]}
+{"id":"DecorationGroup.forChild","status":"generated","ts":"forChild(offset: number, child: Node) => DecorationSource | DecorationSet","java":["DecorationGroup.forChild(int, Node): DecorationSource"]}
+{"id":"DecorationGroup.forEachSet","status":"generated","ts":"forEachSet(f: (set: DecorationSet) => void) => void","java":["DecorationGroup.forEachSet(DecorationGroupForEachSetF): void"]}
+{"id":"DecorationGroup.locals","status":"generated","ts":"locals(node: Node) => readonly any[]","java":["DecorationGroup.locals(Node): JSArrayReader<JSObject>"]}
+{"id":"DecorationGroup.map","status":"generated","ts":"map(mapping: Mapping, doc: Node) => DecorationSource","java":["DecorationGroup.map(Mapping, Node): DecorationSource"]}
+{"id":"DecorationGroup.members","status":"generated","ts":"readonly members: readonly DecorationSet[]","java":["DecorationGroup.members(): JSArrayReader<DecorationSet>"]}
+{"id":"DecorationGroup::from","status":"generated","ts":"from(members: readonly DecorationSource[]) => DecorationSource","java":["DecorationGroup.from(JSArrayReader<DecorationSource>): DecorationSource static"]}
+{"id":"DecorationGroupForEachSetF","status":"generated","ts":"(set: DecorationSet) => void","java":["teavmfans.ts.prosemirror_view.DecorationGroupForEachSetF"]}
+{"id":"DecorationInlineSpec","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationInlineSpec"]}
+{"id":"DecorationInlineSpec.[index]","status":"generated","ts":"[key: string]: any"}
+{"id":"DecorationInlineSpec.inclusiveEnd","status":"generated","ts":"inclusiveEnd?: boolean","java":["DecorationInlineSpec.inclusiveEnd(): Boolean","DecorationInlineSpec.inclusiveEnd(boolean): DecorationInlineSpec"]}
+{"id":"DecorationInlineSpec.inclusiveStart","status":"generated","ts":"inclusiveStart?: boolean","java":["DecorationInlineSpec.inclusiveStart(): Boolean","DecorationInlineSpec.inclusiveStart(boolean): DecorationInlineSpec"]}
+{"id":"DecorationSet","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationSet"],"line":188}
+{"id":"DecorationSet.add","status":"generated","ts":"add(doc: Node, decorations: Decoration[]) => DecorationSet","java":["DecorationSet.add(Node, JSArray<Decoration>): DecorationSet"]}
+{"id":"DecorationSet.addInner","status":"skipped","reasons":["private"],"ts":"private addInner"}
+{"id":"DecorationSet.find","status":"generated","ts":"find(start?: number, end?: number, predicate?: (spec: any) => boolean) => Decoration[]","java":["DecorationSet.find(): JSArray<Decoration>","DecorationSet.find(int): JSArray<Decoration>","DecorationSet.find(int, int): JSArray<Decoration>","DecorationSet.find(int, int, DecorationSetFindPredicate): JSArray<Decoration>"]}
+{"id":"DecorationSet.findInner","status":"skipped","reasons":["private"],"ts":"private findInner"}
+{"id":"DecorationSet.forChild","status":"generated","ts":"forChild(offset: number, node: Node) => DecorationSet | DecorationGroup","java":["DecorationSet.forChild(int, Node): DecorationSource"]}
+{"id":"DecorationSet.forEachSet","status":"generated","ts":"forEachSet(f: (set: DecorationSet) => void) => void","java":["DecorationSet.forEachSet(DecorationSetForEachSetF): void"]}
+{"id":"DecorationSet.map","status":"generated","ts":"map(mapping: Mapping, doc: Node, options?: { onRemove?: (decorationSpec: any) => void }) => DecorationSet","java":["DecorationSet.map(Mapping, Node): DecorationSet","DecorationSet.map(Mapping, Node, DecorationSetMapOptions): DecorationSet"]}
+{"id":"DecorationSet.remove","status":"generated","ts":"remove(decorations: Decoration[]) => DecorationSet","java":["DecorationSet.remove(JSArray<Decoration>): DecorationSet"]}
+{"id":"DecorationSet.removeInner","status":"skipped","reasons":["private"],"ts":"private removeInner"}
+{"id":"DecorationSet::create","status":"generated","ts":"create(doc: Node, decorations: Decoration[]) => DecorationSet","java":["DecorationSet.create(Node, JSArray<Decoration>): DecorationSet static"]}
+{"id":"DecorationSet::empty","status":"generated","ts":"static empty: DecorationSet","java":["DecorationSet.empty(): DecorationSet static"]}
+{"id":"DecorationSetFindPredicate","status":"generated","ts":"(spec: any) => boolean","java":["teavmfans.ts.prosemirror_view.DecorationSetFindPredicate"]}
+{"id":"DecorationSetForEachSetF","status":"generated","ts":"(set: DecorationSet) => void","java":["teavmfans.ts.prosemirror_view.DecorationSetForEachSetF"]}
+{"id":"DecorationSetMapOptions","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationSetMapOptions"]}
+{"id":"DecorationSetMapOptions.onRemove","status":"generated","ts":"onRemove?: (decorationSpec: any) => void","java":["DecorationSetMapOptions.onRemove(): DecorationSetMapOptionsOnRemove","DecorationSetMapOptions.onRemove(DecorationSetMapOptionsOnRemove): DecorationSetMapOptions"]}
+{"id":"DecorationSetMapOptionsOnRemove","status":"generated","ts":"(decorationSpec: any) => void","java":["teavmfans.ts.prosemirror_view.DecorationSetMapOptionsOnRemove"]}
+{"id":"DecorationSource","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationSource"],"line":167}
+{"id":"DecorationSource.forChild","status":"generated","ts":"forChild(offset: number, child: Node) => DecorationSource","java":["DecorationSource.forChild(int, Node): DecorationSource"]}
+{"id":"DecorationSource.forEachSet","status":"generated","ts":"forEachSet(f: (set: DecorationSet) => void) => void","java":["DecorationSource.forEachSet(DecorationSourceForEachSetF): void"]}
+{"id":"DecorationSource.map","status":"generated","ts":"map: (mapping: Mapping, node: Node) => DecorationSource","java":["DecorationSource.map(Mapping, Node): DecorationSource"]}
+{"id":"DecorationSourceForEachSetF","status":"generated","ts":"(set: DecorationSet) => void","java":["teavmfans.ts.prosemirror_view.DecorationSourceForEachSetF"]}
+{"id":"DecorationWidgetSpec","status":"generated","java":["teavmfans.ts.prosemirror_view.DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.[index]","status":"generated","ts":"[key: string]: any"}
+{"id":"DecorationWidgetSpec.destroy","status":"generated","ts":"destroy?: (node: DOMNode) => void","java":["DecorationWidgetSpec.destroy(): DecorationWidgetSpecDestroy","DecorationWidgetSpec.destroy(DecorationWidgetSpecDestroy): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.ignoreSelection","status":"generated","ts":"ignoreSelection?: boolean","java":["DecorationWidgetSpec.ignoreSelection(): Boolean","DecorationWidgetSpec.ignoreSelection(boolean): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.key","status":"generated","ts":"key?: string","java":["DecorationWidgetSpec.key(): String","DecorationWidgetSpec.key(String): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.marks","status":"generated","ts":"marks?: readonly Mark[]","java":["DecorationWidgetSpec.marks(): JSArrayReader<Mark>","DecorationWidgetSpec.marks(JSArrayReader<Mark>): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.relaxedSide","status":"generated","ts":"relaxedSide?: boolean","java":["DecorationWidgetSpec.relaxedSide(): Boolean","DecorationWidgetSpec.relaxedSide(boolean): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.side","status":"generated","ts":"side?: number","java":["DecorationWidgetSpec.side(): Integer","DecorationWidgetSpec.side(int): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpec.stopEvent","status":"generated","ts":"stopEvent?: (event: Event) => boolean","java":["DecorationWidgetSpec.stopEvent(): DecorationWidgetSpecStopEvent","DecorationWidgetSpec.stopEvent(DecorationWidgetSpecStopEvent): DecorationWidgetSpec"]}
+{"id":"DecorationWidgetSpecDestroy","status":"generated","ts":"(node: DOMNode) => void","java":["teavmfans.ts.prosemirror_view.DecorationWidgetSpecDestroy"]}
+{"id":"DecorationWidgetSpecStopEvent","status":"generated","ts":"(event: Event) => boolean","java":["teavmfans.ts.prosemirror_view.DecorationWidgetSpecStopEvent"]}
+{"id":"DirectEditorProps","status":"generated","java":["teavmfans.ts.prosemirror_view.DirectEditorProps"],"line":892}
+{"id":"DirectEditorProps.dispatchTransaction","status":"generated","ts":"dispatchTransaction?: (tr: Transaction) => void","java":["DirectEditorProps.dispatchTransaction(): DirectEditorPropsDispatchTransaction","DirectEditorProps.dispatchTransaction(DirectEditorPropsDispatchTransaction): DirectEditorProps"]}
+{"id":"DirectEditorProps.plugins","status":"generated","ts":"plugins?: readonly Plugin[]","java":["DirectEditorProps.plugins(): JSArrayReader<Plugin<JSObject>>","DirectEditorProps.plugins(JSArrayReader<? extends Plugin<?>>): DirectEditorProps"]}
+{"id":"DirectEditorProps.state","status":"generated","ts":"state: EditorState","java":["DirectEditorProps.state(): EditorState","DirectEditorProps.state(EditorState): DirectEditorProps"]}
+{"id":"DirectEditorPropsDispatchTransaction","status":"generated","ts":"(tr: Transaction) => void","java":["teavmfans.ts.prosemirror_view.DirectEditorPropsDispatchTransaction"]}
+{"id":"EditorProps","status":"simplified","reasons":["mapped-type"],"accepted":"only handleDOMEvents is meant, see there","java":["teavmfans.ts.prosemirror_view.EditorProps"],"line":651}
+{"id":"EditorProps.adjustSelectionFromDOM","status":"generated","ts":"adjustSelectionFromDOM?: (this: any, view: EditorView, selection: Selection) => Selection","java":["EditorProps.adjustSelectionFromDOM(): EditorPropsAdjustSelectionFromDOM","EditorProps.adjustSelectionFromDOM(EditorPropsAdjustSelectionFromDOM): EditorProps"]}
+{"id":"EditorProps.attributes","status":"generated","ts":"attributes?: { [name: string]: string } | ((state: EditorState) => { [name: string]: string })","java":["EditorProps.attributes(): EditorPropsAttributesOrStringRecord","EditorProps.attributes(JSRecord<JSString>): EditorProps","EditorProps.attributes(EditorPropsAttributes): EditorProps"]}
+{"id":"EditorProps.clipboardParser","status":"generated","ts":"clipboardParser?: DOMParser","java":["EditorProps.clipboardParser(): DOMParser","EditorProps.clipboardParser(DOMParser): EditorProps"]}
+{"id":"EditorProps.clipboardSerializer","status":"generated","ts":"clipboardSerializer?: DOMSerializer","java":["EditorProps.clipboardSerializer(): DOMSerializer","EditorProps.clipboardSerializer(DOMSerializer): EditorProps"]}
+{"id":"EditorProps.clipboardTextParser","status":"generated","ts":"clipboardTextParser?: (this: any, text: string, $context: ResolvedPos, plain: boolean, view: EditorView) => Slice","java":["EditorProps.clipboardTextParser(): EditorPropsClipboardTextParser","EditorProps.clipboardTextParser(EditorPropsClipboardTextParser): EditorProps"]}
+{"id":"EditorProps.clipboardTextSerializer","status":"generated","ts":"clipboardTextSerializer?: (this: any, content: Slice, view: EditorView) => string","java":["EditorProps.clipboardTextSerializer(): EditorPropsClipboardTextSerializer","EditorProps.clipboardTextSerializer(EditorPropsClipboardTextSerializer): EditorProps"]}
+{"id":"EditorProps.createSelectionBetween","status":"generated","ts":"createSelectionBetween?: (this: any, view: EditorView, anchor: ResolvedPos, head: ResolvedPos) => Selection | null","java":["EditorProps.createSelectionBetween(): EditorPropsCreateSelectionBetween","EditorProps.createSelectionBetween(EditorPropsCreateSelectionBetween): EditorProps"]}
+{"id":"EditorProps.decorations","status":"generated","ts":"decorations?: (this: any, state: EditorState) => DecorationSource | null | undefined","java":["EditorProps.decorations(): EditorPropsDecorations","EditorProps.decorations(EditorPropsDecorations): EditorProps"]}
+{"id":"EditorProps.domParser","status":"generated","ts":"domParser?: DOMParser","java":["EditorProps.domParser(): DOMParser","EditorProps.domParser(DOMParser): EditorProps"]}
+{"id":"EditorProps.dragCopies","status":"generated","ts":"dragCopies?: (event: DragEvent) => boolean","java":["EditorProps.dragCopies(): EditorPropsDragCopies","EditorProps.dragCopies(EditorPropsDragCopies): EditorProps"]}
+{"id":"EditorProps.editable","status":"generated","ts":"editable?: (this: any, state: EditorState) => boolean","java":["EditorProps.editable(): EditorPropsEditable","EditorProps.editable(EditorPropsEditable): EditorProps"]}
+{"id":"EditorProps.handleClick","status":"generated","ts":"handleClick?: (this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["EditorProps.handleClick(): EditorPropsHandleClick","EditorProps.handleClick(EditorPropsHandleClick): EditorProps"]}
+{"id":"EditorProps.handleClickOn","status":"generated","ts":"handleClickOn?: (this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["EditorProps.handleClickOn(): EditorPropsHandleClickOn","EditorProps.handleClickOn(EditorPropsHandleClickOn): EditorProps"]}
+{"id":"EditorProps.handleDOMEvents","status":"simplified","reasons":["function-in-type-argument","indexed-access","mapped-type"],"accepted":"a dictionary by event name; EditorPropsHandleDOMEvents.js(lambda) makes a handler for it","ts":"handleDOMEvents?: { [event in keyof DOMEventMap]?: (this: any, view: EditorView, event: DOMEventMap[event]) => boolean | void }","java":["EditorProps.handleDOMEvents(): JSRecord<JSFunction>","EditorProps.handleDOMEvents(JSRecord<JSFunction>): EditorProps"]}
+{"id":"EditorProps.handleDoubleClick","status":"generated","ts":"handleDoubleClick?: (this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["EditorProps.handleDoubleClick(): EditorPropsHandleDoubleClick","EditorProps.handleDoubleClick(EditorPropsHandleDoubleClick): EditorProps"]}
+{"id":"EditorProps.handleDoubleClickOn","status":"generated","ts":"handleDoubleClickOn?: (this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["EditorProps.handleDoubleClickOn(): EditorPropsHandleDoubleClickOn","EditorProps.handleDoubleClickOn(EditorPropsHandleDoubleClickOn): EditorProps"]}
+{"id":"EditorProps.handleDrop","status":"generated","ts":"handleDrop?: (this: any, view: EditorView, event: DragEvent, slice: Slice, moved: boolean) => boolean | void","java":["EditorProps.handleDrop(): EditorPropsHandleDrop","EditorProps.handleDrop(EditorPropsHandleDrop): EditorProps"]}
+{"id":"EditorProps.handleKeyDown","status":"generated","ts":"handleKeyDown?: (this: any, view: EditorView, event: KeyboardEvent) => boolean | void","java":["EditorProps.handleKeyDown(): EditorPropsHandleKeyDown","EditorProps.handleKeyDown(EditorPropsHandleKeyDown): EditorProps"]}
+{"id":"EditorProps.handleKeyPress","status":"generated","ts":"handleKeyPress?: (this: any, view: EditorView, event: KeyboardEvent) => boolean | void","java":["EditorProps.handleKeyPress(): EditorPropsHandleKeyPress","EditorProps.handleKeyPress(EditorPropsHandleKeyPress): EditorProps"]}
+{"id":"EditorProps.handlePaste","status":"generated","ts":"handlePaste?: (this: any, view: EditorView, event: ClipboardEvent, slice: Slice) => boolean | void","java":["EditorProps.handlePaste(): EditorPropsHandlePaste","EditorProps.handlePaste(EditorPropsHandlePaste): EditorProps"]}
+{"id":"EditorProps.handleScrollToSelection","status":"generated","ts":"handleScrollToSelection?: (this: any, view: EditorView) => boolean","java":["EditorProps.handleScrollToSelection(): EditorPropsHandleScrollToSelection","EditorProps.handleScrollToSelection(EditorPropsHandleScrollToSelection): EditorProps"]}
+{"id":"EditorProps.handleTextInput","status":"generated","ts":"handleTextInput?: (this: any, view: EditorView, from: number, to: number, text: string, deflt: () => Transaction) => boolean | void","java":["EditorProps.handleTextInput(): EditorPropsHandleTextInput","EditorProps.handleTextInput(EditorPropsHandleTextInput): EditorProps"]}
+{"id":"EditorProps.handleTripleClick","status":"generated","ts":"handleTripleClick?: (this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["EditorProps.handleTripleClick(): EditorPropsHandleTripleClick","EditorProps.handleTripleClick(EditorPropsHandleTripleClick): EditorProps"]}
+{"id":"EditorProps.handleTripleClickOn","status":"generated","ts":"handleTripleClickOn?: (this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["EditorProps.handleTripleClickOn(): EditorPropsHandleTripleClickOn","EditorProps.handleTripleClickOn(EditorPropsHandleTripleClickOn): EditorProps"]}
+{"id":"EditorProps.markViews","status":"simplified","reasons":["function-in-type-argument"],"ts":"markViews?: { [mark: string]: MarkViewConstructor }","java":["EditorProps.markViews(): JSRecord<JSFunction>","EditorProps.markViews(JSRecord<JSFunction>): EditorProps"]}
+{"id":"EditorProps.nodeViews","status":"simplified","reasons":["function-in-type-argument"],"ts":"nodeViews?: { [node: string]: NodeViewConstructor }","java":["EditorProps.nodeViews(): JSRecord<JSFunction>","EditorProps.nodeViews(JSRecord<JSFunction>): EditorProps"]}
+{"id":"EditorProps.scrollMargin","status":"generated","ts":"scrollMargin?: number | { top: number; right: number; bottom: number; left: number }","java":["EditorProps.scrollMargin(): EditorPropsScrollThresholdOrNumber","EditorProps.scrollMargin(double): EditorProps","EditorProps.scrollMargin(EditorPropsScrollMargin): EditorProps"]}
+{"id":"EditorProps.scrollThreshold","status":"generated","ts":"scrollThreshold?: number | { top: number; right: number; bottom: number; left: number }","java":["EditorProps.scrollThreshold(): EditorPropsScrollThresholdOrNumber","EditorProps.scrollThreshold(double): EditorProps","EditorProps.scrollThreshold(EditorPropsScrollThreshold): EditorProps"]}
+{"id":"EditorProps.transformCopied","status":"generated","ts":"transformCopied?: (this: any, slice: Slice, view: EditorView) => Slice","java":["EditorProps.transformCopied(): EditorPropsTransformCopied","EditorProps.transformCopied(EditorPropsTransformCopied): EditorProps"]}
+{"id":"EditorProps.transformPasted","status":"generated","ts":"transformPasted?: (this: any, slice: Slice, view: EditorView, plain: boolean) => Slice","java":["EditorProps.transformPasted(): EditorPropsTransformPasted","EditorProps.transformPasted(EditorPropsTransformPasted): EditorProps"]}
+{"id":"EditorProps.transformPastedHTML","status":"generated","ts":"transformPastedHTML?: (this: any, html: string, view: EditorView) => string","java":["EditorProps.transformPastedHTML(): EditorPropsTransformPastedHTML","EditorProps.transformPastedHTML(EditorPropsTransformPastedHTML): EditorProps"]}
+{"id":"EditorProps.transformPastedText","status":"generated","ts":"transformPastedText?: (this: any, text: string, plain: boolean, view: EditorView) => string","java":["EditorProps.transformPastedText(): EditorPropsTransformPastedText","EditorProps.transformPastedText(EditorPropsTransformPastedText): EditorProps"]}
+{"id":"EditorPropsAdjustSelectionFromDOM","status":"generated","ts":"(this: any, view: EditorView, selection: Selection) => Selection","java":["teavmfans.ts.prosemirror_view.EditorPropsAdjustSelectionFromDOM"]}
+{"id":"EditorPropsAttributes","status":"generated","ts":"(state: EditorState) => { [name: string]: string }","java":["teavmfans.ts.prosemirror_view.EditorPropsAttributes"]}
+{"id":"EditorPropsClipboardTextParser","status":"generated","ts":"(this: any, text: string, $context: ResolvedPos, plain: boolean, view: EditorView) => Slice","java":["teavmfans.ts.prosemirror_view.EditorPropsClipboardTextParser"]}
+{"id":"EditorPropsClipboardTextSerializer","status":"generated","ts":"(this: any, content: Slice, view: EditorView) => string","java":["teavmfans.ts.prosemirror_view.EditorPropsClipboardTextSerializer"]}
+{"id":"EditorPropsCreateSelectionBetween","status":"generated","ts":"(this: any, view: EditorView, anchor: ResolvedPos, head: ResolvedPos) => Selection | null","java":["teavmfans.ts.prosemirror_view.EditorPropsCreateSelectionBetween"]}
+{"id":"EditorPropsDecorations","status":"generated","ts":"(this: any, state: EditorState) => DecorationSource | null | undefined","java":["teavmfans.ts.prosemirror_view.EditorPropsDecorations"]}
+{"id":"EditorPropsDragCopies","status":"simplified","reasons":["nearest-lib-type"],"ts":"(event: DragEvent) => boolean","java":["teavmfans.ts.prosemirror_view.EditorPropsDragCopies"]}
+{"id":"EditorPropsEditable","status":"generated","ts":"(this: any, state: EditorState) => boolean","java":["teavmfans.ts.prosemirror_view.EditorPropsEditable"]}
+{"id":"EditorPropsHandleClick","status":"generated","ts":"(this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleClick"]}
+{"id":"EditorPropsHandleClickOn","status":"generated","ts":"(this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleClickOn"]}
+{"id":"EditorPropsHandleDOMEvents","status":"simplified","reasons":["indexed-access"],"accepted":"the kind of event depends on the name it is registered under","ts":"(this: any, view: EditorView, event: DOMEventMap[string]) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleDOMEvents"]}
+{"id":"EditorPropsHandleDoubleClick","status":"generated","ts":"(this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClick"]}
+{"id":"EditorPropsHandleDoubleClickOn","status":"generated","ts":"(this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClickOn"]}
+{"id":"EditorPropsHandleDrop","status":"simplified","reasons":["nearest-lib-type"],"ts":"(this: any, view: EditorView, event: DragEvent, slice: Slice, moved: boolean) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleDrop"]}
+{"id":"EditorPropsHandleKeyDown","status":"generated","ts":"(this: any, view: EditorView, event: KeyboardEvent) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleKeyDown"]}
+{"id":"EditorPropsHandleKeyPress","status":"generated","ts":"(this: any, view: EditorView, event: KeyboardEvent) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleKeyPress"]}
+{"id":"EditorPropsHandlePaste","status":"simplified","reasons":["nearest-lib-type"],"ts":"(this: any, view: EditorView, event: ClipboardEvent, slice: Slice) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandlePaste"]}
+{"id":"EditorPropsHandleScrollToSelection","status":"generated","ts":"(this: any, view: EditorView) => boolean","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleScrollToSelection"]}
+{"id":"EditorPropsHandleTextInput","status":"generated","ts":"(this: any, view: EditorView, from: number, to: number, text: string, deflt: () => Transaction) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleTextInput"]}
+{"id":"EditorPropsHandleTextInputDeflt","status":"generated","ts":"() => Transaction","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleTextInputDeflt"]}
+{"id":"EditorPropsHandleTripleClick","status":"generated","ts":"(this: any, view: EditorView, pos: number, event: MouseEvent) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClick"]}
+{"id":"EditorPropsHandleTripleClickOn","status":"generated","ts":"(this: any, view: EditorView, pos: number, node: Node, nodePos: number, event: MouseEvent, direct: boolean) => boolean | void","java":["teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClickOn"]}
+{"id":"EditorPropsScrollMargin","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorPropsScrollMargin"]}
+{"id":"EditorPropsScrollMargin.bottom","status":"generated","ts":"bottom: number","java":["EditorPropsScrollMargin.bottom(): double","EditorPropsScrollMargin.bottom(double): EditorPropsScrollMargin"]}
+{"id":"EditorPropsScrollMargin.left","status":"generated","ts":"left: number","java":["EditorPropsScrollMargin.left(): double","EditorPropsScrollMargin.left(double): EditorPropsScrollMargin"]}
+{"id":"EditorPropsScrollMargin.right","status":"generated","ts":"right: number","java":["EditorPropsScrollMargin.right(): double","EditorPropsScrollMargin.right(double): EditorPropsScrollMargin"]}
+{"id":"EditorPropsScrollMargin.top","status":"generated","ts":"top: number","java":["EditorPropsScrollMargin.top(): double","EditorPropsScrollMargin.top(double): EditorPropsScrollMargin"]}
+{"id":"EditorPropsScrollThreshold","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold"]}
+{"id":"EditorPropsScrollThreshold.bottom","status":"generated","ts":"bottom: number","java":["EditorPropsScrollThreshold.bottom(): double","EditorPropsScrollThreshold.bottom(double): EditorPropsScrollThreshold"]}
+{"id":"EditorPropsScrollThreshold.left","status":"generated","ts":"left: number","java":["EditorPropsScrollThreshold.left(): double","EditorPropsScrollThreshold.left(double): EditorPropsScrollThreshold"]}
+{"id":"EditorPropsScrollThreshold.right","status":"generated","ts":"right: number","java":["EditorPropsScrollThreshold.right(): double","EditorPropsScrollThreshold.right(double): EditorPropsScrollThreshold"]}
+{"id":"EditorPropsScrollThreshold.top","status":"generated","ts":"top: number","java":["EditorPropsScrollThreshold.top(): double","EditorPropsScrollThreshold.top(double): EditorPropsScrollThreshold"]}
+{"id":"EditorPropsTransformCopied","status":"generated","ts":"(this: any, slice: Slice, view: EditorView) => Slice","java":["teavmfans.ts.prosemirror_view.EditorPropsTransformCopied"]}
+{"id":"EditorPropsTransformPasted","status":"generated","ts":"(this: any, slice: Slice, view: EditorView, plain: boolean) => Slice","java":["teavmfans.ts.prosemirror_view.EditorPropsTransformPasted"]}
+{"id":"EditorPropsTransformPastedHTML","status":"generated","ts":"(this: any, html: string, view: EditorView) => string","java":["teavmfans.ts.prosemirror_view.EditorPropsTransformPastedHTML"]}
+{"id":"EditorPropsTransformPastedText","status":"generated","ts":"(this: any, text: string, plain: boolean, view: EditorView) => string","java":["teavmfans.ts.prosemirror_view.EditorPropsTransformPastedText"]}
+{"id":"EditorView","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorView"],"line":391}
+{"id":"EditorView._root","status":"skipped","reasons":["private"],"ts":"private _root"}
+{"id":"EditorView.composing","status":"generated","ts":"get composing(): boolean","java":["EditorView.composing(): boolean"]}
+{"id":"EditorView.coordsAtPos","status":"generated","ts":"coordsAtPos(pos: number, side?: number) => { left: number; right: number; top: number; bottom: number }","java":["EditorView.coordsAtPos(int): EditorViewCoordsAtPos","EditorView.coordsAtPos(int, int): EditorViewCoordsAtPos"]}
+{"id":"EditorView.destroy","status":"generated","ts":"destroy() => void","java":["EditorView.destroy(): void"]}
+{"id":"EditorView.destroyPluginViews","status":"skipped","reasons":["private"],"ts":"private destroyPluginViews"}
+{"id":"EditorView.directPlugins","status":"skipped","reasons":["private"],"ts":"private directPlugins"}
+{"id":"EditorView.dispatch","status":"generated","ts":"dispatch: (tr: Transaction) => void","java":["EditorView.dispatch(Transaction): void"]}
+{"id":"EditorView.dispatchEvent","status":"generated","ts":"dispatchEvent(event: Event) => void","java":["EditorView.dispatchEvent(Event): void"]}
+{"id":"EditorView.dom","status":"generated","ts":"readonly dom: HTMLElement","java":["EditorView.dom(): HTMLElement"]}
+{"id":"EditorView.domAtPos","status":"generated","ts":"domAtPos(pos: number, side?: number) => { node: DOMNode; offset: number }","java":["EditorView.domAtPos(int): EditorViewDomAtPos","EditorView.domAtPos(int, int): EditorViewDomAtPos"]}
+{"id":"EditorView.dragging","status":"generated","ts":"dragging: null | { slice: Slice; move: boolean }","java":["EditorView.dragging(): EditorViewDragging","EditorView.dragging(EditorViewDragging): void"]}
+{"id":"EditorView.editable","status":"generated","ts":"editable: boolean","java":["EditorView.editable(): boolean","EditorView.editable(boolean): void"]}
+{"id":"EditorView.endOfTextblock","status":"generated","ts":"endOfTextblock(dir: \"up\" | \"down\" | \"left\" | \"right\" | \"forward\" | \"backward\", state?: EditorState) => boolean","java":["EditorView.endOfTextblock(String): boolean","EditorView.endOfTextblock(String, EditorState): boolean"]}
+{"id":"EditorView.focus","status":"generated","ts":"focus() => void","java":["EditorView.focus(): void"]}
+{"id":"EditorView.hasFocus","status":"generated","ts":"hasFocus() => boolean","java":["EditorView.hasFocus(): boolean"]}
+{"id":"EditorView.isDestroyed","status":"generated","ts":"get isDestroyed(): boolean","java":["EditorView.isDestroyed(): boolean"]}
+{"id":"EditorView.mounted","status":"skipped","reasons":["private"],"ts":"private mounted"}
+{"id":"EditorView.new","status":"generated","ts":"new (place: null | DOMNode | ((editor: HTMLElement) => void) | { mount: HTMLElement }, props: DirectEditorProps) => any","java":["EditorView(Node, DirectEditorProps)","EditorView(EditorViewNewPlace, DirectEditorProps)","EditorView(EditorViewNewPlaceMount, DirectEditorProps)"]}
+{"id":"EditorView.nodeDOM","status":"generated","ts":"nodeDOM(pos: number) => DOMNode | null","java":["EditorView.nodeDOM(int): Node"]}
+{"id":"EditorView.pasteHTML","status":"simplified","reasons":["nearest-lib-type"],"ts":"pasteHTML(html: string, event?: ClipboardEvent) => boolean","java":["EditorView.pasteHTML(String): boolean","EditorView.pasteHTML(String, Event): boolean"]}
+{"id":"EditorView.pasteText","status":"simplified","reasons":["nearest-lib-type"],"ts":"pasteText(text: string, event?: ClipboardEvent) => boolean","java":["EditorView.pasteText(String): boolean","EditorView.pasteText(String, Event): boolean"]}
+{"id":"EditorView.pluginViews","status":"skipped","reasons":["private"],"ts":"private pluginViews"}
+{"id":"EditorView.posAtCoords","status":"generated","ts":"posAtCoords(coords: { left: number; top: number }) => { pos: number; inside: number; affinity: -1 | 0 | 1 } | null","java":["EditorView.posAtCoords(EditorViewPosAtCoordsCoords): EditorViewPosAtCoords"]}
+{"id":"EditorView.posAtDOM","status":"generated","ts":"posAtDOM(node: DOMNode, offset: number, bias?: number) => number","java":["EditorView.posAtDOM(Node, int): int","EditorView.posAtDOM(Node, int, int): int"]}
+{"id":"EditorView.prevDirectPlugins","status":"skipped","reasons":["private"],"ts":"private prevDirectPlugins"}
+{"id":"EditorView.props","status":"generated","ts":"get props(): DirectEditorProps","java":["EditorView.props(): DirectEditorProps"]}
+{"id":"EditorView.root","status":"simplified","reasons":["nearest-lib-type"],"ts":"get root(): Document | ShadowRoot","java":["EditorView.root(): DocumentOrDocumentFragment"]}
+{"id":"EditorView.serializeForClipboard","status":"generated","ts":"serializeForClipboard(slice: Slice) => { dom: HTMLElement; text: string; slice: Slice }","java":["EditorView.serializeForClipboard(Slice): EditorViewSerializeForClipboard"]}
+{"id":"EditorView.setProps","status":"generated","ts":"setProps(props: Partial<DirectEditorProps>) => void","java":["EditorView.setProps(DirectEditorProps): void"]}
+{"id":"EditorView.someProp(PropName)","status":"simplified","reasons":["indexed-access"],"accepted":"the type depends on the name of the property","ts":"someProp<PropName extends keyof EditorProps>(propName: PropName) => NonNullable<EditorProps[PropName]> | undefined","java":["EditorView.someProp(String): JSObject"]}
+{"id":"EditorView.someProp(PropName, (value: NonNullable<EditorProps[PropName]>) => Result)","status":"simplified","reasons":["indexed-access"],"accepted":"the type depends on the name of the property","ts":"someProp<PropName extends keyof EditorProps, Result>(propName: PropName, f: (value: NonNullable<EditorProps[PropName]>) => Result) => Result | undefined","java":["EditorView.someProp(String, EditorViewSomePropF<TResult>): TResult"]}
+{"id":"EditorView.state","status":"generated","ts":"state: EditorState","java":["EditorView.state(): EditorState","EditorView.state(EditorState): void"]}
+{"id":"EditorView.update","status":"generated","ts":"update(props: DirectEditorProps) => void","java":["EditorView.update(DirectEditorProps): void"]}
+{"id":"EditorView.updateDraggedNode","status":"skipped","reasons":["private"],"ts":"private updateDraggedNode"}
+{"id":"EditorView.updatePluginViews","status":"skipped","reasons":["private"],"ts":"private updatePluginViews"}
+{"id":"EditorView.updateRoot","status":"generated","ts":"updateRoot() => void","java":["EditorView.updateRoot(): void"]}
+{"id":"EditorView.updateState","status":"generated","ts":"updateState(state: EditorState) => void","java":["EditorView.updateState(EditorState): void"]}
+{"id":"EditorView.updateStateInner","status":"skipped","reasons":["private"],"ts":"private updateStateInner"}
+{"id":"EditorViewCoordsAtPos","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos"]}
+{"id":"EditorViewCoordsAtPos.bottom","status":"generated","ts":"bottom: number","java":["EditorViewCoordsAtPos.bottom(): double","EditorViewCoordsAtPos.bottom(double): EditorViewCoordsAtPos"]}
+{"id":"EditorViewCoordsAtPos.left","status":"generated","ts":"left: number","java":["EditorViewCoordsAtPos.left(): double","EditorViewCoordsAtPos.left(double): EditorViewCoordsAtPos"]}
+{"id":"EditorViewCoordsAtPos.right","status":"generated","ts":"right: number","java":["EditorViewCoordsAtPos.right(): double","EditorViewCoordsAtPos.right(double): EditorViewCoordsAtPos"]}
+{"id":"EditorViewCoordsAtPos.top","status":"generated","ts":"top: number","java":["EditorViewCoordsAtPos.top(): double","EditorViewCoordsAtPos.top(double): EditorViewCoordsAtPos"]}
+{"id":"EditorViewDomAtPos","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewDomAtPos"]}
+{"id":"EditorViewDomAtPos.node","status":"generated","ts":"node: DOMNode","java":["EditorViewDomAtPos.node(): Node","EditorViewDomAtPos.node(Node): EditorViewDomAtPos"]}
+{"id":"EditorViewDomAtPos.offset","status":"generated","ts":"offset: number","java":["EditorViewDomAtPos.offset(): int","EditorViewDomAtPos.offset(int): EditorViewDomAtPos"]}
+{"id":"EditorViewDragging","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewDragging"]}
+{"id":"EditorViewDragging.move","status":"generated","ts":"move: boolean","java":["EditorViewDragging.move(): boolean","EditorViewDragging.move(boolean): EditorViewDragging"]}
+{"id":"EditorViewDragging.slice","status":"generated","ts":"slice: Slice","java":["EditorViewDragging.slice(): Slice","EditorViewDragging.slice(Slice): EditorViewDragging"]}
+{"id":"EditorViewNewPlace","status":"generated","ts":"(editor: HTMLElement) => void","java":["teavmfans.ts.prosemirror_view.EditorViewNewPlace"]}
+{"id":"EditorViewNewPlaceMount","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewNewPlaceMount"]}
+{"id":"EditorViewNewPlaceMount.mount","status":"generated","ts":"mount: HTMLElement","java":["EditorViewNewPlaceMount.mount(): HTMLElement","EditorViewNewPlaceMount.mount(HTMLElement): EditorViewNewPlaceMount"]}
+{"id":"EditorViewPosAtCoords","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewPosAtCoords"]}
+{"id":"EditorViewPosAtCoords.affinity","status":"generated","ts":"affinity: -1 | 0 | 1","java":["EditorViewPosAtCoords.affinity(): int","EditorViewPosAtCoords.affinity(int): EditorViewPosAtCoords"]}
+{"id":"EditorViewPosAtCoords.inside","status":"generated","ts":"inside: number","java":["EditorViewPosAtCoords.inside(): int","EditorViewPosAtCoords.inside(int): EditorViewPosAtCoords"]}
+{"id":"EditorViewPosAtCoords.pos","status":"generated","ts":"pos: number","java":["EditorViewPosAtCoords.pos(): int","EditorViewPosAtCoords.pos(int): EditorViewPosAtCoords"]}
+{"id":"EditorViewPosAtCoordsCoords","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords"]}
+{"id":"EditorViewPosAtCoordsCoords.left","status":"generated","ts":"left: number","java":["EditorViewPosAtCoordsCoords.left(): double","EditorViewPosAtCoordsCoords.left(double): EditorViewPosAtCoordsCoords"]}
+{"id":"EditorViewPosAtCoordsCoords.top","status":"generated","ts":"top: number","java":["EditorViewPosAtCoordsCoords.top(): double","EditorViewPosAtCoordsCoords.top(double): EditorViewPosAtCoordsCoords"]}
+{"id":"EditorViewSerializeForClipboard","status":"generated","java":["teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard"]}
+{"id":"EditorViewSerializeForClipboard.dom","status":"generated","ts":"dom: HTMLElement","java":["EditorViewSerializeForClipboard.dom(): HTMLElement","EditorViewSerializeForClipboard.dom(HTMLElement): EditorViewSerializeForClipboard"]}
+{"id":"EditorViewSerializeForClipboard.slice","status":"generated","ts":"slice: Slice","java":["EditorViewSerializeForClipboard.slice(): Slice","EditorViewSerializeForClipboard.slice(Slice): EditorViewSerializeForClipboard"]}
+{"id":"EditorViewSerializeForClipboard.text","status":"generated","ts":"text: string","java":["EditorViewSerializeForClipboard.text(): String","EditorViewSerializeForClipboard.text(String): EditorViewSerializeForClipboard"]}
+{"id":"EditorViewSomePropF","status":"simplified","reasons":["indexed-access"],"accepted":"the type depends on the name of the property","ts":"(value: NonNullable<EditorProps[string]>) => Result","java":["teavmfans.ts.prosemirror_view.EditorViewSomePropF"]}
+{"id":"MarkView","status":"generated","java":["teavmfans.ts.prosemirror_view.MarkView"],"line":355}
+{"id":"MarkView.contentDOM","status":"generated","ts":"contentDOM?: HTMLElement | null","java":["MarkView.contentDOM(): HTMLElement","MarkView.contentDOM(HTMLElement): MarkView"]}
+{"id":"MarkView.destroy","status":"generated","ts":"destroy?: () => void","java":["MarkView.destroy(): MarkViewDestroy","MarkView.destroy(MarkViewDestroy): MarkView"]}
+{"id":"MarkView.dom","status":"generated","ts":"dom: HTMLElement","java":["MarkView.dom(): HTMLElement","MarkView.dom(HTMLElement): MarkView"]}
+{"id":"MarkView.ignoreMutation","status":"generated","ts":"ignoreMutation?: (mutation: ViewMutationRecord) => boolean","java":["MarkView.ignoreMutation(): MarkViewIgnoreMutation","MarkView.ignoreMutation(MarkViewIgnoreMutation): MarkView"]}
+{"id":"MarkView.update","status":"generated","ts":"update?: (mark: Mark) => boolean","java":["MarkView.update(): MarkViewUpdate","MarkView.update(MarkViewUpdate): MarkView"]}
+{"id":"MarkViewConstructor","status":"generated","ts":"(mark: Mark, view: EditorView, inline: boolean) => MarkView","java":["teavmfans.ts.prosemirror_view.MarkViewConstructor"],"line":623}
+{"id":"MarkViewDestroy","status":"generated","ts":"() => void","java":["teavmfans.ts.prosemirror_view.MarkViewDestroy"]}
+{"id":"MarkViewIgnoreMutation","status":"generated","ts":"(mutation: ViewMutationRecord) => boolean","java":["teavmfans.ts.prosemirror_view.MarkViewIgnoreMutation"]}
+{"id":"MarkViewUpdate","status":"generated","ts":"(mark: Mark) => boolean","java":["teavmfans.ts.prosemirror_view.MarkViewUpdate"]}
+{"id":"NodeView","status":"generated","java":["teavmfans.ts.prosemirror_view.NodeView"],"line":274}
+{"id":"NodeView.contentDOM","status":"generated","ts":"contentDOM?: HTMLElement | null","java":["NodeView.contentDOM(): HTMLElement","NodeView.contentDOM(HTMLElement): NodeView"]}
+{"id":"NodeView.deselectNode","status":"generated","ts":"deselectNode?: () => void","java":["NodeView.deselectNode(): NodeViewDeselectNode","NodeView.deselectNode(NodeViewDeselectNode): NodeView"]}
+{"id":"NodeView.destroy","status":"generated","ts":"destroy?: () => void","java":["NodeView.destroy(): NodeViewDestroy","NodeView.destroy(NodeViewDestroy): NodeView"]}
+{"id":"NodeView.dom","status":"generated","ts":"dom: HTMLElement","java":["NodeView.dom(): HTMLElement","NodeView.dom(HTMLElement): NodeView"]}
+{"id":"NodeView.ignoreMutation","status":"generated","ts":"ignoreMutation?: (mutation: ViewMutationRecord) => boolean","java":["NodeView.ignoreMutation(): NodeViewIgnoreMutation","NodeView.ignoreMutation(NodeViewIgnoreMutation): NodeView"]}
+{"id":"NodeView.multiType","status":"generated","ts":"multiType?: boolean","java":["NodeView.multiType(): Boolean","NodeView.multiType(boolean): NodeView"]}
+{"id":"NodeView.selectNode","status":"generated","ts":"selectNode?: () => void","java":["NodeView.selectNode(): NodeViewSelectNode","NodeView.selectNode(NodeViewSelectNode): NodeView"]}
+{"id":"NodeView.setSelection","status":"generated","ts":"setSelection?: (anchor: number, head: number, root: Document | ShadowRoot) => void","java":["NodeView.setSelection(): NodeViewSetSelection","NodeView.setSelection(NodeViewSetSelection): NodeView"]}
+{"id":"NodeView.stopEvent","status":"generated","ts":"stopEvent?: (event: Event) => boolean","java":["NodeView.stopEvent(): NodeViewStopEvent","NodeView.stopEvent(NodeViewStopEvent): NodeView"]}
+{"id":"NodeView.update","status":"generated","ts":"update?: (node: Node, decorations: readonly Decoration[], innerDecorations: DecorationSource) => boolean","java":["NodeView.update(): NodeViewUpdate","NodeView.update(NodeViewUpdate): NodeView"]}
+{"id":"NodeViewConstructor","status":"generated","ts":"(node: Node, view: EditorView, getPos: () => number | undefined, decorations: readonly Decoration[], innerDecorations: DecorationSource) => NodeView","java":["teavmfans.ts.prosemirror_view.NodeViewConstructor"],"line":618}
+{"id":"NodeViewConstructorGetPos","status":"simplified","reasons":["undefined-in-callback"],"ts":"() => number | undefined","java":["teavmfans.ts.prosemirror_view.NodeViewConstructorGetPos"]}
+{"id":"NodeViewDeselectNode","status":"generated","ts":"() => void","java":["teavmfans.ts.prosemirror_view.NodeViewDeselectNode"]}
+{"id":"NodeViewDestroy","status":"generated","ts":"() => void","java":["teavmfans.ts.prosemirror_view.NodeViewDestroy"]}
+{"id":"NodeViewIgnoreMutation","status":"generated","ts":"(mutation: ViewMutationRecord) => boolean","java":["teavmfans.ts.prosemirror_view.NodeViewIgnoreMutation"]}
+{"id":"NodeViewSelectNode","status":"generated","ts":"() => void","java":["teavmfans.ts.prosemirror_view.NodeViewSelectNode"]}
+{"id":"NodeViewSetSelection","status":"simplified","reasons":["union-in-callback"],"ts":"(anchor: number, head: number, root: Document | ShadowRoot) => void","java":["teavmfans.ts.prosemirror_view.NodeViewSetSelection"]}
+{"id":"NodeViewStopEvent","status":"generated","ts":"(event: Event) => boolean","java":["teavmfans.ts.prosemirror_view.NodeViewStopEvent"]}
+{"id":"NodeViewUpdate","status":"generated","ts":"(node: Node, decorations: readonly Decoration[], innerDecorations: DecorationSource) => boolean","java":["teavmfans.ts.prosemirror_view.NodeViewUpdate"]}
+{"id":"ViewMutationRecord","status":"generated","java":["teavmfans.ts.prosemirror_view.ViewMutationRecord"],"line":2}
+{"id":"ViewMutationRecord.attributeName","status":"generated","ts":"readonly attributeName?: string | null","java":["ViewMutationRecord.attributeName(): String"]}
+{"id":"ViewMutationRecord.oldValue","status":"generated","ts":"readonly oldValue?: string | null","java":["ViewMutationRecord.oldValue(): String"]}
+{"id":"ViewMutationRecord.target","status":"generated","ts":"readonly target: DOMNode","java":["ViewMutationRecord.target(): Node"]}
+{"id":"ViewMutationRecord.type","status":"generated","ts":"readonly type: \"childList\" | \"attributes\" | \"characterData\" | \"selection\"","java":["ViewMutationRecord.type(): String"]}
+{"id":"WidgetConstructor","status":"generated","ts":"((view: EditorView, getPos: () => number | undefined) => DOMNode) | DOMNode","java":["teavmfans.ts.prosemirror_view.WidgetConstructor"],"line":7}
+{"id":"WidgetConstructorFunction","status":"generated","ts":"(view: EditorView, getPos: () => number | undefined) => DOMNode","java":["teavmfans.ts.prosemirror_view.WidgetConstructorFunction"]}
+{"id":"WidgetConstructorFunctionGetPos","status":"simplified","reasons":["undefined-in-callback"],"ts":"() => number | undefined","java":["teavmfans.ts.prosemirror_view.WidgetConstructorFunctionGetPos"]}
+{"id":"prosemirror-state#AllSelection","status":"generated","java":["teavmfans.ts.prosemirror_state.AllSelection"],"line":694}
+{"id":"prosemirror-state#AllSelection.eq","status":"generated","ts":"eq(other: Selection) => boolean","java":["Selection.eq(Selection): boolean"]}
+{"id":"prosemirror-state#AllSelection.getBookmark","status":"generated","ts":"getBookmark() => { map(): any; resolve(doc: Node): AllSelection }","java":["Selection.getBookmark(): SelectionBookmark"]}
+{"id":"prosemirror-state#AllSelection.map","status":"generated","ts":"map(doc: Node) => AllSelection","java":["AllSelection.map(Node): AllSelection"]}
+{"id":"prosemirror-state#AllSelection.new","status":"generated","ts":"new (doc: Node) => any","java":["AllSelection(Node)"]}
+{"id":"prosemirror-state#AllSelection.replace","status":"generated","ts":"replace(tr: Transaction, content?: Slice) => void","java":["Selection.replace(Transaction): void","Selection.replace(Transaction, Slice): void"]}
+{"id":"prosemirror-state#AllSelection.toJSON","status":"generated","ts":"toJSON() => any","java":["Selection.toJSON(): JSObject"]}
+{"id":"prosemirror-state#Command","status":"generated","ts":"(state: EditorState, dispatch?: (tr: Transaction) => void, view?: EditorView) => boolean","java":["teavmfans.ts.prosemirror_state.Command"],"line":290}
+{"id":"prosemirror-state#CommandDispatch","status":"generated","ts":"(tr: Transaction) => void","java":["teavmfans.ts.prosemirror_state.CommandDispatch"]}
+{"id":"prosemirror-state#EditorState","status":"generated","java":["teavmfans.ts.prosemirror_state.EditorState"],"line":41}
+{"id":"prosemirror-state#EditorState.apply","status":"generated","ts":"apply(tr: Transaction) => EditorState","java":["EditorState.apply(Transaction): EditorState"]}
+{"id":"prosemirror-state#EditorState.applyTransaction","status":"generated","ts":"applyTransaction(rootTr: Transaction) => { state: EditorState; transactions: readonly Transaction[] }","java":["EditorState.applyTransaction(Transaction): EditorStateApplyTransaction"]}
+{"id":"prosemirror-state#EditorState.doc","status":"generated","ts":"doc: Node","java":["EditorState.doc(): Node","EditorState.doc(Node): void"]}
+{"id":"prosemirror-state#EditorState.plugins","status":"generated","ts":"get plugins(): readonly Plugin[]","java":["EditorState.plugins(): JSArrayReader<Plugin<JSObject>>"]}
+{"id":"prosemirror-state#EditorState.reconfigure","status":"generated","ts":"reconfigure(config: { plugins?: readonly Plugin[] }) => EditorState","java":["EditorState.reconfigure(EditorStateReconfigureConfig): EditorState"]}
+{"id":"prosemirror-state#EditorState.schema","status":"generated","ts":"get schema(): Schema","java":["EditorState.schema(): Schema"]}
+{"id":"prosemirror-state#EditorState.selection","status":"generated","ts":"selection: Selection","java":["EditorState.selection(): Selection","EditorState.selection(Selection): void"]}
+{"id":"prosemirror-state#EditorState.storedMarks","status":"generated","ts":"storedMarks: readonly Mark[] | null","java":["EditorState.storedMarks(): JSArrayReader<Mark>","EditorState.storedMarks(JSArrayReader<Mark>): void"]}
+{"id":"prosemirror-state#EditorState.toJSON","status":"generated","ts":"toJSON(pluginFields?: { [propName: string]: Plugin }) => any","java":["EditorState.toJSON(): JSObject","EditorState.toJSON(JSRecord<? extends Plugin<?>>): JSObject"]}
+{"id":"prosemirror-state#EditorState.tr","status":"generated","ts":"get tr(): Transaction","java":["EditorState.tr(): Transaction"]}
+{"id":"prosemirror-state#EditorState::create","status":"generated","ts":"create(config: EditorStateConfig) => EditorState","java":["EditorState.create(EditorStateConfig): EditorState static"]}
+{"id":"prosemirror-state#EditorState::fromJSON","status":"generated","ts":"fromJSON(config: { schema: Schema; plugins?: readonly Plugin[] }, json: any, pluginFields?: { [propName: string]: Plugin }) => EditorState","java":["EditorState.fromJSON(EditorStateFromJSONConfig, JSObject): EditorState static","EditorState.fromJSON(EditorStateFromJSONConfig, JSObject, JSRecord<? extends Plugin<?>>): EditorState static"]}
+{"id":"prosemirror-state#EditorStateApplyTransaction","status":"generated","java":["teavmfans.ts.prosemirror_state.EditorStateApplyTransaction"]}
+{"id":"prosemirror-state#EditorStateApplyTransaction.state","status":"generated","ts":"state: EditorState","java":["EditorStateApplyTransaction.state(): EditorState","EditorStateApplyTransaction.state(EditorState): EditorStateApplyTransaction"]}
+{"id":"prosemirror-state#EditorStateApplyTransaction.transactions","status":"generated","ts":"transactions: readonly Transaction[]","java":["EditorStateApplyTransaction.transactions(): JSArrayReader<Transaction>","EditorStateApplyTransaction.transactions(JSArrayReader<Transaction>): EditorStateApplyTransaction"]}
+{"id":"prosemirror-state#EditorStateConfig","status":"generated","java":["teavmfans.ts.prosemirror_state.EditorStateConfig"],"line":9}
+{"id":"prosemirror-state#EditorStateConfig.doc","status":"generated","ts":"doc?: Node","java":["EditorStateConfig.doc(): Node","EditorStateConfig.doc(Node): EditorStateConfig"]}
+{"id":"prosemirror-state#EditorStateConfig.plugins","status":"generated","ts":"plugins?: readonly Plugin[]","java":["EditorStateConfig.plugins(): JSArrayReader<Plugin<JSObject>>","EditorStateConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateConfig"]}
+{"id":"prosemirror-state#EditorStateConfig.schema","status":"generated","ts":"schema?: Schema","java":["EditorStateConfig.schema(): Schema","EditorStateConfig.schema(Schema): EditorStateConfig"]}
+{"id":"prosemirror-state#EditorStateConfig.selection","status":"generated","ts":"selection?: Selection","java":["EditorStateConfig.selection(): Selection","EditorStateConfig.selection(Selection): EditorStateConfig"]}
+{"id":"prosemirror-state#EditorStateConfig.storedMarks","status":"generated","ts":"storedMarks?: readonly Mark[] | null","java":["EditorStateConfig.storedMarks(): JSArrayReader<Mark>","EditorStateConfig.storedMarks(JSArrayReader<Mark>): EditorStateConfig"]}
+{"id":"prosemirror-state#EditorStateFromJSONConfig","status":"generated","java":["teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig"]}
+{"id":"prosemirror-state#EditorStateFromJSONConfig.plugins","status":"generated","ts":"plugins?: readonly Plugin[]","java":["EditorStateFromJSONConfig.plugins(): JSArrayReader<Plugin<JSObject>>","EditorStateFromJSONConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateFromJSONConfig"]}
+{"id":"prosemirror-state#EditorStateFromJSONConfig.schema","status":"generated","ts":"schema: Schema","java":["EditorStateFromJSONConfig.schema(): Schema","EditorStateFromJSONConfig.schema(Schema): EditorStateFromJSONConfig"]}
+{"id":"prosemirror-state#EditorStateReconfigureConfig","status":"generated","java":["teavmfans.ts.prosemirror_state.EditorStateReconfigureConfig"]}
+{"id":"prosemirror-state#EditorStateReconfigureConfig.plugins","status":"generated","ts":"plugins?: readonly Plugin[]","java":["EditorStateReconfigureConfig.plugins(): JSArrayReader<Plugin<JSObject>>","EditorStateReconfigureConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateReconfigureConfig"]}
+{"id":"prosemirror-state#NodeBookmark","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.prosemirror_state.NodeBookmark"],"line":682}
+{"id":"prosemirror-state#NodeBookmark.anchor","status":"generated","ts":"readonly anchor: number","java":["NodeBookmark.anchor(): int"]}
+{"id":"prosemirror-state#NodeBookmark.map","status":"generated","ts":"map(mapping: Mappable) => TextBookmark | NodeBookmark","java":["NodeBookmark.map(Mappable): SelectionBookmark"]}
+{"id":"prosemirror-state#NodeBookmark.resolve","status":"generated","ts":"resolve(doc: Node) => Selection | NodeSelection","java":["NodeBookmark.resolve(Node): NodeSelectionOrSelection"]}
+{"id":"prosemirror-state#NodeSelection","status":"generated","java":["teavmfans.ts.prosemirror_state.NodeSelection"],"line":657}
+{"id":"prosemirror-state#NodeSelection.content","status":"generated","ts":"content() => Slice","java":["Selection.content(): Slice"]}
+{"id":"prosemirror-state#NodeSelection.eq","status":"generated","ts":"eq(other: Selection) => boolean","java":["Selection.eq(Selection): boolean"]}
+{"id":"prosemirror-state#NodeSelection.getBookmark","status":"generated","ts":"getBookmark() => NodeBookmark","java":["Selection.getBookmark(): SelectionBookmark"]}
+{"id":"prosemirror-state#NodeSelection.map","status":"generated","ts":"map(doc: Node, mapping: Mappable) => Selection","java":["Selection.map(Node, Mappable): Selection"]}
+{"id":"prosemirror-state#NodeSelection.new","status":"generated","ts":"new ($pos: ResolvedPos) => any","java":["NodeSelection(ResolvedPos)"]}
+{"id":"prosemirror-state#NodeSelection.node","status":"generated","ts":"node: Node","java":["NodeSelection.node(): Node","NodeSelection.node(Node): void"]}
+{"id":"prosemirror-state#NodeSelection.toJSON","status":"generated","ts":"toJSON() => any","java":["Selection.toJSON(): JSObject"]}
+{"id":"prosemirror-state#NodeSelection::create","status":"generated","ts":"create(doc: Node, from: number) => NodeSelection","java":["NodeSelection.create(Node, int): NodeSelection static"]}
+{"id":"prosemirror-state#NodeSelection::isSelectable","status":"generated","ts":"isSelectable(node: Node) => boolean","java":["NodeSelection.isSelectable(Node): boolean static"]}
+{"id":"prosemirror-state#Plugin","status":"generated","java":["teavmfans.ts.prosemirror_state.Plugin"],"line":202}
+{"id":"prosemirror-state#Plugin.getState","status":"generated","ts":"getState(state: EditorState) => PluginState | undefined","java":["Plugin.getState(EditorState): TPluginState"]}
+{"id":"prosemirror-state#Plugin.new","status":"generated","ts":"new (spec: PluginSpec<PluginState>) => any","java":["Plugin(PluginSpec<TPluginState>)"]}
+{"id":"prosemirror-state#Plugin.props","status":"generated","ts":"readonly props: EditorProps<Plugin<PluginState>>","java":["Plugin.props(): EditorProps"]}
+{"id":"prosemirror-state#Plugin.spec","status":"generated","ts":"readonly spec: PluginSpec<PluginState>","java":["Plugin.spec(): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginKey","status":"generated","java":["teavmfans.ts.prosemirror_state.PluginKey"],"line":262}
+{"id":"prosemirror-state#PluginKey.get","status":"generated","ts":"get(state: EditorState) => Plugin<PluginState> | undefined","java":["PluginKey.get(EditorState): Plugin<TPluginState>"]}
+{"id":"prosemirror-state#PluginKey.getState","status":"generated","ts":"getState(state: EditorState) => PluginState | undefined","java":["PluginKey.getState(EditorState): TPluginState"]}
+{"id":"prosemirror-state#PluginKey.new","status":"generated","ts":"new (name?: string) => any","java":["PluginKey()","PluginKey(String)"]}
+{"id":"prosemirror-state#PluginSpec","status":"generated","java":["teavmfans.ts.prosemirror_state.PluginSpec"],"line":135}
+{"id":"prosemirror-state#PluginSpec.[index]","status":"generated","ts":"[key: string]: any"}
+{"id":"prosemirror-state#PluginSpec.appendTransaction","status":"generated","ts":"appendTransaction?: (transactions: readonly Transaction[], oldState: EditorState, newState: EditorState) => Transaction | null | undefined","java":["PluginSpec.appendTransaction(): PluginSpecAppendTransaction","PluginSpec.appendTransaction(PluginSpecAppendTransaction): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpec.filterTransaction","status":"generated","ts":"filterTransaction?: (tr: Transaction, state: EditorState) => boolean","java":["PluginSpec.filterTransaction(): PluginSpecFilterTransaction","PluginSpec.filterTransaction(PluginSpecFilterTransaction): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpec.key","status":"generated","ts":"key?: PluginKey","java":["PluginSpec.key(): PluginKey<JSObject>","PluginSpec.key(PluginKey<?>): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpec.props","status":"generated","ts":"props?: EditorProps<Plugin<PluginState>>","java":["PluginSpec.props(): EditorProps","PluginSpec.props(EditorProps): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpec.state","status":"generated","ts":"state?: StateField<PluginState>","java":["PluginSpec.state(): StateField<TPluginState>","PluginSpec.state(StateField<TPluginState>): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpec.view","status":"generated","ts":"view?: (view: EditorView) => PluginView","java":["PluginSpec.view(): PluginSpecView","PluginSpec.view(PluginSpecView): PluginSpec<TPluginState>"]}
+{"id":"prosemirror-state#PluginSpecAppendTransaction","status":"generated","ts":"(transactions: readonly Transaction[], oldState: EditorState, newState: EditorState) => Transaction | null | undefined","java":["teavmfans.ts.prosemirror_state.PluginSpecAppendTransaction"]}
+{"id":"prosemirror-state#PluginSpecFilterTransaction","status":"generated","ts":"(tr: Transaction, state: EditorState) => boolean","java":["teavmfans.ts.prosemirror_state.PluginSpecFilterTransaction"]}
+{"id":"prosemirror-state#PluginSpecView","status":"generated","ts":"(view: EditorView) => PluginView","java":["teavmfans.ts.prosemirror_state.PluginSpecView"]}
+{"id":"prosemirror-state#PluginView","status":"generated","java":["teavmfans.ts.prosemirror_state.PluginView"],"line":186}
+{"id":"prosemirror-state#PluginView.destroy","status":"generated","ts":"destroy?: () => void","java":["PluginView.destroy(): PluginViewDestroy","PluginView.destroy(PluginViewDestroy): PluginView"]}
+{"id":"prosemirror-state#PluginView.update","status":"generated","ts":"update?: (view: EditorView, prevState: EditorState) => void","java":["PluginView.update(): PluginViewUpdate","PluginView.update(PluginViewUpdate): PluginView"]}
+{"id":"prosemirror-state#PluginViewDestroy","status":"generated","ts":"() => void","java":["teavmfans.ts.prosemirror_state.PluginViewDestroy"]}
+{"id":"prosemirror-state#PluginViewUpdate","status":"generated","ts":"(view: EditorView, prevState: EditorState) => void","java":["teavmfans.ts.prosemirror_state.PluginViewUpdate"]}
+{"id":"prosemirror-state#Selection","status":"generated","java":["teavmfans.ts.prosemirror_state.Selection"],"line":417}
+{"id":"prosemirror-state#Selection.$anchor","status":"generated","ts":"readonly $anchor: ResolvedPos","java":["Selection.$anchor(): ResolvedPos"]}
+{"id":"prosemirror-state#Selection.$from","status":"generated","ts":"get $from(): ResolvedPos","java":["Selection.$from(): ResolvedPos"]}
+{"id":"prosemirror-state#Selection.$head","status":"generated","ts":"readonly $head: ResolvedPos","java":["Selection.$head(): ResolvedPos"]}
+{"id":"prosemirror-state#Selection.$to","status":"generated","ts":"get $to(): ResolvedPos","java":["Selection.$to(): ResolvedPos"]}
+{"id":"prosemirror-state#Selection.anchor","status":"generated","ts":"get anchor(): number","java":["Selection.anchor(): int"]}
+{"id":"prosemirror-state#Selection.content","status":"generated","ts":"content() => Slice","java":["Selection.content(): Slice"]}
+{"id":"prosemirror-state#Selection.empty","status":"generated","ts":"get empty(): boolean","java":["Selection.empty(): boolean"]}
+{"id":"prosemirror-state#Selection.eq","status":"generated","ts":"eq(selection: Selection) => boolean","java":["Selection.eq(Selection): boolean"]}
+{"id":"prosemirror-state#Selection.from","status":"generated","ts":"get from(): number","java":["Selection.from(): int"]}
+{"id":"prosemirror-state#Selection.getBookmark","status":"generated","ts":"getBookmark() => SelectionBookmark","java":["Selection.getBookmark(): SelectionBookmark"]}
+{"id":"prosemirror-state#Selection.head","status":"generated","ts":"get head(): number","java":["Selection.head(): int"]}
+{"id":"prosemirror-state#Selection.map","status":"generated","ts":"map(doc: Node, mapping: Mappable) => Selection","java":["Selection.map(Node, Mappable): Selection"]}
+{"id":"prosemirror-state#Selection.ranges","status":"generated","ts":"ranges: readonly SelectionRange[]","java":["Selection.ranges(): JSArrayReader<SelectionRange>","Selection.ranges(JSArrayReader<SelectionRange>): void"]}
+{"id":"prosemirror-state#Selection.replace","status":"generated","ts":"replace(tr: Transaction, content?: Slice) => void","java":["Selection.replace(Transaction): void","Selection.replace(Transaction, Slice): void"]}
+{"id":"prosemirror-state#Selection.replaceWith","status":"generated","ts":"replaceWith(tr: Transaction, node: Node) => void","java":["Selection.replaceWith(Transaction, Node): void"]}
+{"id":"prosemirror-state#Selection.to","status":"generated","ts":"get to(): number","java":["Selection.to(): int"]}
+{"id":"prosemirror-state#Selection.toJSON","status":"generated","ts":"toJSON() => any","java":["Selection.toJSON(): JSObject"]}
+{"id":"prosemirror-state#Selection.visible","status":"generated","ts":"visible: boolean","java":["Selection.visible(): boolean","Selection.visible(boolean): void"]}
+{"id":"prosemirror-state#Selection::atEnd","status":"generated","ts":"atEnd(doc: Node) => Selection","java":["Selection.atEnd(Node): Selection static"]}
+{"id":"prosemirror-state#Selection::atStart","status":"generated","ts":"atStart(doc: Node) => Selection","java":["Selection.atStart(Node): Selection static"]}
+{"id":"prosemirror-state#Selection::findFrom","status":"generated","ts":"findFrom($pos: ResolvedPos, dir: number, textOnly?: boolean) => Selection | null","java":["Selection.findFrom(ResolvedPos, int): Selection static","Selection.findFrom(ResolvedPos, int, boolean): Selection static"]}
+{"id":"prosemirror-state#Selection::fromJSON","status":"generated","ts":"fromJSON(doc: Node, json: any) => Selection","java":["Selection.fromJSON(Node, JSObject): Selection static"]}
+{"id":"prosemirror-state#Selection::jsonID","status":"generated","ts":"jsonID(id: string, selectionClass: { fromJSON: (doc: Node, json: any) => Selection }) => { fromJSON: (doc: Node, json: any) => Selection }","java":["Selection.jsonID(String, SelectionJsonIDSelectionClass): SelectionJsonID static"]}
+{"id":"prosemirror-state#Selection::near","status":"generated","ts":"near($pos: ResolvedPos, bias?: number) => Selection","java":["Selection.near(ResolvedPos): Selection static","Selection.near(ResolvedPos, int): Selection static"]}
+{"id":"prosemirror-state#SelectionBookmark","status":"generated","java":["teavmfans.ts.prosemirror_state.SelectionBookmark"],"line":570}
+{"id":"prosemirror-state#SelectionBookmark.map","status":"generated","ts":"map: (mapping: Mappable) => SelectionBookmark","java":["SelectionBookmark.map(Mappable): SelectionBookmark"]}
+{"id":"prosemirror-state#SelectionBookmark.map","status":"generated","ts":"map: (mapping: Mappable) => SelectionBookmark","java":["SelectionBookmark.map(SelectionBookmarkMap): SelectionBookmark"]}
+{"id":"prosemirror-state#SelectionBookmark.resolve","status":"generated","ts":"resolve: (doc: Node) => Selection","java":["SelectionBookmark.resolve(Node): Selection"]}
+{"id":"prosemirror-state#SelectionBookmark.resolve","status":"generated","ts":"resolve: (doc: Node) => Selection","java":["SelectionBookmark.resolve(SelectionBookmarkResolve): SelectionBookmark"]}
+{"id":"prosemirror-state#SelectionBookmarkMap","status":"generated","ts":"(mapping: Mappable) => SelectionBookmark","java":["teavmfans.ts.prosemirror_state.SelectionBookmarkMap"]}
+{"id":"prosemirror-state#SelectionBookmarkResolve","status":"generated","ts":"(doc: Node) => Selection","java":["teavmfans.ts.prosemirror_state.SelectionBookmarkResolve"]}
+{"id":"prosemirror-state#SelectionJsonID","status":"generated","java":["teavmfans.ts.prosemirror_state.SelectionJsonID"]}
+{"id":"prosemirror-state#SelectionJsonID.fromJSON","status":"generated","ts":"fromJSON: (doc: Node, json: any) => Selection","java":["SelectionJsonID.fromJSON(Node, JSObject): Selection"]}
+{"id":"prosemirror-state#SelectionJsonID.fromJSON","status":"generated","ts":"fromJSON: (doc: Node, json: any) => Selection","java":["SelectionJsonID.fromJSON(SelectionJsonIDFromJSON): SelectionJsonID"]}
+{"id":"prosemirror-state#SelectionJsonIDFromJSON","status":"generated","ts":"(doc: Node, json: any) => Selection","java":["teavmfans.ts.prosemirror_state.SelectionJsonIDFromJSON"]}
+{"id":"prosemirror-state#SelectionJsonIDSelectionClass","status":"generated","java":["teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClass"]}
+{"id":"prosemirror-state#SelectionJsonIDSelectionClass.fromJSON","status":"generated","ts":"fromJSON: (doc: Node, json: any) => Selection","java":["SelectionJsonIDSelectionClass.fromJSON(Node, JSObject): Selection"]}
+{"id":"prosemirror-state#SelectionJsonIDSelectionClass.fromJSON","status":"generated","ts":"fromJSON: (doc: Node, json: any) => Selection","java":["SelectionJsonIDSelectionClass.fromJSON(SelectionJsonIDSelectionClassFromJSON): SelectionJsonIDSelectionClass"]}
+{"id":"prosemirror-state#SelectionJsonIDSelectionClassFromJSON","status":"generated","ts":"(doc: Node, json: any) => Selection","java":["teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClassFromJSON"]}
+{"id":"prosemirror-state#SelectionRange","status":"generated","java":["teavmfans.ts.prosemirror_state.SelectionRange"],"line":586}
+{"id":"prosemirror-state#SelectionRange.$from","status":"generated","ts":"readonly $from: ResolvedPos","java":["SelectionRange.$from(): ResolvedPos"]}
+{"id":"prosemirror-state#SelectionRange.$to","status":"generated","ts":"readonly $to: ResolvedPos","java":["SelectionRange.$to(): ResolvedPos"]}
+{"id":"prosemirror-state#SelectionRange.new","status":"generated","ts":"new ($from: ResolvedPos, $to: ResolvedPos) => any","java":["SelectionRange(ResolvedPos, ResolvedPos)"]}
+{"id":"prosemirror-state#StateField","status":"generated","java":["teavmfans.ts.prosemirror_state.StateField"],"line":230}
+{"id":"prosemirror-state#StateField.apply","status":"generated","ts":"apply: (tr: Transaction, value: T, oldState: EditorState, newState: EditorState) => T","java":["StateField.apply(Transaction, T, EditorState, EditorState): T"]}
+{"id":"prosemirror-state#StateField.apply","status":"generated","ts":"apply: (tr: Transaction, value: T, oldState: EditorState, newState: EditorState) => T","java":["StateField.apply(StateFieldApply<T>): StateField<T>"]}
+{"id":"prosemirror-state#StateField.fromJSON","status":"generated","ts":"fromJSON?: (config: EditorStateConfig, value: any, state: EditorState) => T","java":["StateField.fromJSON(): StateFieldFromJSON<T>","StateField.fromJSON(StateFieldFromJSON<T>): StateField<T>"]}
+{"id":"prosemirror-state#StateField.init","status":"generated","ts":"init: (config: EditorStateConfig, instance: EditorState) => T","java":["StateField.init(EditorStateConfig, EditorState): T"]}
+{"id":"prosemirror-state#StateField.init","status":"generated","ts":"init: (config: EditorStateConfig, instance: EditorState) => T","java":["StateField.init(StateFieldInit<T>): StateField<T>"]}
+{"id":"prosemirror-state#StateField.toJSON","status":"generated","ts":"toJSON?: (value: T) => any","java":["StateField.toJSON(): StateFieldToJSON<T>","StateField.toJSON(StateFieldToJSON<T>): StateField<T>"]}
+{"id":"prosemirror-state#StateFieldApply","status":"generated","ts":"(tr: Transaction, value: T, oldState: EditorState, newState: EditorState) => T","java":["teavmfans.ts.prosemirror_state.StateFieldApply"]}
+{"id":"prosemirror-state#StateFieldFromJSON","status":"generated","ts":"(config: EditorStateConfig, value: any, state: EditorState) => T","java":["teavmfans.ts.prosemirror_state.StateFieldFromJSON"]}
+{"id":"prosemirror-state#StateFieldInit","status":"generated","ts":"(config: EditorStateConfig, instance: EditorState) => T","java":["teavmfans.ts.prosemirror_state.StateFieldInit"]}
+{"id":"prosemirror-state#StateFieldToJSON","status":"generated","ts":"(value: T) => any","java":["teavmfans.ts.prosemirror_state.StateFieldToJSON"]}
+{"id":"prosemirror-state#TextBookmark","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.prosemirror_state.TextBookmark"],"line":643}
+{"id":"prosemirror-state#TextBookmark.anchor","status":"generated","ts":"readonly anchor: number","java":["TextBookmark.anchor(): int"]}
+{"id":"prosemirror-state#TextBookmark.head","status":"generated","ts":"readonly head: number","java":["TextBookmark.head(): int"]}
+{"id":"prosemirror-state#TextBookmark.map","status":"generated","ts":"map(mapping: Mappable) => TextBookmark","java":["TextBookmark.map(Mappable): TextBookmark"]}
+{"id":"prosemirror-state#TextBookmark.resolve","status":"generated","ts":"resolve(doc: Node) => Selection","java":["TextBookmark.resolve(Node): Selection"]}
+{"id":"prosemirror-state#TextSelection","status":"generated","java":["teavmfans.ts.prosemirror_state.TextSelection"],"line":614}
+{"id":"prosemirror-state#TextSelection.$cursor","status":"generated","ts":"get $cursor(): ResolvedPos | null","java":["TextSelection.$cursor(): ResolvedPos"]}
+{"id":"prosemirror-state#TextSelection.eq","status":"generated","ts":"eq(other: Selection) => boolean","java":["Selection.eq(Selection): boolean"]}
+{"id":"prosemirror-state#TextSelection.getBookmark","status":"generated","ts":"getBookmark() => TextBookmark","java":["Selection.getBookmark(): SelectionBookmark"]}
+{"id":"prosemirror-state#TextSelection.map","status":"generated","ts":"map(doc: Node, mapping: Mappable) => Selection","java":["Selection.map(Node, Mappable): Selection"]}
+{"id":"prosemirror-state#TextSelection.new","status":"generated","ts":"new ($anchor: ResolvedPos, $head?: ResolvedPos) => any","java":["TextSelection(ResolvedPos)","TextSelection(ResolvedPos, ResolvedPos)"]}
+{"id":"prosemirror-state#TextSelection.replace","status":"generated","ts":"replace(tr: Transaction, content?: Slice) => void","java":["Selection.replace(Transaction): void","Selection.replace(Transaction, Slice): void"]}
+{"id":"prosemirror-state#TextSelection.toJSON","status":"generated","ts":"toJSON() => any","java":["Selection.toJSON(): JSObject"]}
+{"id":"prosemirror-state#TextSelection::between","status":"generated","ts":"between($anchor: ResolvedPos, $head: ResolvedPos, bias?: number) => Selection","java":["TextSelection.between(ResolvedPos, ResolvedPos): Selection static","TextSelection.between(ResolvedPos, ResolvedPos, int): Selection static"]}
+{"id":"prosemirror-state#TextSelection::create","status":"generated","ts":"create(doc: Node, anchor: number, head?: number) => TextSelection","java":["TextSelection.create(Node, int): TextSelection static","TextSelection.create(Node, int, int): TextSelection static"]}
+{"id":"prosemirror-state#Transaction","status":"generated","java":["teavmfans.ts.prosemirror_state.Transaction"],"line":313}
+{"id":"prosemirror-state#Transaction.addStoredMark","status":"generated","ts":"addStoredMark(mark: Mark) => this","java":["Transaction.addStoredMark(Mark): Transaction"]}
+{"id":"prosemirror-state#Transaction.curSelection","status":"skipped","reasons":["private"],"ts":"private curSelection"}
+{"id":"prosemirror-state#Transaction.curSelectionFor","status":"skipped","reasons":["private"],"ts":"private curSelectionFor"}
+{"id":"prosemirror-state#Transaction.deleteSelection","status":"generated","ts":"deleteSelection() => this","java":["Transaction.deleteSelection(): Transaction"]}
+{"id":"prosemirror-state#Transaction.ensureMarks","status":"generated","ts":"ensureMarks(marks: readonly Mark[]) => this","java":["Transaction.ensureMarks(JSArrayReader<Mark>): Transaction"]}
+{"id":"prosemirror-state#Transaction.getMeta","status":"generated","ts":"getMeta(key: string | Plugin | PluginKey) => any","java":["Transaction.getMeta(String): JSObject","Transaction.getMeta(Plugin<?>): JSObject","Transaction.getMeta(PluginKey<?>): JSObject"]}
+{"id":"prosemirror-state#Transaction.insertText","status":"generated","ts":"insertText(text: string, from?: number, to?: number) => this","java":["Transaction.insertText(String): Transaction","Transaction.insertText(String, int): Transaction","Transaction.insertText(String, int, int): Transaction"]}
+{"id":"prosemirror-state#Transaction.isGeneric","status":"generated","ts":"get isGeneric(): boolean","java":["Transaction.isGeneric(): boolean"]}
+{"id":"prosemirror-state#Transaction.meta","status":"skipped","reasons":["private"],"ts":"private meta"}
+{"id":"prosemirror-state#Transaction.removeStoredMark","status":"generated","ts":"removeStoredMark(mark: Mark | MarkType) => this","java":["Transaction.removeStoredMark(Mark): Transaction","Transaction.removeStoredMark(MarkType): Transaction"]}
+{"id":"prosemirror-state#Transaction.replaceSelection","status":"generated","ts":"replaceSelection(slice: Slice) => this","java":["Transaction.replaceSelection(Slice): Transaction"]}
+{"id":"prosemirror-state#Transaction.replaceSelectionWith","status":"generated","ts":"replaceSelectionWith(node: Node, inheritMarks?: boolean) => this","java":["Transaction.replaceSelectionWith(Node): Transaction","Transaction.replaceSelectionWith(Node, boolean): Transaction"]}
+{"id":"prosemirror-state#Transaction.scrollIntoView","status":"generated","ts":"scrollIntoView() => this","java":["Transaction.scrollIntoView(): Transaction"]}
+{"id":"prosemirror-state#Transaction.scrolledIntoView","status":"generated","ts":"get scrolledIntoView(): boolean","java":["Transaction.scrolledIntoView(): boolean"]}
+{"id":"prosemirror-state#Transaction.selection","status":"generated","ts":"get selection(): Selection","java":["Transaction.selection(): Selection"]}
+{"id":"prosemirror-state#Transaction.selectionSet","status":"generated","ts":"get selectionSet(): boolean","java":["Transaction.selectionSet(): boolean"]}
+{"id":"prosemirror-state#Transaction.setMeta","status":"generated","ts":"setMeta(key: string | Plugin | PluginKey, value: any) => this","java":["Transaction.setMeta(String, JSObject): Transaction","Transaction.setMeta(Plugin<?>, JSObject): Transaction","Transaction.setMeta(PluginKey<?>, JSObject): Transaction"]}
+{"id":"prosemirror-state#Transaction.setSelection","status":"generated","ts":"setSelection(selection: Selection) => this","java":["Transaction.setSelection(Selection): Transaction"]}
+{"id":"prosemirror-state#Transaction.setStoredMarks","status":"generated","ts":"setStoredMarks(marks: readonly Mark[] | null) => this","java":["Transaction.setStoredMarks(JSArrayReader<Mark>): Transaction"]}
+{"id":"prosemirror-state#Transaction.setTime","status":"generated","ts":"setTime(time: number) => this","java":["Transaction.setTime(double): Transaction"]}
+{"id":"prosemirror-state#Transaction.storedMarks","status":"generated","ts":"storedMarks: readonly Mark[] | null","java":["Transaction.storedMarks(): JSArrayReader<Mark>","Transaction.storedMarks(JSArrayReader<Mark>): void"]}
+{"id":"prosemirror-state#Transaction.storedMarksSet","status":"generated","ts":"get storedMarksSet(): boolean","java":["Transaction.storedMarksSet(): boolean"]}
+{"id":"prosemirror-state#Transaction.time","status":"generated","ts":"time: number","java":["Transaction.time(): double","Transaction.time(double): void"]}
+{"id":"prosemirror-state#Transaction.updated","status":"skipped","reasons":["private"],"ts":"private updated"}

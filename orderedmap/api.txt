@@ -1,0 +1,27 @@
+teavmfans.ts.orderedmap.Functions statics
+teavmfans.ts.orderedmap.Functions.of(OrderedMapForEachFn<?>): JSFunction static
+teavmfans.ts.orderedmap.MapLike union
+teavmfans.ts.orderedmap.MapLike.OfOrderedMap(OrderedMap<JSObject>)
+teavmfans.ts.orderedmap.MapLike.OfRecord(JSRecord<JSObject>)
+teavmfans.ts.orderedmap.OrderedMap class
+teavmfans.ts.orderedmap.OrderedMap.addBefore(String, String, T): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.addToEnd(String, T): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.addToStart(String, T): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.append(JSRecord<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.append(OrderedMap<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.forEach(OrderedMapForEachFn<T>): void
+teavmfans.ts.orderedmap.OrderedMap.from(JSRecord<T>): OrderedMap<T> static
+teavmfans.ts.orderedmap.OrderedMap.from(OrderedMap<T>): OrderedMap<T> static
+teavmfans.ts.orderedmap.OrderedMap.get(String): T
+teavmfans.ts.orderedmap.OrderedMap.prepend(JSRecord<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.prepend(OrderedMap<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.remove(String): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.size(): int
+teavmfans.ts.orderedmap.OrderedMap.subtract(JSRecord<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.subtract(OrderedMap<T>): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.toObject(): JSRecord<T>
+teavmfans.ts.orderedmap.OrderedMap.update(String, T): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMap.update(String, T, String): OrderedMap<T>
+teavmfans.ts.orderedmap.OrderedMapForEachFn functor
+teavmfans.ts.orderedmap.OrderedMapForEachFn.call(String, T): JSObject
+teavmfans.ts.orderedmap.OrderedMapForEachFn.js(OrderedMapForEachFn<T>): JSFunction static

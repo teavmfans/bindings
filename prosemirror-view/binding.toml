@@ -1,0 +1,24 @@
+# The TypeScript declarations of prosemirror-view as TeaVM bindings.
+npm = "prosemirror-view"
+version = "1.44.4"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.prosemirror_view"
+artifact = "teavmfans-ts-prosemirror_view"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+allowed = []
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"
+
+# The page the editor works on.
+happyDomVersion = "21.0.4"
+
+# Imports this package and is imported by it.
+[[together]]
+npm = "prosemirror-state"
+version = "1.4.4"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.prosemirror_state"

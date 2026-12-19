@@ -7,3 +7,8 @@ prp/
 .idea/
 *.iml
 curation/
+.env
+*.key
+*.pem
+*.p12
+credentials.json

@@ -1,0 +1,232 @@
+teavmfans.ts.prosemirror_transform.AddMarkStep class : Step
+teavmfans.ts.prosemirror_transform.AddMarkStep(int, int, Mark)
+teavmfans.ts.prosemirror_transform.AddMarkStep.from(): int
+teavmfans.ts.prosemirror_transform.AddMarkStep.mark(): Mark
+teavmfans.ts.prosemirror_transform.AddMarkStep.to(): int
+teavmfans.ts.prosemirror_transform.AddNodeMarkStep class : Step
+teavmfans.ts.prosemirror_transform.AddNodeMarkStep(int, Mark)
+teavmfans.ts.prosemirror_transform.AddNodeMarkStep.mark(): Mark
+teavmfans.ts.prosemirror_transform.AddNodeMarkStep.pos(): int
+teavmfans.ts.prosemirror_transform.AttrStep class : Step
+teavmfans.ts.prosemirror_transform.AttrStep(int, String, JSObject)
+teavmfans.ts.prosemirror_transform.AttrStep.attr(): String
+teavmfans.ts.prosemirror_transform.AttrStep.fromJSON(Schema, JSObject): AttrStep static
+teavmfans.ts.prosemirror_transform.AttrStep.invert(Node): AttrStep
+teavmfans.ts.prosemirror_transform.AttrStep.map(Mappable): AttrStep
+teavmfans.ts.prosemirror_transform.AttrStep.pos(): int
+teavmfans.ts.prosemirror_transform.AttrStep.value(): JSObject
+teavmfans.ts.prosemirror_transform.DocAttrStep class : Step
+teavmfans.ts.prosemirror_transform.DocAttrStep(String, JSObject)
+teavmfans.ts.prosemirror_transform.DocAttrStep.attr(): String
+teavmfans.ts.prosemirror_transform.DocAttrStep.fromJSON(Schema, JSObject): DocAttrStep static
+teavmfans.ts.prosemirror_transform.DocAttrStep.invert(Node): DocAttrStep
+teavmfans.ts.prosemirror_transform.DocAttrStep.map(Mappable): DocAttrStep
+teavmfans.ts.prosemirror_transform.DocAttrStep.value(): JSObject
+teavmfans.ts.prosemirror_transform.Functions statics
+teavmfans.ts.prosemirror_transform.Functions.of(MappableMap): JSFunction static
+teavmfans.ts.prosemirror_transform.Functions.of(MappableMapResult): JSFunction static
+teavmfans.ts.prosemirror_transform.Functions.of(StepMapForEachF): JSFunction static
+teavmfans.ts.prosemirror_transform.Functions.of(TransformSetBlockTypeAttrs): JSFunction static
+teavmfans.ts.prosemirror_transform.MapResult class
+teavmfans.ts.prosemirror_transform.MapResult()
+teavmfans.ts.prosemirror_transform.MapResult.deleted(): boolean
+teavmfans.ts.prosemirror_transform.MapResult.deletedAcross(): boolean
+teavmfans.ts.prosemirror_transform.MapResult.deletedAfter(): boolean
+teavmfans.ts.prosemirror_transform.MapResult.deletedBefore(): boolean
+teavmfans.ts.prosemirror_transform.MapResult.pos(): int
+teavmfans.ts.prosemirror_transform.Mappable interface
+teavmfans.ts.prosemirror_transform.Mappable.map(MappableMap): Mappable
+teavmfans.ts.prosemirror_transform.Mappable.map(int): int
+teavmfans.ts.prosemirror_transform.Mappable.map(int, int): int
+teavmfans.ts.prosemirror_transform.Mappable.mapResult(MappableMapResult): Mappable
+teavmfans.ts.prosemirror_transform.Mappable.mapResult(int): MapResult
+teavmfans.ts.prosemirror_transform.Mappable.mapResult(int, int): MapResult
+teavmfans.ts.prosemirror_transform.MappableMap functor
+teavmfans.ts.prosemirror_transform.MappableMap.call(int, JSObject): int
+teavmfans.ts.prosemirror_transform.MappableMap.js(MappableMap): JSFunction static
+teavmfans.ts.prosemirror_transform.MappableMapResult functor
+teavmfans.ts.prosemirror_transform.MappableMapResult.call(int, JSObject): MapResult
+teavmfans.ts.prosemirror_transform.MappableMapResult.js(MappableMapResult): JSFunction static
+teavmfans.ts.prosemirror_transform.Mapping class : Mappable
+teavmfans.ts.prosemirror_transform.Mapping()
+teavmfans.ts.prosemirror_transform.Mapping(JSArrayReader<StepMap>)
+teavmfans.ts.prosemirror_transform.Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>)
+teavmfans.ts.prosemirror_transform.Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>, int)
+teavmfans.ts.prosemirror_transform.Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>, int, int)
+teavmfans.ts.prosemirror_transform.Mapping.appendMap(StepMap): void
+teavmfans.ts.prosemirror_transform.Mapping.appendMap(StepMap, int): void
+teavmfans.ts.prosemirror_transform.Mapping.appendMapping(Mapping): void
+teavmfans.ts.prosemirror_transform.Mapping.appendMappingInverted(Mapping): void
+teavmfans.ts.prosemirror_transform.Mapping.from(): int
+teavmfans.ts.prosemirror_transform.Mapping.from(int): void
+teavmfans.ts.prosemirror_transform.Mapping.getMirror(int): Integer
+teavmfans.ts.prosemirror_transform.Mapping.invert(): Mapping
+teavmfans.ts.prosemirror_transform.Mapping.map(int): int
+teavmfans.ts.prosemirror_transform.Mapping.map(int, int): int
+teavmfans.ts.prosemirror_transform.Mapping.mapResult(int): MapResult
+teavmfans.ts.prosemirror_transform.Mapping.mapResult(int, int): MapResult
+teavmfans.ts.prosemirror_transform.Mapping.maps(): JSArrayReader<StepMap>
+teavmfans.ts.prosemirror_transform.Mapping.slice(): Mapping
+teavmfans.ts.prosemirror_transform.Mapping.slice(int): Mapping
+teavmfans.ts.prosemirror_transform.Mapping.slice(int, int): Mapping
+teavmfans.ts.prosemirror_transform.Mapping.to(): int
+teavmfans.ts.prosemirror_transform.Mapping.to(int): void
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform statics
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.canJoin(Node, int): boolean static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.canSplit(Node, int): boolean static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.canSplit(Node, int, int): boolean static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.canSplit(Node, int, int, JSArray<ProsemirrorTransformCanSplitTypesAfter>): boolean static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.dropPoint(Node, int, Slice): Integer static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.findWrapping(NodeRange, NodeType): JSArray<ProsemirrorTransformFindWrapping> static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.findWrapping(NodeRange, NodeType, JSRecord<?>): JSArray<ProsemirrorTransformFindWrapping> static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.findWrapping(NodeRange, NodeType, JSRecord<?>, NodeRange): JSArray<ProsemirrorTransformFindWrapping> static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.insertPoint(Node, int, NodeType): Integer static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.joinPoint(Node, int): Integer static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.joinPoint(Node, int, int): Integer static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.liftTarget(NodeRange): Integer static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.replaceStep(Node, int): Step static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.replaceStep(Node, int, int): Step static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransform.replaceStep(Node, int, int, Slice): Step static
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter interface
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter.attrs(JSRecord<?>): ProsemirrorTransformCanSplitTypesAfter
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter.type(): NodeType
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter.type(NodeType): ProsemirrorTransformCanSplitTypesAfter
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping interface
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping.attrs(JSRecord<?>): ProsemirrorTransformFindWrapping
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping.type(): NodeType
+teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping.type(NodeType): ProsemirrorTransformFindWrapping
+teavmfans.ts.prosemirror_transform.RemoveMarkStep class : Step
+teavmfans.ts.prosemirror_transform.RemoveMarkStep(int, int, Mark)
+teavmfans.ts.prosemirror_transform.RemoveMarkStep.from(): int
+teavmfans.ts.prosemirror_transform.RemoveMarkStep.mark(): Mark
+teavmfans.ts.prosemirror_transform.RemoveMarkStep.to(): int
+teavmfans.ts.prosemirror_transform.RemoveNodeMarkStep class : Step
+teavmfans.ts.prosemirror_transform.RemoveNodeMarkStep(int, Mark)
+teavmfans.ts.prosemirror_transform.RemoveNodeMarkStep.mark(): Mark
+teavmfans.ts.prosemirror_transform.RemoveNodeMarkStep.pos(): int
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep class : Step
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep(int, int, int, int, Slice, int)
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep(int, int, int, int, Slice, int, boolean)
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.from(): int
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.gapFrom(): int
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.gapTo(): int
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.insert(): int
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.invert(Node): ReplaceAroundStep
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.map(Mappable): ReplaceAroundStep
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.slice(): Slice
+teavmfans.ts.prosemirror_transform.ReplaceAroundStep.to(): int
+teavmfans.ts.prosemirror_transform.ReplaceStep class : Step
+teavmfans.ts.prosemirror_transform.ReplaceStep(int, int, Slice)
+teavmfans.ts.prosemirror_transform.ReplaceStep(int, int, Slice, boolean)
+teavmfans.ts.prosemirror_transform.ReplaceStep.MAP_BIAS(): int static
+teavmfans.ts.prosemirror_transform.ReplaceStep.from(): int
+teavmfans.ts.prosemirror_transform.ReplaceStep.invert(Node): ReplaceStep
+teavmfans.ts.prosemirror_transform.ReplaceStep.map(Mappable): ReplaceStep
+teavmfans.ts.prosemirror_transform.ReplaceStep.merge(Step): ReplaceStep
+teavmfans.ts.prosemirror_transform.ReplaceStep.slice(): Slice
+teavmfans.ts.prosemirror_transform.ReplaceStep.to(): int
+teavmfans.ts.prosemirror_transform.Step class
+teavmfans.ts.prosemirror_transform.Step.apply(Node): StepResult
+teavmfans.ts.prosemirror_transform.Step.fromJSON(Schema, JSObject): Step static
+teavmfans.ts.prosemirror_transform.Step.getMap(): StepMap
+teavmfans.ts.prosemirror_transform.Step.invert(Node): Step
+teavmfans.ts.prosemirror_transform.Step.jsonID(String, StepJsonIDStepClass): StepJsonID static
+teavmfans.ts.prosemirror_transform.Step.map(Mappable): Step
+teavmfans.ts.prosemirror_transform.Step.merge(Step): Step
+teavmfans.ts.prosemirror_transform.Step.toJSON(): JSObject
+teavmfans.ts.prosemirror_transform.StepJsonID interface
+teavmfans.ts.prosemirror_transform.StepJsonID.fromJSON(Schema, JSObject): Step
+teavmfans.ts.prosemirror_transform.StepJsonIDStepClass interface
+teavmfans.ts.prosemirror_transform.StepJsonIDStepClass.fromJSON(Schema, JSObject): Step
+teavmfans.ts.prosemirror_transform.StepMap class : Mappable
+teavmfans.ts.prosemirror_transform.StepMap(JSArrayReader<JSNumber>)
+teavmfans.ts.prosemirror_transform.StepMap(JSArrayReader<JSNumber>, boolean)
+teavmfans.ts.prosemirror_transform.StepMap.compose(StepMap): StepMap
+teavmfans.ts.prosemirror_transform.StepMap.empty(): StepMap static
+teavmfans.ts.prosemirror_transform.StepMap.forEach(StepMapForEachF): void
+teavmfans.ts.prosemirror_transform.StepMap.invert(): StepMap
+teavmfans.ts.prosemirror_transform.StepMap.map(int): int
+teavmfans.ts.prosemirror_transform.StepMap.map(int, int): int
+teavmfans.ts.prosemirror_transform.StepMap.mapResult(int): MapResult
+teavmfans.ts.prosemirror_transform.StepMap.mapResult(int, int): MapResult
+teavmfans.ts.prosemirror_transform.StepMap.offset(int): StepMap static
+teavmfans.ts.prosemirror_transform.StepMapForEachF functor
+teavmfans.ts.prosemirror_transform.StepMapForEachF.call(int, int, int, int): void
+teavmfans.ts.prosemirror_transform.StepMapForEachF.js(StepMapForEachF): JSFunction static
+teavmfans.ts.prosemirror_transform.StepResult class
+teavmfans.ts.prosemirror_transform.StepResult()
+teavmfans.ts.prosemirror_transform.StepResult.doc(): Node
+teavmfans.ts.prosemirror_transform.StepResult.fail(String): StepResult static
+teavmfans.ts.prosemirror_transform.StepResult.failed(): String
+teavmfans.ts.prosemirror_transform.StepResult.fromReplace(Node, int, int, Slice): StepResult static
+teavmfans.ts.prosemirror_transform.StepResult.ok(Node): StepResult static
+teavmfans.ts.prosemirror_transform.Transform class
+teavmfans.ts.prosemirror_transform.Transform(Node)
+teavmfans.ts.prosemirror_transform.Transform.addMark(int, int, Mark): Transform
+teavmfans.ts.prosemirror_transform.Transform.addNodeMark(int, Mark): Transform
+teavmfans.ts.prosemirror_transform.Transform.before(): Node
+teavmfans.ts.prosemirror_transform.Transform.changedRange(): TransformChangedRange
+teavmfans.ts.prosemirror_transform.Transform.clearIncompatible(int, NodeType): Transform
+teavmfans.ts.prosemirror_transform.Transform.clearIncompatible(int, NodeType, ContentMatch): Transform
+teavmfans.ts.prosemirror_transform.Transform.delete(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.deleteRange(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.doc(): Node
+teavmfans.ts.prosemirror_transform.Transform.doc(Node): void
+teavmfans.ts.prosemirror_transform.Transform.docChanged(): boolean
+teavmfans.ts.prosemirror_transform.Transform.docs(): JSArray<Node>
+teavmfans.ts.prosemirror_transform.Transform.insert(int, Fragment): Transform
+teavmfans.ts.prosemirror_transform.Transform.insert(int, JSArrayReader<Node>): Transform
+teavmfans.ts.prosemirror_transform.Transform.insert(int, Node): Transform
+teavmfans.ts.prosemirror_transform.Transform.join(int): Transform
+teavmfans.ts.prosemirror_transform.Transform.join(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.lift(NodeRange, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.mapping(): Mapping
+teavmfans.ts.prosemirror_transform.Transform.maybeStep(Step): StepResult
+teavmfans.ts.prosemirror_transform.Transform.removeMark(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.removeMark(int, int, Mark): Transform
+teavmfans.ts.prosemirror_transform.Transform.removeMark(int, int, MarkType): Transform
+teavmfans.ts.prosemirror_transform.Transform.removeNodeMark(int, Mark): Transform
+teavmfans.ts.prosemirror_transform.Transform.removeNodeMark(int, MarkType): Transform
+teavmfans.ts.prosemirror_transform.Transform.replace(int): Transform
+teavmfans.ts.prosemirror_transform.Transform.replace(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.replace(int, int, Slice): Transform
+teavmfans.ts.prosemirror_transform.Transform.replaceRange(int, int, Slice): Transform
+teavmfans.ts.prosemirror_transform.Transform.replaceRangeWith(int, int, Node): Transform
+teavmfans.ts.prosemirror_transform.Transform.replaceWith(int, int, Fragment): Transform
+teavmfans.ts.prosemirror_transform.Transform.replaceWith(int, int, JSArrayReader<Node>): Transform
+teavmfans.ts.prosemirror_transform.Transform.replaceWith(int, int, Node): Transform
+teavmfans.ts.prosemirror_transform.Transform.setBlockType(int, int, NodeType): Transform
+teavmfans.ts.prosemirror_transform.Transform.setBlockType(int, int, NodeType, JSRecord<?>): Transform
+teavmfans.ts.prosemirror_transform.Transform.setBlockType(int, int, NodeType, TransformSetBlockTypeAttrs): Transform
+teavmfans.ts.prosemirror_transform.Transform.setDocAttribute(String, JSObject): Transform
+teavmfans.ts.prosemirror_transform.Transform.setNodeAttribute(int, String, JSObject): Transform
+teavmfans.ts.prosemirror_transform.Transform.setNodeMarkup(int): Transform
+teavmfans.ts.prosemirror_transform.Transform.setNodeMarkup(int, NodeType): Transform
+teavmfans.ts.prosemirror_transform.Transform.setNodeMarkup(int, NodeType, JSRecord<?>): Transform
+teavmfans.ts.prosemirror_transform.Transform.setNodeMarkup(int, NodeType, JSRecord<?>, JSArrayReader<Mark>): Transform
+teavmfans.ts.prosemirror_transform.Transform.split(int): Transform
+teavmfans.ts.prosemirror_transform.Transform.split(int, int): Transform
+teavmfans.ts.prosemirror_transform.Transform.split(int, int, JSArray<TransformSplitTypesAfter>): Transform
+teavmfans.ts.prosemirror_transform.Transform.step(Step): Transform
+teavmfans.ts.prosemirror_transform.Transform.steps(): JSArray<Step>
+teavmfans.ts.prosemirror_transform.Transform.wrap(NodeRange, JSArrayReader<TransformWrapWrappers>): Transform
+teavmfans.ts.prosemirror_transform.TransformChangedRange interface
+teavmfans.ts.prosemirror_transform.TransformChangedRange.from(): int
+teavmfans.ts.prosemirror_transform.TransformChangedRange.from(int): TransformChangedRange
+teavmfans.ts.prosemirror_transform.TransformChangedRange.to(): int
+teavmfans.ts.prosemirror_transform.TransformChangedRange.to(int): TransformChangedRange
+teavmfans.ts.prosemirror_transform.TransformSetBlockTypeAttrs functor
+teavmfans.ts.prosemirror_transform.TransformSetBlockTypeAttrs.call(Node): JSRecord<JSObject>
+teavmfans.ts.prosemirror_transform.TransformSetBlockTypeAttrs.js(TransformSetBlockTypeAttrs): JSFunction static
+teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter interface
+teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter.attrs(JSRecord<?>): TransformSplitTypesAfter
+teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter.type(): NodeType
+teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter.type(NodeType): TransformSplitTypesAfter
+teavmfans.ts.prosemirror_transform.TransformWrapWrappers interface
+teavmfans.ts.prosemirror_transform.TransformWrapWrappers.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_transform.TransformWrapWrappers.attrs(JSRecord<?>): TransformWrapWrappers
+teavmfans.ts.prosemirror_transform.TransformWrapWrappers.type(): NodeType
+teavmfans.ts.prosemirror_transform.TransformWrapWrappers.type(NodeType): TransformWrapWrappers

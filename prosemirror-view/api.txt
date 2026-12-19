@@ -1,0 +1,822 @@
+teavmfans.ts.prosemirror_state.AllSelection class : Selection
+teavmfans.ts.prosemirror_state.AllSelection(Node)
+teavmfans.ts.prosemirror_state.AllSelection.map(Node): AllSelection
+teavmfans.ts.prosemirror_state.Command functor
+teavmfans.ts.prosemirror_state.Command.call(EditorState, CommandDispatch, EditorView): boolean
+teavmfans.ts.prosemirror_state.Command.js(Command): JSFunction static
+teavmfans.ts.prosemirror_state.CommandDispatch functor
+teavmfans.ts.prosemirror_state.CommandDispatch.call(Transaction): void
+teavmfans.ts.prosemirror_state.CommandDispatch.js(CommandDispatch): JSFunction static
+teavmfans.ts.prosemirror_state.EditorState class
+teavmfans.ts.prosemirror_state.EditorState()
+teavmfans.ts.prosemirror_state.EditorState.apply(Transaction): EditorState
+teavmfans.ts.prosemirror_state.EditorState.applyTransaction(Transaction): EditorStateApplyTransaction
+teavmfans.ts.prosemirror_state.EditorState.create(EditorStateConfig): EditorState static
+teavmfans.ts.prosemirror_state.EditorState.doc(): Node
+teavmfans.ts.prosemirror_state.EditorState.doc(Node): void
+teavmfans.ts.prosemirror_state.EditorState.fromJSON(EditorStateFromJSONConfig, JSObject): EditorState static
+teavmfans.ts.prosemirror_state.EditorState.fromJSON(EditorStateFromJSONConfig, JSObject, JSRecord<? extends Plugin<?>>): EditorState static
+teavmfans.ts.prosemirror_state.EditorState.plugins(): JSArrayReader<Plugin<JSObject>>
+teavmfans.ts.prosemirror_state.EditorState.reconfigure(EditorStateReconfigureConfig): EditorState
+teavmfans.ts.prosemirror_state.EditorState.schema(): Schema
+teavmfans.ts.prosemirror_state.EditorState.selection(): Selection
+teavmfans.ts.prosemirror_state.EditorState.selection(Selection): void
+teavmfans.ts.prosemirror_state.EditorState.storedMarks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_state.EditorState.storedMarks(JSArrayReader<Mark>): void
+teavmfans.ts.prosemirror_state.EditorState.toJSON(): JSObject
+teavmfans.ts.prosemirror_state.EditorState.toJSON(JSRecord<? extends Plugin<?>>): JSObject
+teavmfans.ts.prosemirror_state.EditorState.tr(): Transaction
+teavmfans.ts.prosemirror_state.EditorStateApplyTransaction interface
+teavmfans.ts.prosemirror_state.EditorStateApplyTransaction.state(): EditorState
+teavmfans.ts.prosemirror_state.EditorStateApplyTransaction.state(EditorState): EditorStateApplyTransaction
+teavmfans.ts.prosemirror_state.EditorStateApplyTransaction.transactions(): JSArrayReader<Transaction>
+teavmfans.ts.prosemirror_state.EditorStateApplyTransaction.transactions(JSArrayReader<Transaction>): EditorStateApplyTransaction
+teavmfans.ts.prosemirror_state.EditorStateConfig interface
+teavmfans.ts.prosemirror_state.EditorStateConfig.doc(): Node
+teavmfans.ts.prosemirror_state.EditorStateConfig.doc(Node): EditorStateConfig
+teavmfans.ts.prosemirror_state.EditorStateConfig.plugins(): JSArrayReader<Plugin<JSObject>>
+teavmfans.ts.prosemirror_state.EditorStateConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateConfig
+teavmfans.ts.prosemirror_state.EditorStateConfig.schema(): Schema
+teavmfans.ts.prosemirror_state.EditorStateConfig.schema(Schema): EditorStateConfig
+teavmfans.ts.prosemirror_state.EditorStateConfig.selection(): Selection
+teavmfans.ts.prosemirror_state.EditorStateConfig.selection(Selection): EditorStateConfig
+teavmfans.ts.prosemirror_state.EditorStateConfig.storedMarks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_state.EditorStateConfig.storedMarks(JSArrayReader<Mark>): EditorStateConfig
+teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig interface
+teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig.plugins(): JSArrayReader<Plugin<JSObject>>
+teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateFromJSONConfig
+teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig.schema(): Schema
+teavmfans.ts.prosemirror_state.EditorStateFromJSONConfig.schema(Schema): EditorStateFromJSONConfig
+teavmfans.ts.prosemirror_state.EditorStateReconfigureConfig interface
+teavmfans.ts.prosemirror_state.EditorStateReconfigureConfig.plugins(): JSArrayReader<Plugin<JSObject>>
+teavmfans.ts.prosemirror_state.EditorStateReconfigureConfig.plugins(JSArrayReader<? extends Plugin<?>>): EditorStateReconfigureConfig
+teavmfans.ts.prosemirror_state.Functions statics
+teavmfans.ts.prosemirror_state.Functions.of(Command): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(CommandDispatch): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(PluginSpecAppendTransaction): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(PluginSpecFilterTransaction): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(PluginSpecView): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(PluginViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(PluginViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(SelectionBookmarkMap): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(SelectionBookmarkResolve): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(SelectionJsonIDFromJSON): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(SelectionJsonIDSelectionClassFromJSON): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(StateFieldApply<?>): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(StateFieldFromJSON<?>): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(StateFieldInit<?>): JSFunction static
+teavmfans.ts.prosemirror_state.Functions.of(StateFieldToJSON<?>): JSFunction static
+teavmfans.ts.prosemirror_state.NodeBookmark class
+teavmfans.ts.prosemirror_state.NodeBookmark.anchor(): int
+teavmfans.ts.prosemirror_state.NodeBookmark.map(Mappable): SelectionBookmark
+teavmfans.ts.prosemirror_state.NodeBookmark.resolve(Node): NodeSelectionOrSelection
+teavmfans.ts.prosemirror_state.NodeSelection class : Selection
+teavmfans.ts.prosemirror_state.NodeSelection(ResolvedPos)
+teavmfans.ts.prosemirror_state.NodeSelection.create(Node, int): NodeSelection static
+teavmfans.ts.prosemirror_state.NodeSelection.isSelectable(Node): boolean static
+teavmfans.ts.prosemirror_state.NodeSelection.node(): Node
+teavmfans.ts.prosemirror_state.NodeSelection.node(Node): void
+teavmfans.ts.prosemirror_state.NodeSelectionOrSelection union
+teavmfans.ts.prosemirror_state.NodeSelectionOrSelection.OfNodeSelection(NodeSelection)
+teavmfans.ts.prosemirror_state.NodeSelectionOrSelection.OfSelection(Selection)
+teavmfans.ts.prosemirror_state.Plugin class
+teavmfans.ts.prosemirror_state.Plugin(PluginSpec<TPluginState>)
+teavmfans.ts.prosemirror_state.Plugin.getState(EditorState): TPluginState
+teavmfans.ts.prosemirror_state.Plugin.props(): EditorProps
+teavmfans.ts.prosemirror_state.Plugin.spec(): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginKey class
+teavmfans.ts.prosemirror_state.PluginKey()
+teavmfans.ts.prosemirror_state.PluginKey(String)
+teavmfans.ts.prosemirror_state.PluginKey.get(EditorState): Plugin<TPluginState>
+teavmfans.ts.prosemirror_state.PluginKey.getState(EditorState): TPluginState
+teavmfans.ts.prosemirror_state.PluginSpec interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_state.PluginSpec.appendTransaction(): PluginSpecAppendTransaction
+teavmfans.ts.prosemirror_state.PluginSpec.appendTransaction(PluginSpecAppendTransaction): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.filterTransaction(): PluginSpecFilterTransaction
+teavmfans.ts.prosemirror_state.PluginSpec.filterTransaction(PluginSpecFilterTransaction): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.key(): PluginKey<JSObject>
+teavmfans.ts.prosemirror_state.PluginSpec.key(PluginKey<?>): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.props(): EditorProps
+teavmfans.ts.prosemirror_state.PluginSpec.props(EditorProps): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.state(): StateField<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.state(StateField<TPluginState>): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpec.view(): PluginSpecView
+teavmfans.ts.prosemirror_state.PluginSpec.view(PluginSpecView): PluginSpec<TPluginState>
+teavmfans.ts.prosemirror_state.PluginSpecAppendTransaction functor
+teavmfans.ts.prosemirror_state.PluginSpecAppendTransaction.call(JSArrayReader<Transaction>, EditorState, EditorState): Transaction
+teavmfans.ts.prosemirror_state.PluginSpecAppendTransaction.js(PluginSpecAppendTransaction): JSFunction static
+teavmfans.ts.prosemirror_state.PluginSpecFilterTransaction functor
+teavmfans.ts.prosemirror_state.PluginSpecFilterTransaction.call(Transaction, EditorState): boolean
+teavmfans.ts.prosemirror_state.PluginSpecFilterTransaction.js(PluginSpecFilterTransaction): JSFunction static
+teavmfans.ts.prosemirror_state.PluginSpecView functor
+teavmfans.ts.prosemirror_state.PluginSpecView.call(EditorView): PluginView
+teavmfans.ts.prosemirror_state.PluginSpecView.js(PluginSpecView): JSFunction static
+teavmfans.ts.prosemirror_state.PluginView interface
+teavmfans.ts.prosemirror_state.PluginView.destroy(): PluginViewDestroy
+teavmfans.ts.prosemirror_state.PluginView.destroy(PluginViewDestroy): PluginView
+teavmfans.ts.prosemirror_state.PluginView.update(): PluginViewUpdate
+teavmfans.ts.prosemirror_state.PluginView.update(PluginViewUpdate): PluginView
+teavmfans.ts.prosemirror_state.PluginViewDestroy functor
+teavmfans.ts.prosemirror_state.PluginViewDestroy.call(): void
+teavmfans.ts.prosemirror_state.PluginViewDestroy.js(PluginViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_state.PluginViewUpdate functor
+teavmfans.ts.prosemirror_state.PluginViewUpdate.call(EditorView, EditorState): void
+teavmfans.ts.prosemirror_state.PluginViewUpdate.js(PluginViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_state.Selection class
+teavmfans.ts.prosemirror_state.Selection.$anchor(): ResolvedPos
+teavmfans.ts.prosemirror_state.Selection.$from(): ResolvedPos
+teavmfans.ts.prosemirror_state.Selection.$head(): ResolvedPos
+teavmfans.ts.prosemirror_state.Selection.$to(): ResolvedPos
+teavmfans.ts.prosemirror_state.Selection.anchor(): int
+teavmfans.ts.prosemirror_state.Selection.atEnd(Node): Selection static
+teavmfans.ts.prosemirror_state.Selection.atStart(Node): Selection static
+teavmfans.ts.prosemirror_state.Selection.content(): Slice
+teavmfans.ts.prosemirror_state.Selection.empty(): boolean
+teavmfans.ts.prosemirror_state.Selection.eq(Selection): boolean
+teavmfans.ts.prosemirror_state.Selection.findFrom(ResolvedPos, int): Selection static
+teavmfans.ts.prosemirror_state.Selection.findFrom(ResolvedPos, int, boolean): Selection static
+teavmfans.ts.prosemirror_state.Selection.from(): int
+teavmfans.ts.prosemirror_state.Selection.fromJSON(Node, JSObject): Selection static
+teavmfans.ts.prosemirror_state.Selection.getBookmark(): SelectionBookmark
+teavmfans.ts.prosemirror_state.Selection.head(): int
+teavmfans.ts.prosemirror_state.Selection.jsonID(String, SelectionJsonIDSelectionClass): SelectionJsonID static
+teavmfans.ts.prosemirror_state.Selection.map(Node, Mappable): Selection
+teavmfans.ts.prosemirror_state.Selection.near(ResolvedPos): Selection static
+teavmfans.ts.prosemirror_state.Selection.near(ResolvedPos, int): Selection static
+teavmfans.ts.prosemirror_state.Selection.ranges(): JSArrayReader<SelectionRange>
+teavmfans.ts.prosemirror_state.Selection.ranges(JSArrayReader<SelectionRange>): void
+teavmfans.ts.prosemirror_state.Selection.replace(Transaction): void
+teavmfans.ts.prosemirror_state.Selection.replace(Transaction, Slice): void
+teavmfans.ts.prosemirror_state.Selection.replaceWith(Transaction, Node): void
+teavmfans.ts.prosemirror_state.Selection.to(): int
+teavmfans.ts.prosemirror_state.Selection.toJSON(): JSObject
+teavmfans.ts.prosemirror_state.Selection.visible(): boolean
+teavmfans.ts.prosemirror_state.Selection.visible(boolean): void
+teavmfans.ts.prosemirror_state.SelectionBookmark interface
+teavmfans.ts.prosemirror_state.SelectionBookmark.map(Mappable): SelectionBookmark
+teavmfans.ts.prosemirror_state.SelectionBookmark.map(SelectionBookmarkMap): SelectionBookmark
+teavmfans.ts.prosemirror_state.SelectionBookmark.resolve(Node): Selection
+teavmfans.ts.prosemirror_state.SelectionBookmark.resolve(SelectionBookmarkResolve): SelectionBookmark
+teavmfans.ts.prosemirror_state.SelectionBookmarkMap functor
+teavmfans.ts.prosemirror_state.SelectionBookmarkMap.call(Mappable): SelectionBookmark
+teavmfans.ts.prosemirror_state.SelectionBookmarkMap.js(SelectionBookmarkMap): JSFunction static
+teavmfans.ts.prosemirror_state.SelectionBookmarkResolve functor
+teavmfans.ts.prosemirror_state.SelectionBookmarkResolve.call(Node): Selection
+teavmfans.ts.prosemirror_state.SelectionBookmarkResolve.js(SelectionBookmarkResolve): JSFunction static
+teavmfans.ts.prosemirror_state.SelectionJsonID interface
+teavmfans.ts.prosemirror_state.SelectionJsonID.fromJSON(Node, JSObject): Selection
+teavmfans.ts.prosemirror_state.SelectionJsonID.fromJSON(SelectionJsonIDFromJSON): SelectionJsonID
+teavmfans.ts.prosemirror_state.SelectionJsonIDFromJSON functor
+teavmfans.ts.prosemirror_state.SelectionJsonIDFromJSON.call(Node, JSObject): Selection
+teavmfans.ts.prosemirror_state.SelectionJsonIDFromJSON.js(SelectionJsonIDFromJSON): JSFunction static
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClass interface
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClass.fromJSON(Node, JSObject): Selection
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClass.fromJSON(SelectionJsonIDSelectionClassFromJSON): SelectionJsonIDSelectionClass
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClassFromJSON functor
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClassFromJSON.call(Node, JSObject): Selection
+teavmfans.ts.prosemirror_state.SelectionJsonIDSelectionClassFromJSON.js(SelectionJsonIDSelectionClassFromJSON): JSFunction static
+teavmfans.ts.prosemirror_state.SelectionRange class
+teavmfans.ts.prosemirror_state.SelectionRange(ResolvedPos, ResolvedPos)
+teavmfans.ts.prosemirror_state.SelectionRange.$from(): ResolvedPos
+teavmfans.ts.prosemirror_state.SelectionRange.$to(): ResolvedPos
+teavmfans.ts.prosemirror_state.StateField interface
+teavmfans.ts.prosemirror_state.StateField.apply(StateFieldApply<T>): StateField<T>
+teavmfans.ts.prosemirror_state.StateField.apply(Transaction, T, EditorState, EditorState): T
+teavmfans.ts.prosemirror_state.StateField.fromJSON(): StateFieldFromJSON<T>
+teavmfans.ts.prosemirror_state.StateField.fromJSON(StateFieldFromJSON<T>): StateField<T>
+teavmfans.ts.prosemirror_state.StateField.init(EditorStateConfig, EditorState): T
+teavmfans.ts.prosemirror_state.StateField.init(StateFieldInit<T>): StateField<T>
+teavmfans.ts.prosemirror_state.StateField.toJSON(): StateFieldToJSON<T>
+teavmfans.ts.prosemirror_state.StateField.toJSON(StateFieldToJSON<T>): StateField<T>
+teavmfans.ts.prosemirror_state.StateFieldApply functor
+teavmfans.ts.prosemirror_state.StateFieldApply.call(Transaction, T, EditorState, EditorState): T
+teavmfans.ts.prosemirror_state.StateFieldApply.js(StateFieldApply<T>): JSFunction static
+teavmfans.ts.prosemirror_state.StateFieldFromJSON functor
+teavmfans.ts.prosemirror_state.StateFieldFromJSON.call(EditorStateConfig, JSObject, EditorState): T
+teavmfans.ts.prosemirror_state.StateFieldFromJSON.js(StateFieldFromJSON<T>): JSFunction static
+teavmfans.ts.prosemirror_state.StateFieldInit functor
+teavmfans.ts.prosemirror_state.StateFieldInit.call(EditorStateConfig, EditorState): T
+teavmfans.ts.prosemirror_state.StateFieldInit.js(StateFieldInit<T>): JSFunction static
+teavmfans.ts.prosemirror_state.StateFieldToJSON functor
+teavmfans.ts.prosemirror_state.StateFieldToJSON.call(T): JSObject
+teavmfans.ts.prosemirror_state.StateFieldToJSON.js(StateFieldToJSON<T>): JSFunction static
+teavmfans.ts.prosemirror_state.TextBookmark class
+teavmfans.ts.prosemirror_state.TextBookmark.anchor(): int
+teavmfans.ts.prosemirror_state.TextBookmark.head(): int
+teavmfans.ts.prosemirror_state.TextBookmark.map(Mappable): TextBookmark
+teavmfans.ts.prosemirror_state.TextBookmark.resolve(Node): Selection
+teavmfans.ts.prosemirror_state.TextSelection class : Selection
+teavmfans.ts.prosemirror_state.TextSelection(ResolvedPos)
+teavmfans.ts.prosemirror_state.TextSelection(ResolvedPos, ResolvedPos)
+teavmfans.ts.prosemirror_state.TextSelection.$cursor(): ResolvedPos
+teavmfans.ts.prosemirror_state.TextSelection.between(ResolvedPos, ResolvedPos): Selection static
+teavmfans.ts.prosemirror_state.TextSelection.between(ResolvedPos, ResolvedPos, int): Selection static
+teavmfans.ts.prosemirror_state.TextSelection.create(Node, int): TextSelection static
+teavmfans.ts.prosemirror_state.TextSelection.create(Node, int, int): TextSelection static
+teavmfans.ts.prosemirror_state.Transaction class : Transform
+teavmfans.ts.prosemirror_state.Transaction()
+teavmfans.ts.prosemirror_state.Transaction(Node)
+teavmfans.ts.prosemirror_state.Transaction.addMark(int, int, Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.addNodeMark(int, Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.addStoredMark(Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.clearIncompatible(int, NodeType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.clearIncompatible(int, NodeType, ContentMatch): Transaction
+teavmfans.ts.prosemirror_state.Transaction.delete(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.deleteRange(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.deleteSelection(): Transaction
+teavmfans.ts.prosemirror_state.Transaction.ensureMarks(JSArrayReader<Mark>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.getMeta(Plugin<?>): JSObject
+teavmfans.ts.prosemirror_state.Transaction.getMeta(PluginKey<?>): JSObject
+teavmfans.ts.prosemirror_state.Transaction.getMeta(String): JSObject
+teavmfans.ts.prosemirror_state.Transaction.insert(int, Fragment): Transaction
+teavmfans.ts.prosemirror_state.Transaction.insert(int, JSArrayReader<Node>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.insert(int, Node): Transaction
+teavmfans.ts.prosemirror_state.Transaction.insertText(String): Transaction
+teavmfans.ts.prosemirror_state.Transaction.insertText(String, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.insertText(String, int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.isGeneric(): boolean
+teavmfans.ts.prosemirror_state.Transaction.join(int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.join(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.lift(NodeRange, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeMark(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeMark(int, int, Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeMark(int, int, MarkType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeNodeMark(int, Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeNodeMark(int, MarkType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeStoredMark(Mark): Transaction
+teavmfans.ts.prosemirror_state.Transaction.removeStoredMark(MarkType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replace(int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replace(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replace(int, int, Slice): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceRange(int, int, Slice): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceRangeWith(int, int, Node): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceSelection(Slice): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceSelectionWith(Node): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceSelectionWith(Node, boolean): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceWith(int, int, Fragment): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceWith(int, int, JSArrayReader<Node>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.replaceWith(int, int, Node): Transaction
+teavmfans.ts.prosemirror_state.Transaction.scrollIntoView(): Transaction
+teavmfans.ts.prosemirror_state.Transaction.scrolledIntoView(): boolean
+teavmfans.ts.prosemirror_state.Transaction.selection(): Selection
+teavmfans.ts.prosemirror_state.Transaction.selectionSet(): boolean
+teavmfans.ts.prosemirror_state.Transaction.setBlockType(int, int, NodeType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setBlockType(int, int, NodeType, JSRecord<?>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setBlockType(int, int, NodeType, TransformSetBlockTypeAttrs): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setDocAttribute(String, JSObject): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setMeta(Plugin<?>, JSObject): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setMeta(PluginKey<?>, JSObject): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setMeta(String, JSObject): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setNodeAttribute(int, String, JSObject): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setNodeMarkup(int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setNodeMarkup(int, NodeType): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setNodeMarkup(int, NodeType, JSRecord<?>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setNodeMarkup(int, NodeType, JSRecord<?>, JSArrayReader<Mark>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setSelection(Selection): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setStoredMarks(JSArrayReader<Mark>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.setTime(double): Transaction
+teavmfans.ts.prosemirror_state.Transaction.split(int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.split(int, int): Transaction
+teavmfans.ts.prosemirror_state.Transaction.split(int, int, JSArray<TransformSplitTypesAfter>): Transaction
+teavmfans.ts.prosemirror_state.Transaction.step(Step): Transaction
+teavmfans.ts.prosemirror_state.Transaction.storedMarks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_state.Transaction.storedMarks(JSArrayReader<Mark>): void
+teavmfans.ts.prosemirror_state.Transaction.storedMarksSet(): boolean
+teavmfans.ts.prosemirror_state.Transaction.time(): double
+teavmfans.ts.prosemirror_state.Transaction.time(double): void
+teavmfans.ts.prosemirror_state.Transaction.wrap(NodeRange, JSArrayReader<TransformWrapWrappers>): Transaction
+teavmfans.ts.prosemirror_view.DOMEventMap interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_view.Decoration class
+teavmfans.ts.prosemirror_view.Decoration()
+teavmfans.ts.prosemirror_view.Decoration.from(): int
+teavmfans.ts.prosemirror_view.Decoration.inline(int, int, DecorationAttrs): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.inline(int, int, DecorationAttrs, DecorationInlineSpec): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.node(int, int, DecorationAttrs): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.node(int, int, DecorationAttrs, JSObject): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.spec(): JSObject
+teavmfans.ts.prosemirror_view.Decoration.to(): int
+teavmfans.ts.prosemirror_view.Decoration.widget(int, Node): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.widget(int, Node, DecorationWidgetSpec): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.widget(int, WidgetConstructorFunction): Decoration static
+teavmfans.ts.prosemirror_view.Decoration.widget(int, WidgetConstructorFunction, DecorationWidgetSpec): Decoration static
+teavmfans.ts.prosemirror_view.DecorationAttrs interface : JSRecord<JSString>
+teavmfans.ts.prosemirror_view.DecorationAttrs.class_(): String
+teavmfans.ts.prosemirror_view.DecorationAttrs.class_(String): DecorationAttrs
+teavmfans.ts.prosemirror_view.DecorationAttrs.nodeName(): String
+teavmfans.ts.prosemirror_view.DecorationAttrs.nodeName(String): DecorationAttrs
+teavmfans.ts.prosemirror_view.DecorationAttrs.style(): String
+teavmfans.ts.prosemirror_view.DecorationAttrs.style(String): DecorationAttrs
+teavmfans.ts.prosemirror_view.DecorationGroup class : DecorationSource
+teavmfans.ts.prosemirror_view.DecorationGroup.eq(DecorationGroup): boolean
+teavmfans.ts.prosemirror_view.DecorationGroup.forChild(int, Node): DecorationSource
+teavmfans.ts.prosemirror_view.DecorationGroup.forEachSet(DecorationGroupForEachSetF): void
+teavmfans.ts.prosemirror_view.DecorationGroup.from(JSArrayReader<DecorationSource>): DecorationSource static
+teavmfans.ts.prosemirror_view.DecorationGroup.locals(Node): JSArrayReader<JSObject>
+teavmfans.ts.prosemirror_view.DecorationGroup.map(Mapping, Node): DecorationSource
+teavmfans.ts.prosemirror_view.DecorationGroup.members(): JSArrayReader<DecorationSet>
+teavmfans.ts.prosemirror_view.DecorationGroupForEachSetF functor
+teavmfans.ts.prosemirror_view.DecorationGroupForEachSetF.call(DecorationSet): void
+teavmfans.ts.prosemirror_view.DecorationGroupForEachSetF.js(DecorationGroupForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationInlineSpec interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_view.DecorationInlineSpec.inclusiveEnd(): Boolean
+teavmfans.ts.prosemirror_view.DecorationInlineSpec.inclusiveEnd(boolean): DecorationInlineSpec
+teavmfans.ts.prosemirror_view.DecorationInlineSpec.inclusiveStart(): Boolean
+teavmfans.ts.prosemirror_view.DecorationInlineSpec.inclusiveStart(boolean): DecorationInlineSpec
+teavmfans.ts.prosemirror_view.DecorationSet class : DecorationSource
+teavmfans.ts.prosemirror_view.DecorationSet()
+teavmfans.ts.prosemirror_view.DecorationSet.add(Node, JSArray<Decoration>): DecorationSet
+teavmfans.ts.prosemirror_view.DecorationSet.create(Node, JSArray<Decoration>): DecorationSet static
+teavmfans.ts.prosemirror_view.DecorationSet.empty(): DecorationSet static
+teavmfans.ts.prosemirror_view.DecorationSet.find(): JSArray<Decoration>
+teavmfans.ts.prosemirror_view.DecorationSet.find(int): JSArray<Decoration>
+teavmfans.ts.prosemirror_view.DecorationSet.find(int, int): JSArray<Decoration>
+teavmfans.ts.prosemirror_view.DecorationSet.find(int, int, DecorationSetFindPredicate): JSArray<Decoration>
+teavmfans.ts.prosemirror_view.DecorationSet.forChild(int, Node): DecorationSource
+teavmfans.ts.prosemirror_view.DecorationSet.forEachSet(DecorationSetForEachSetF): void
+teavmfans.ts.prosemirror_view.DecorationSet.forEachSet(DecorationSourceForEachSetF): void
+teavmfans.ts.prosemirror_view.DecorationSet.map(Mapping, Node): DecorationSet
+teavmfans.ts.prosemirror_view.DecorationSet.map(Mapping, Node, DecorationSetMapOptions): DecorationSet
+teavmfans.ts.prosemirror_view.DecorationSet.remove(JSArray<Decoration>): DecorationSet
+teavmfans.ts.prosemirror_view.DecorationSetFindPredicate functor
+teavmfans.ts.prosemirror_view.DecorationSetFindPredicate.call(JSObject): boolean
+teavmfans.ts.prosemirror_view.DecorationSetFindPredicate.js(DecorationSetFindPredicate): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationSetForEachSetF functor
+teavmfans.ts.prosemirror_view.DecorationSetForEachSetF.call(DecorationSet): void
+teavmfans.ts.prosemirror_view.DecorationSetForEachSetF.js(DecorationSetForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationSetMapOptions interface
+teavmfans.ts.prosemirror_view.DecorationSetMapOptions.onRemove(): DecorationSetMapOptionsOnRemove
+teavmfans.ts.prosemirror_view.DecorationSetMapOptions.onRemove(DecorationSetMapOptionsOnRemove): DecorationSetMapOptions
+teavmfans.ts.prosemirror_view.DecorationSetMapOptionsOnRemove functor
+teavmfans.ts.prosemirror_view.DecorationSetMapOptionsOnRemove.call(JSObject): void
+teavmfans.ts.prosemirror_view.DecorationSetMapOptionsOnRemove.js(DecorationSetMapOptionsOnRemove): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationSource interface
+teavmfans.ts.prosemirror_view.DecorationSource.forChild(int, Node): DecorationSource
+teavmfans.ts.prosemirror_view.DecorationSource.forEachSet(DecorationSourceForEachSetF): void
+teavmfans.ts.prosemirror_view.DecorationSource.map(Mapping, Node): DecorationSource
+teavmfans.ts.prosemirror_view.DecorationSourceForEachSetF functor
+teavmfans.ts.prosemirror_view.DecorationSourceForEachSetF.call(DecorationSet): void
+teavmfans.ts.prosemirror_view.DecorationSourceForEachSetF.js(DecorationSourceForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec interface : JSRecord<JSObject>
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.destroy(): DecorationWidgetSpecDestroy
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.destroy(DecorationWidgetSpecDestroy): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.ignoreSelection(): Boolean
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.ignoreSelection(boolean): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.key(): String
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.key(String): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.marks(): JSArrayReader<Mark>
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.marks(JSArrayReader<Mark>): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.relaxedSide(): Boolean
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.relaxedSide(boolean): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.side(): Integer
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.side(int): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.stopEvent(): DecorationWidgetSpecStopEvent
+teavmfans.ts.prosemirror_view.DecorationWidgetSpec.stopEvent(DecorationWidgetSpecStopEvent): DecorationWidgetSpec
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecDestroy functor
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecDestroy.call(Node): void
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecDestroy.js(DecorationWidgetSpecDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecStopEvent functor
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecStopEvent.call(Event): boolean
+teavmfans.ts.prosemirror_view.DecorationWidgetSpecStopEvent.js(DecorationWidgetSpecStopEvent): JSFunction static
+teavmfans.ts.prosemirror_view.DirectEditorProps interface : EditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.adjustSelectionFromDOM(EditorPropsAdjustSelectionFromDOM): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.attributes(EditorPropsAttributes): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.attributes(JSRecord<JSString>): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.clipboardParser(DOMParser): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.clipboardSerializer(DOMSerializer): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.clipboardTextParser(EditorPropsClipboardTextParser): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.clipboardTextSerializer(EditorPropsClipboardTextSerializer): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.createSelectionBetween(EditorPropsCreateSelectionBetween): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.decorations(EditorPropsDecorations): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.dispatchTransaction(): DirectEditorPropsDispatchTransaction
+teavmfans.ts.prosemirror_view.DirectEditorProps.dispatchTransaction(DirectEditorPropsDispatchTransaction): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.domParser(DOMParser): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.dragCopies(EditorPropsDragCopies): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.editable(EditorPropsEditable): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleClick(EditorPropsHandleClick): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleClickOn(EditorPropsHandleClickOn): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleDOMEvents(JSRecord<JSFunction>): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleDoubleClick(EditorPropsHandleDoubleClick): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleDoubleClickOn(EditorPropsHandleDoubleClickOn): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleDrop(EditorPropsHandleDrop): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleKeyDown(EditorPropsHandleKeyDown): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleKeyPress(EditorPropsHandleKeyPress): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handlePaste(EditorPropsHandlePaste): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleScrollToSelection(EditorPropsHandleScrollToSelection): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleTextInput(EditorPropsHandleTextInput): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleTripleClick(EditorPropsHandleTripleClick): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.handleTripleClickOn(EditorPropsHandleTripleClickOn): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.markViews(JSRecord<JSFunction>): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.nodeViews(JSRecord<JSFunction>): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.plugins(): JSArrayReader<Plugin<JSObject>>
+teavmfans.ts.prosemirror_view.DirectEditorProps.plugins(JSArrayReader<? extends Plugin<?>>): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.scrollMargin(EditorPropsScrollMargin): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.scrollMargin(double): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.scrollThreshold(EditorPropsScrollThreshold): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.scrollThreshold(double): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.state(): EditorState
+teavmfans.ts.prosemirror_view.DirectEditorProps.state(EditorState): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.transformCopied(EditorPropsTransformCopied): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.transformPasted(EditorPropsTransformPasted): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.transformPastedHTML(EditorPropsTransformPastedHTML): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorProps.transformPastedText(EditorPropsTransformPastedText): DirectEditorProps
+teavmfans.ts.prosemirror_view.DirectEditorPropsDispatchTransaction functor
+teavmfans.ts.prosemirror_view.DirectEditorPropsDispatchTransaction.call(Transaction): void
+teavmfans.ts.prosemirror_view.DirectEditorPropsDispatchTransaction.js(DirectEditorPropsDispatchTransaction): JSFunction static
+teavmfans.ts.prosemirror_view.DocumentOrDocumentFragment union
+teavmfans.ts.prosemirror_view.DocumentOrDocumentFragment.OfDocument(Document)
+teavmfans.ts.prosemirror_view.DocumentOrDocumentFragment.OfDocumentFragment(DocumentFragment)
+teavmfans.ts.prosemirror_view.EditorProps interface
+teavmfans.ts.prosemirror_view.EditorProps.adjustSelectionFromDOM(): EditorPropsAdjustSelectionFromDOM
+teavmfans.ts.prosemirror_view.EditorProps.adjustSelectionFromDOM(EditorPropsAdjustSelectionFromDOM): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.attributes(): EditorPropsAttributesOrStringRecord
+teavmfans.ts.prosemirror_view.EditorProps.attributes(EditorPropsAttributes): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.attributes(JSRecord<JSString>): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.clipboardParser(): DOMParser
+teavmfans.ts.prosemirror_view.EditorProps.clipboardParser(DOMParser): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.clipboardSerializer(): DOMSerializer
+teavmfans.ts.prosemirror_view.EditorProps.clipboardSerializer(DOMSerializer): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.clipboardTextParser(): EditorPropsClipboardTextParser
+teavmfans.ts.prosemirror_view.EditorProps.clipboardTextParser(EditorPropsClipboardTextParser): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.clipboardTextSerializer(): EditorPropsClipboardTextSerializer
+teavmfans.ts.prosemirror_view.EditorProps.clipboardTextSerializer(EditorPropsClipboardTextSerializer): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.createSelectionBetween(): EditorPropsCreateSelectionBetween
+teavmfans.ts.prosemirror_view.EditorProps.createSelectionBetween(EditorPropsCreateSelectionBetween): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.decorations(): EditorPropsDecorations
+teavmfans.ts.prosemirror_view.EditorProps.decorations(EditorPropsDecorations): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.domParser(): DOMParser
+teavmfans.ts.prosemirror_view.EditorProps.domParser(DOMParser): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.dragCopies(): EditorPropsDragCopies
+teavmfans.ts.prosemirror_view.EditorProps.dragCopies(EditorPropsDragCopies): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.editable(): EditorPropsEditable
+teavmfans.ts.prosemirror_view.EditorProps.editable(EditorPropsEditable): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleClick(): EditorPropsHandleClick
+teavmfans.ts.prosemirror_view.EditorProps.handleClick(EditorPropsHandleClick): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleClickOn(): EditorPropsHandleClickOn
+teavmfans.ts.prosemirror_view.EditorProps.handleClickOn(EditorPropsHandleClickOn): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleDOMEvents(): JSRecord<JSFunction>
+teavmfans.ts.prosemirror_view.EditorProps.handleDOMEvents(JSRecord<JSFunction>): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleDoubleClick(): EditorPropsHandleDoubleClick
+teavmfans.ts.prosemirror_view.EditorProps.handleDoubleClick(EditorPropsHandleDoubleClick): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleDoubleClickOn(): EditorPropsHandleDoubleClickOn
+teavmfans.ts.prosemirror_view.EditorProps.handleDoubleClickOn(EditorPropsHandleDoubleClickOn): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleDrop(): EditorPropsHandleDrop
+teavmfans.ts.prosemirror_view.EditorProps.handleDrop(EditorPropsHandleDrop): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleKeyDown(): EditorPropsHandleKeyDown
+teavmfans.ts.prosemirror_view.EditorProps.handleKeyDown(EditorPropsHandleKeyDown): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleKeyPress(): EditorPropsHandleKeyPress
+teavmfans.ts.prosemirror_view.EditorProps.handleKeyPress(EditorPropsHandleKeyPress): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handlePaste(): EditorPropsHandlePaste
+teavmfans.ts.prosemirror_view.EditorProps.handlePaste(EditorPropsHandlePaste): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleScrollToSelection(): EditorPropsHandleScrollToSelection
+teavmfans.ts.prosemirror_view.EditorProps.handleScrollToSelection(EditorPropsHandleScrollToSelection): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleTextInput(): EditorPropsHandleTextInput
+teavmfans.ts.prosemirror_view.EditorProps.handleTextInput(EditorPropsHandleTextInput): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleTripleClick(): EditorPropsHandleTripleClick
+teavmfans.ts.prosemirror_view.EditorProps.handleTripleClick(EditorPropsHandleTripleClick): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.handleTripleClickOn(): EditorPropsHandleTripleClickOn
+teavmfans.ts.prosemirror_view.EditorProps.handleTripleClickOn(EditorPropsHandleTripleClickOn): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.markViews(): JSRecord<JSFunction>
+teavmfans.ts.prosemirror_view.EditorProps.markViews(JSRecord<JSFunction>): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.nodeViews(): JSRecord<JSFunction>
+teavmfans.ts.prosemirror_view.EditorProps.nodeViews(JSRecord<JSFunction>): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.scrollMargin(): EditorPropsScrollThresholdOrNumber
+teavmfans.ts.prosemirror_view.EditorProps.scrollMargin(EditorPropsScrollMargin): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.scrollMargin(double): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.scrollThreshold(): EditorPropsScrollThresholdOrNumber
+teavmfans.ts.prosemirror_view.EditorProps.scrollThreshold(EditorPropsScrollThreshold): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.scrollThreshold(double): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.transformCopied(): EditorPropsTransformCopied
+teavmfans.ts.prosemirror_view.EditorProps.transformCopied(EditorPropsTransformCopied): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.transformPasted(): EditorPropsTransformPasted
+teavmfans.ts.prosemirror_view.EditorProps.transformPasted(EditorPropsTransformPasted): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.transformPastedHTML(): EditorPropsTransformPastedHTML
+teavmfans.ts.prosemirror_view.EditorProps.transformPastedHTML(EditorPropsTransformPastedHTML): EditorProps
+teavmfans.ts.prosemirror_view.EditorProps.transformPastedText(): EditorPropsTransformPastedText
+teavmfans.ts.prosemirror_view.EditorProps.transformPastedText(EditorPropsTransformPastedText): EditorProps
+teavmfans.ts.prosemirror_view.EditorPropsAdjustSelectionFromDOM functor
+teavmfans.ts.prosemirror_view.EditorPropsAdjustSelectionFromDOM.call(EditorView, Selection): Selection
+teavmfans.ts.prosemirror_view.EditorPropsAdjustSelectionFromDOM.js(EditorPropsAdjustSelectionFromDOM): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsAttributes functor
+teavmfans.ts.prosemirror_view.EditorPropsAttributes.call(EditorState): JSRecord<JSString>
+teavmfans.ts.prosemirror_view.EditorPropsAttributes.js(EditorPropsAttributes): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsAttributesOrStringRecord union
+teavmfans.ts.prosemirror_view.EditorPropsAttributesOrStringRecord.OfEditorPropsAttributes(EditorPropsAttributes)
+teavmfans.ts.prosemirror_view.EditorPropsAttributesOrStringRecord.OfStringRecord(JSRecord<JSString>)
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextParser functor
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextParser.call(String, ResolvedPos, boolean, EditorView): Slice
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextParser.js(EditorPropsClipboardTextParser): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextSerializer functor
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextSerializer.call(Slice, EditorView): String
+teavmfans.ts.prosemirror_view.EditorPropsClipboardTextSerializer.js(EditorPropsClipboardTextSerializer): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsCreateSelectionBetween functor
+teavmfans.ts.prosemirror_view.EditorPropsCreateSelectionBetween.call(EditorView, ResolvedPos, ResolvedPos): Selection
+teavmfans.ts.prosemirror_view.EditorPropsCreateSelectionBetween.js(EditorPropsCreateSelectionBetween): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsDecorations functor
+teavmfans.ts.prosemirror_view.EditorPropsDecorations.call(EditorState): DecorationSource
+teavmfans.ts.prosemirror_view.EditorPropsDecorations.js(EditorPropsDecorations): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsDragCopies functor
+teavmfans.ts.prosemirror_view.EditorPropsDragCopies.call(MouseEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsDragCopies.js(EditorPropsDragCopies): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsEditable functor
+teavmfans.ts.prosemirror_view.EditorPropsEditable.call(EditorState): boolean
+teavmfans.ts.prosemirror_view.EditorPropsEditable.js(EditorPropsEditable): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleClick functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleClick.call(EditorView, int, MouseEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleClick.js(EditorPropsHandleClick): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleClickOn functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleClickOn.call(EditorView, int, Node, int, MouseEvent, boolean): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleClickOn.js(EditorPropsHandleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleDOMEvents functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleDOMEvents.call(EditorView, JSObject): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleDOMEvents.js(EditorPropsHandleDOMEvents): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClick functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClick.call(EditorView, int, MouseEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClick.js(EditorPropsHandleDoubleClick): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClickOn functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClickOn.call(EditorView, int, Node, int, MouseEvent, boolean): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleDoubleClickOn.js(EditorPropsHandleDoubleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleDrop functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleDrop.call(EditorView, MouseEvent, Slice, boolean): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleDrop.js(EditorPropsHandleDrop): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyDown functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyDown.call(EditorView, KeyboardEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyDown.js(EditorPropsHandleKeyDown): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyPress functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyPress.call(EditorView, KeyboardEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleKeyPress.js(EditorPropsHandleKeyPress): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandlePaste functor
+teavmfans.ts.prosemirror_view.EditorPropsHandlePaste.call(EditorView, Event, Slice): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandlePaste.js(EditorPropsHandlePaste): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleScrollToSelection functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleScrollToSelection.call(EditorView): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleScrollToSelection.js(EditorPropsHandleScrollToSelection): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInput functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInput.call(EditorView, int, int, String, EditorPropsHandleTextInputDeflt): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInput.js(EditorPropsHandleTextInput): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInputDeflt functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInputDeflt.call(): Transaction
+teavmfans.ts.prosemirror_view.EditorPropsHandleTextInputDeflt.js(EditorPropsHandleTextInputDeflt): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClick functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClick.call(EditorView, int, MouseEvent): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClick.js(EditorPropsHandleTripleClick): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClickOn functor
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClickOn.call(EditorView, int, Node, int, MouseEvent, boolean): boolean
+teavmfans.ts.prosemirror_view.EditorPropsHandleTripleClickOn.js(EditorPropsHandleTripleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin interface
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.bottom(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.bottom(double): EditorPropsScrollMargin
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.left(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.left(double): EditorPropsScrollMargin
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.right(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.right(double): EditorPropsScrollMargin
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.top(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollMargin.top(double): EditorPropsScrollMargin
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold interface
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.bottom(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.bottom(double): EditorPropsScrollThreshold
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.left(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.left(double): EditorPropsScrollThreshold
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.right(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.right(double): EditorPropsScrollThreshold
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.top(): double
+teavmfans.ts.prosemirror_view.EditorPropsScrollThreshold.top(double): EditorPropsScrollThreshold
+teavmfans.ts.prosemirror_view.EditorPropsScrollThresholdOrNumber union
+teavmfans.ts.prosemirror_view.EditorPropsScrollThresholdOrNumber.Num(double)
+teavmfans.ts.prosemirror_view.EditorPropsScrollThresholdOrNumber.OfEditorPropsScrollThreshold(EditorPropsScrollThreshold)
+teavmfans.ts.prosemirror_view.EditorPropsTransformCopied functor
+teavmfans.ts.prosemirror_view.EditorPropsTransformCopied.call(Slice, EditorView): Slice
+teavmfans.ts.prosemirror_view.EditorPropsTransformCopied.js(EditorPropsTransformCopied): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsTransformPasted functor
+teavmfans.ts.prosemirror_view.EditorPropsTransformPasted.call(Slice, EditorView, boolean): Slice
+teavmfans.ts.prosemirror_view.EditorPropsTransformPasted.js(EditorPropsTransformPasted): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedHTML functor
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedHTML.call(String, EditorView): String
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedHTML.js(EditorPropsTransformPastedHTML): JSFunction static
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedText functor
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedText.call(String, boolean, EditorView): String
+teavmfans.ts.prosemirror_view.EditorPropsTransformPastedText.js(EditorPropsTransformPastedText): JSFunction static
+teavmfans.ts.prosemirror_view.EditorView class
+teavmfans.ts.prosemirror_view.EditorView(EditorViewNewPlace, DirectEditorProps)
+teavmfans.ts.prosemirror_view.EditorView(EditorViewNewPlaceMount, DirectEditorProps)
+teavmfans.ts.prosemirror_view.EditorView(Node, DirectEditorProps)
+teavmfans.ts.prosemirror_view.EditorView.composing(): boolean
+teavmfans.ts.prosemirror_view.EditorView.coordsAtPos(int): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorView.coordsAtPos(int, int): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorView.destroy(): void
+teavmfans.ts.prosemirror_view.EditorView.dispatch(Transaction): void
+teavmfans.ts.prosemirror_view.EditorView.dispatchEvent(Event): void
+teavmfans.ts.prosemirror_view.EditorView.dom(): HTMLElement
+teavmfans.ts.prosemirror_view.EditorView.domAtPos(int): EditorViewDomAtPos
+teavmfans.ts.prosemirror_view.EditorView.domAtPos(int, int): EditorViewDomAtPos
+teavmfans.ts.prosemirror_view.EditorView.dragging(): EditorViewDragging
+teavmfans.ts.prosemirror_view.EditorView.dragging(EditorViewDragging): void
+teavmfans.ts.prosemirror_view.EditorView.editable(): boolean
+teavmfans.ts.prosemirror_view.EditorView.editable(boolean): void
+teavmfans.ts.prosemirror_view.EditorView.endOfTextblock(String): boolean
+teavmfans.ts.prosemirror_view.EditorView.endOfTextblock(String, EditorState): boolean
+teavmfans.ts.prosemirror_view.EditorView.focus(): void
+teavmfans.ts.prosemirror_view.EditorView.hasFocus(): boolean
+teavmfans.ts.prosemirror_view.EditorView.isDestroyed(): boolean
+teavmfans.ts.prosemirror_view.EditorView.nodeDOM(int): Node
+teavmfans.ts.prosemirror_view.EditorView.pasteHTML(String): boolean
+teavmfans.ts.prosemirror_view.EditorView.pasteHTML(String, Event): boolean
+teavmfans.ts.prosemirror_view.EditorView.pasteText(String): boolean
+teavmfans.ts.prosemirror_view.EditorView.pasteText(String, Event): boolean
+teavmfans.ts.prosemirror_view.EditorView.posAtCoords(EditorViewPosAtCoordsCoords): EditorViewPosAtCoords
+teavmfans.ts.prosemirror_view.EditorView.posAtDOM(Node, int): int
+teavmfans.ts.prosemirror_view.EditorView.posAtDOM(Node, int, int): int
+teavmfans.ts.prosemirror_view.EditorView.props(): DirectEditorProps
+teavmfans.ts.prosemirror_view.EditorView.root(): DocumentOrDocumentFragment
+teavmfans.ts.prosemirror_view.EditorView.serializeForClipboard(Slice): EditorViewSerializeForClipboard
+teavmfans.ts.prosemirror_view.EditorView.setProps(DirectEditorProps): void
+teavmfans.ts.prosemirror_view.EditorView.someProp(String): JSObject
+teavmfans.ts.prosemirror_view.EditorView.someProp(String, EditorViewSomePropF<TResult>): TResult
+teavmfans.ts.prosemirror_view.EditorView.state(): EditorState
+teavmfans.ts.prosemirror_view.EditorView.state(EditorState): void
+teavmfans.ts.prosemirror_view.EditorView.update(DirectEditorProps): void
+teavmfans.ts.prosemirror_view.EditorView.updateRoot(): void
+teavmfans.ts.prosemirror_view.EditorView.updateState(EditorState): void
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos interface
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.bottom(): double
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.bottom(double): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.left(): double
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.left(double): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.right(): double
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.right(double): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.top(): double
+teavmfans.ts.prosemirror_view.EditorViewCoordsAtPos.top(double): EditorViewCoordsAtPos
+teavmfans.ts.prosemirror_view.EditorViewDomAtPos interface
+teavmfans.ts.prosemirror_view.EditorViewDomAtPos.node(): Node
+teavmfans.ts.prosemirror_view.EditorViewDomAtPos.node(Node): EditorViewDomAtPos
+teavmfans.ts.prosemirror_view.EditorViewDomAtPos.offset(): int
+teavmfans.ts.prosemirror_view.EditorViewDomAtPos.offset(int): EditorViewDomAtPos
+teavmfans.ts.prosemirror_view.EditorViewDragging interface
+teavmfans.ts.prosemirror_view.EditorViewDragging.move(): boolean
+teavmfans.ts.prosemirror_view.EditorViewDragging.move(boolean): EditorViewDragging
+teavmfans.ts.prosemirror_view.EditorViewDragging.slice(): Slice
+teavmfans.ts.prosemirror_view.EditorViewDragging.slice(Slice): EditorViewDragging
+teavmfans.ts.prosemirror_view.EditorViewNewPlace functor
+teavmfans.ts.prosemirror_view.EditorViewNewPlace.call(HTMLElement): void
+teavmfans.ts.prosemirror_view.EditorViewNewPlace.js(EditorViewNewPlace): JSFunction static
+teavmfans.ts.prosemirror_view.EditorViewNewPlaceMount interface
+teavmfans.ts.prosemirror_view.EditorViewNewPlaceMount.mount(): HTMLElement
+teavmfans.ts.prosemirror_view.EditorViewNewPlaceMount.mount(HTMLElement): EditorViewNewPlaceMount
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords interface
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.affinity(): int
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.affinity(int): EditorViewPosAtCoords
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.inside(): int
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.inside(int): EditorViewPosAtCoords
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.pos(): int
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoords.pos(int): EditorViewPosAtCoords
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords interface
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords.left(): double
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords.left(double): EditorViewPosAtCoordsCoords
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords.top(): double
+teavmfans.ts.prosemirror_view.EditorViewPosAtCoordsCoords.top(double): EditorViewPosAtCoordsCoords
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard interface
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.dom(): HTMLElement
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.dom(HTMLElement): EditorViewSerializeForClipboard
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.slice(): Slice
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.slice(Slice): EditorViewSerializeForClipboard
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.text(): String
+teavmfans.ts.prosemirror_view.EditorViewSerializeForClipboard.text(String): EditorViewSerializeForClipboard
+teavmfans.ts.prosemirror_view.EditorViewSomePropF functor
+teavmfans.ts.prosemirror_view.EditorViewSomePropF.call(JSObject): TResult
+teavmfans.ts.prosemirror_view.EditorViewSomePropF.js(EditorViewSomePropF<TResult>): JSFunction static
+teavmfans.ts.prosemirror_view.Functions statics
+teavmfans.ts.prosemirror_view.Functions.of(DecorationGroupForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationSetFindPredicate): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationSetForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationSetMapOptionsOnRemove): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationSourceForEachSetF): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationWidgetSpecDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DecorationWidgetSpecStopEvent): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(DirectEditorPropsDispatchTransaction): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsAdjustSelectionFromDOM): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsAttributes): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsClipboardTextParser): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsClipboardTextSerializer): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsCreateSelectionBetween): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsDecorations): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsDragCopies): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsEditable): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleClick): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleDOMEvents): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleDoubleClick): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleDoubleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleDrop): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleKeyDown): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleKeyPress): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandlePaste): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleScrollToSelection): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleTextInput): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleTextInputDeflt): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleTripleClick): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsHandleTripleClickOn): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsTransformCopied): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsTransformPasted): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsTransformPastedHTML): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorPropsTransformPastedText): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorViewNewPlace): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(EditorViewSomePropF<?>): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(MarkViewConstructor): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(MarkViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(MarkViewIgnoreMutation): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(MarkViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewConstructor): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewConstructorGetPos): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewDeselectNode): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewIgnoreMutation): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewSelectNode): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewSetSelection): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewStopEvent): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(NodeViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(WidgetConstructorFunction): JSFunction static
+teavmfans.ts.prosemirror_view.Functions.of(WidgetConstructorFunctionGetPos): JSFunction static
+teavmfans.ts.prosemirror_view.MarkView interface
+teavmfans.ts.prosemirror_view.MarkView.contentDOM(): HTMLElement
+teavmfans.ts.prosemirror_view.MarkView.contentDOM(HTMLElement): MarkView
+teavmfans.ts.prosemirror_view.MarkView.destroy(): MarkViewDestroy
+teavmfans.ts.prosemirror_view.MarkView.destroy(MarkViewDestroy): MarkView
+teavmfans.ts.prosemirror_view.MarkView.dom(): HTMLElement
+teavmfans.ts.prosemirror_view.MarkView.dom(HTMLElement): MarkView
+teavmfans.ts.prosemirror_view.MarkView.ignoreMutation(): MarkViewIgnoreMutation
+teavmfans.ts.prosemirror_view.MarkView.ignoreMutation(MarkViewIgnoreMutation): MarkView
+teavmfans.ts.prosemirror_view.MarkView.update(): MarkViewUpdate
+teavmfans.ts.prosemirror_view.MarkView.update(MarkViewUpdate): MarkView
+teavmfans.ts.prosemirror_view.MarkViewConstructor functor
+teavmfans.ts.prosemirror_view.MarkViewConstructor.call(Mark, EditorView, boolean): MarkView
+teavmfans.ts.prosemirror_view.MarkViewConstructor.js(MarkViewConstructor): JSFunction static
+teavmfans.ts.prosemirror_view.MarkViewDestroy functor
+teavmfans.ts.prosemirror_view.MarkViewDestroy.call(): void
+teavmfans.ts.prosemirror_view.MarkViewDestroy.js(MarkViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.MarkViewIgnoreMutation functor
+teavmfans.ts.prosemirror_view.MarkViewIgnoreMutation.call(ViewMutationRecord): boolean
+teavmfans.ts.prosemirror_view.MarkViewIgnoreMutation.js(MarkViewIgnoreMutation): JSFunction static
+teavmfans.ts.prosemirror_view.MarkViewUpdate functor
+teavmfans.ts.prosemirror_view.MarkViewUpdate.call(Mark): boolean
+teavmfans.ts.prosemirror_view.MarkViewUpdate.js(MarkViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_view.NodeView interface
+teavmfans.ts.prosemirror_view.NodeView.contentDOM(): HTMLElement
+teavmfans.ts.prosemirror_view.NodeView.contentDOM(HTMLElement): NodeView
+teavmfans.ts.prosemirror_view.NodeView.deselectNode(): NodeViewDeselectNode
+teavmfans.ts.prosemirror_view.NodeView.deselectNode(NodeViewDeselectNode): NodeView
+teavmfans.ts.prosemirror_view.NodeView.destroy(): NodeViewDestroy
+teavmfans.ts.prosemirror_view.NodeView.destroy(NodeViewDestroy): NodeView
+teavmfans.ts.prosemirror_view.NodeView.dom(): HTMLElement
+teavmfans.ts.prosemirror_view.NodeView.dom(HTMLElement): NodeView
+teavmfans.ts.prosemirror_view.NodeView.ignoreMutation(): NodeViewIgnoreMutation
+teavmfans.ts.prosemirror_view.NodeView.ignoreMutation(NodeViewIgnoreMutation): NodeView
+teavmfans.ts.prosemirror_view.NodeView.multiType(): Boolean
+teavmfans.ts.prosemirror_view.NodeView.multiType(boolean): NodeView
+teavmfans.ts.prosemirror_view.NodeView.selectNode(): NodeViewSelectNode
+teavmfans.ts.prosemirror_view.NodeView.selectNode(NodeViewSelectNode): NodeView
+teavmfans.ts.prosemirror_view.NodeView.setSelection(): NodeViewSetSelection
+teavmfans.ts.prosemirror_view.NodeView.setSelection(NodeViewSetSelection): NodeView
+teavmfans.ts.prosemirror_view.NodeView.stopEvent(): NodeViewStopEvent
+teavmfans.ts.prosemirror_view.NodeView.stopEvent(NodeViewStopEvent): NodeView
+teavmfans.ts.prosemirror_view.NodeView.update(): NodeViewUpdate
+teavmfans.ts.prosemirror_view.NodeView.update(NodeViewUpdate): NodeView
+teavmfans.ts.prosemirror_view.NodeViewConstructor functor
+teavmfans.ts.prosemirror_view.NodeViewConstructor.call(Node, EditorView, NodeViewConstructorGetPos, JSArrayReader<Decoration>, DecorationSource): NodeView
+teavmfans.ts.prosemirror_view.NodeViewConstructor.js(NodeViewConstructor): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewConstructorGetPos functor
+teavmfans.ts.prosemirror_view.NodeViewConstructorGetPos.call(): JSNumber
+teavmfans.ts.prosemirror_view.NodeViewConstructorGetPos.js(NodeViewConstructorGetPos): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewDeselectNode functor
+teavmfans.ts.prosemirror_view.NodeViewDeselectNode.call(): void
+teavmfans.ts.prosemirror_view.NodeViewDeselectNode.js(NodeViewDeselectNode): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewDestroy functor
+teavmfans.ts.prosemirror_view.NodeViewDestroy.call(): void
+teavmfans.ts.prosemirror_view.NodeViewDestroy.js(NodeViewDestroy): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewIgnoreMutation functor
+teavmfans.ts.prosemirror_view.NodeViewIgnoreMutation.call(ViewMutationRecord): boolean
+teavmfans.ts.prosemirror_view.NodeViewIgnoreMutation.js(NodeViewIgnoreMutation): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewSelectNode functor
+teavmfans.ts.prosemirror_view.NodeViewSelectNode.call(): void
+teavmfans.ts.prosemirror_view.NodeViewSelectNode.js(NodeViewSelectNode): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewSetSelection functor
+teavmfans.ts.prosemirror_view.NodeViewSetSelection.call(int, int, JSObject): void
+teavmfans.ts.prosemirror_view.NodeViewSetSelection.js(NodeViewSetSelection): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewStopEvent functor
+teavmfans.ts.prosemirror_view.NodeViewStopEvent.call(Event): boolean
+teavmfans.ts.prosemirror_view.NodeViewStopEvent.js(NodeViewStopEvent): JSFunction static
+teavmfans.ts.prosemirror_view.NodeViewUpdate functor
+teavmfans.ts.prosemirror_view.NodeViewUpdate.call(Node, JSArrayReader<Decoration>, DecorationSource): boolean
+teavmfans.ts.prosemirror_view.NodeViewUpdate.js(NodeViewUpdate): JSFunction static
+teavmfans.ts.prosemirror_view.ViewMutationRecord interface
+teavmfans.ts.prosemirror_view.ViewMutationRecord.attributeName(): String
+teavmfans.ts.prosemirror_view.ViewMutationRecord.oldValue(): String
+teavmfans.ts.prosemirror_view.ViewMutationRecord.target(): Node
+teavmfans.ts.prosemirror_view.ViewMutationRecord.type(): String
+teavmfans.ts.prosemirror_view.WidgetConstructor union
+teavmfans.ts.prosemirror_view.WidgetConstructor.OfNode(Node)
+teavmfans.ts.prosemirror_view.WidgetConstructor.OfWidgetConstructorFunction(WidgetConstructorFunction)
+teavmfans.ts.prosemirror_view.WidgetConstructorFunction functor
+teavmfans.ts.prosemirror_view.WidgetConstructorFunction.call(EditorView, WidgetConstructorFunctionGetPos): Node
+teavmfans.ts.prosemirror_view.WidgetConstructorFunction.js(WidgetConstructorFunction): JSFunction static
+teavmfans.ts.prosemirror_view.WidgetConstructorFunctionGetPos functor
+teavmfans.ts.prosemirror_view.WidgetConstructorFunctionGetPos.call(): JSNumber
+teavmfans.ts.prosemirror_view.WidgetConstructorFunctionGetPos.js(WidgetConstructorFunctionGetPos): JSFunction static

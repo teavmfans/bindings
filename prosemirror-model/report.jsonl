@@ -1,0 +1,330 @@
+{"id":"AttributeSpec","status":"generated","java":["teavmfans.ts.prosemirror_model.AttributeSpec"],"line":1117}
+{"id":"AttributeSpec.default","status":"generated","ts":"default?: any","java":["AttributeSpec.default_(): JSObject","AttributeSpec.default_(JSObject): AttributeSpec"]}
+{"id":"AttributeSpec.validate","status":"generated","ts":"validate?: string | ((value: any) => void)","java":["AttributeSpec.validate(): AttributeSpecValidateOrString","AttributeSpec.validate(String): AttributeSpec","AttributeSpec.validate(AttributeSpecValidate): AttributeSpec"]}
+{"id":"AttributeSpecValidate","status":"generated","ts":"(value: any) => void","java":["teavmfans.ts.prosemirror_model.AttributeSpecValidate"]}
+{"id":"Attrs","status":"generated","ts":"{ readonly [attr: string]: any }","line":709}
+{"id":"ContentMatch","status":"generated","java":["teavmfans.ts.prosemirror_model.ContentMatch"],"line":1372}
+{"id":"ContentMatch.defaultType","status":"generated","ts":"get defaultType(): NodeType | null","java":["ContentMatch.defaultType(): NodeType"]}
+{"id":"ContentMatch.edge","status":"generated","ts":"edge(n: number) => MatchEdge","java":["ContentMatch.edge(int): MatchEdge"]}
+{"id":"ContentMatch.edgeCount","status":"generated","ts":"get edgeCount(): number","java":["ContentMatch.edgeCount(): int"]}
+{"id":"ContentMatch.fillBefore","status":"generated","ts":"fillBefore(after: Fragment, toEnd?: boolean, startIndex?: number) => Fragment | null","java":["ContentMatch.fillBefore(Fragment): Fragment","ContentMatch.fillBefore(Fragment, boolean): Fragment","ContentMatch.fillBefore(Fragment, boolean, int): Fragment"]}
+{"id":"ContentMatch.findWrapping","status":"generated","ts":"findWrapping(target: NodeType) => readonly NodeType[] | null","java":["ContentMatch.findWrapping(NodeType): JSArrayReader<NodeType>"]}
+{"id":"ContentMatch.matchFragment","status":"generated","ts":"matchFragment(frag: Fragment, start?: number, end?: number) => ContentMatch | null","java":["ContentMatch.matchFragment(Fragment): ContentMatch","ContentMatch.matchFragment(Fragment, int): ContentMatch","ContentMatch.matchFragment(Fragment, int, int): ContentMatch"]}
+{"id":"ContentMatch.matchType","status":"generated","ts":"matchType(type: NodeType) => ContentMatch | null","java":["ContentMatch.matchType(NodeType): ContentMatch"]}
+{"id":"ContentMatch.validEnd","status":"generated","ts":"readonly validEnd: boolean","java":["ContentMatch.validEnd(): boolean"]}
+{"id":"DOMNode","status":"generated","ts":"InstanceType<typeof Node>","line":454}
+{"id":"DOMOutputSpec","status":"simplified","reasons":["tuple"],"ts":"Element | { dom: Element; contentDOM?: Element } | readonly [string, ...any[]]","java":["teavmfans.ts.prosemirror_model.DOMOutputSpec"],"line":83}
+{"id":"DOMOutputSpecDom","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMOutputSpecDom"]}
+{"id":"DOMOutputSpecDom.contentDOM","status":"generated","ts":"contentDOM?: Element","java":["DOMOutputSpecDom.contentDOM(): Element","DOMOutputSpecDom.contentDOM(Element): DOMOutputSpecDom"]}
+{"id":"DOMOutputSpecDom.dom","status":"generated","ts":"dom: Element","java":["DOMOutputSpecDom.dom(): Element","DOMOutputSpecDom.dom(Element): DOMOutputSpecDom"]}
+{"id":"DOMParser","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMParser"],"line":661}
+{"id":"DOMParser.new","status":"simplified","reasons":["union-in-type-argument"],"ts":"new (schema: Schema, rules: readonly ParseRule[]) => any","java":["DOMParser(Schema, JSArrayReader<?>)"]}
+{"id":"DOMParser.parse","status":"generated","ts":"parse(dom: DOMNode, options?: ParseOptions) => Node","java":["DOMParser.parse(Node): Node","DOMParser.parse(Node, ParseOptions): Node"]}
+{"id":"DOMParser.parseSlice","status":"generated","ts":"parseSlice(dom: DOMNode, options?: ParseOptions) => Slice","java":["DOMParser.parseSlice(Node): Slice","DOMParser.parseSlice(Node, ParseOptions): Slice"]}
+{"id":"DOMParser.rules","status":"simplified","reasons":["union-in-type-argument"],"ts":"readonly rules: readonly ParseRule[]","java":["DOMParser.rules(): JSArrayReader<JSObject>"]}
+{"id":"DOMParser.schema","status":"generated","ts":"readonly schema: Schema","java":["DOMParser.schema(): Schema"]}
+{"id":"DOMParser::fromSchema","status":"generated","ts":"fromSchema(schema: Schema) => DOMParser","java":["DOMParser.fromSchema(Schema): DOMParser static"]}
+{"id":"DOMSerializer","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMSerializer"],"line":91}
+{"id":"DOMSerializer.marks","status":"simplified","reasons":["function-in-type-argument"],"ts":"readonly marks: { [mark: string]: (mark: Mark, inline: boolean) => DOMOutputSpec }","java":["DOMSerializer.marks(): JSRecord<JSFunction>"]}
+{"id":"DOMSerializer.new","status":"simplified","reasons":["function-in-type-argument"],"ts":"new (nodes: { [node: string]: (node: Node) => DOMOutputSpec }, marks: { [mark: string]: (mark: Mark, inline: boolean) => DOMOutputSpec }) => any","java":["DOMSerializer(JSRecord<JSFunction>, JSRecord<JSFunction>)"]}
+{"id":"DOMSerializer.nodes","status":"simplified","reasons":["function-in-type-argument"],"ts":"readonly nodes: { [node: string]: (node: Node) => DOMOutputSpec }","java":["DOMSerializer.nodes(): JSRecord<JSFunction>"]}
+{"id":"DOMSerializer.serializeFragment","status":"generated","ts":"serializeFragment(fragment: Fragment, options?: { document?: Document }, target?: HTMLElement | DocumentFragment) => DocumentFragment | HTMLElement","java":["DOMSerializer.serializeFragment(Fragment): DocumentFragmentOrHTMLElement","DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions): DocumentFragmentOrHTMLElement","DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions, HTMLElement): DocumentFragmentOrHTMLElement","DOMSerializer.serializeFragment(Fragment, DOMSerializerSerializeFragmentOptions, DocumentFragment): DocumentFragmentOrHTMLElement"]}
+{"id":"DOMSerializer.serializeNode","status":"generated","ts":"serializeNode(node: Node, options?: { document?: Document }) => HTMLElement | Text","java":["DOMSerializer.serializeNode(Node): HTMLElementOrText","DOMSerializer.serializeNode(Node, DOMSerializerSerializeNodeOptions): HTMLElementOrText"]}
+{"id":"DOMSerializer::fromSchema","status":"generated","ts":"fromSchema(schema: Schema) => DOMSerializer","java":["DOMSerializer.fromSchema(Schema): DOMSerializer static"]}
+{"id":"DOMSerializer::marksFromSchema","status":"simplified","reasons":["function-in-type-argument"],"ts":"marksFromSchema(schema: Schema) => { [mark: string]: (mark: Mark, inline: boolean) => DOMOutputSpec }","java":["DOMSerializer.marksFromSchema(Schema): JSRecord<JSFunction> static"]}
+{"id":"DOMSerializer::nodesFromSchema","status":"simplified","reasons":["function-in-type-argument"],"ts":"nodesFromSchema(schema: Schema) => { [node: string]: (node: Node) => DOMOutputSpec }","java":["DOMSerializer.nodesFromSchema(Schema): JSRecord<JSFunction> static"]}
+{"id":"DOMSerializer::renderSpec","status":"simplified","reasons":["tuple"],"ts":"renderSpec(doc: Document, structure: DOMOutputSpec, xmlNS?: string | null) => { dom: HTMLElement; contentDOM?: HTMLElement }","java":["DOMSerializer.renderSpec(Document, Element): DOMSerializerRenderSpec static","DOMSerializer.renderSpec(Document, DOMOutputSpecDom): DOMSerializerRenderSpec static","DOMSerializer.renderSpec(Document, JSArray<?>): DOMSerializerRenderSpec static","DOMSerializer.renderSpec(Document, Element, String): DOMSerializerRenderSpec static","DOMSerializer.renderSpec(Document, DOMOutputSpecDom, String): DOMSerializerRenderSpec static","DOMSerializer.renderSpec(Document, JSArray<?>, String): DOMSerializerRenderSpec static"]}
+{"id":"DOMSerializerMarks","status":"simplified","reasons":["union-in-callback"],"ts":"(mark: Mark, inline: boolean) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerMarks"]}
+{"id":"DOMSerializerMarksFromSchema","status":"simplified","reasons":["union-in-callback"],"ts":"(mark: Mark, inline: boolean) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerMarksFromSchema"]}
+{"id":"DOMSerializerNewMarks","status":"simplified","reasons":["union-in-callback"],"ts":"(mark: Mark, inline: boolean) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerNewMarks"]}
+{"id":"DOMSerializerNewNodes","status":"simplified","reasons":["union-in-callback"],"ts":"(node: Node) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerNewNodes"]}
+{"id":"DOMSerializerNodes","status":"simplified","reasons":["union-in-callback"],"ts":"(node: Node) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerNodes"]}
+{"id":"DOMSerializerNodesFromSchema","status":"simplified","reasons":["union-in-callback"],"ts":"(node: Node) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.DOMSerializerNodesFromSchema"]}
+{"id":"DOMSerializerRenderSpec","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMSerializerRenderSpec"]}
+{"id":"DOMSerializerRenderSpec.contentDOM","status":"generated","ts":"contentDOM?: HTMLElement","java":["DOMSerializerRenderSpec.contentDOM(): HTMLElement","DOMSerializerRenderSpec.contentDOM(HTMLElement): DOMSerializerRenderSpec"]}
+{"id":"DOMSerializerRenderSpec.dom","status":"generated","ts":"dom: HTMLElement","java":["DOMSerializerRenderSpec.dom(): HTMLElement","DOMSerializerRenderSpec.dom(HTMLElement): DOMSerializerRenderSpec"]}
+{"id":"DOMSerializerSerializeFragmentOptions","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMSerializerSerializeFragmentOptions"]}
+{"id":"DOMSerializerSerializeFragmentOptions.document","status":"generated","ts":"document?: Document","java":["DOMSerializerSerializeFragmentOptions.document(): Document","DOMSerializerSerializeFragmentOptions.document(Document): DOMSerializerSerializeFragmentOptions"]}
+{"id":"DOMSerializerSerializeNodeOptions","status":"generated","java":["teavmfans.ts.prosemirror_model.DOMSerializerSerializeNodeOptions"]}
+{"id":"DOMSerializerSerializeNodeOptions.document","status":"generated","ts":"document?: Document","java":["DOMSerializerSerializeNodeOptions.document(): Document","DOMSerializerSerializeNodeOptions.document(Document): DOMSerializerSerializeNodeOptions"]}
+{"id":"Fragment","status":"generated","java":["teavmfans.ts.prosemirror_model.Fragment"],"line":1234}
+{"id":"Fragment.addToEnd","status":"generated","ts":"addToEnd(node: Node) => Fragment","java":["Fragment.addToEnd(Node): Fragment"]}
+{"id":"Fragment.addToStart","status":"generated","ts":"addToStart(node: Node) => Fragment","java":["Fragment.addToStart(Node): Fragment"]}
+{"id":"Fragment.append","status":"generated","ts":"append(other: Fragment) => Fragment","java":["Fragment.append(Fragment): Fragment"]}
+{"id":"Fragment.child","status":"generated","ts":"child(index: number) => Node","java":["Fragment.child(int): Node"]}
+{"id":"Fragment.childCount","status":"generated","ts":"get childCount(): number","java":["Fragment.childCount(): int"]}
+{"id":"Fragment.content","status":"generated","ts":"readonly content: readonly Node[]","java":["Fragment.content(): JSArrayReader<Node>"]}
+{"id":"Fragment.cut","status":"generated","ts":"cut(from: number, to?: number) => Fragment","java":["Fragment.cut(int): Fragment","Fragment.cut(int, int): Fragment"]}
+{"id":"Fragment.descendants","status":"generated","ts":"descendants(f: (node: Node, pos: number, parent: Node | null, index: number) => boolean | void) => void","java":["Fragment.descendants(FragmentDescendantsF): void"]}
+{"id":"Fragment.eq","status":"generated","ts":"eq(other: Fragment) => boolean","java":["Fragment.eq(Fragment): boolean"]}
+{"id":"Fragment.findDiffEnd","status":"generated","ts":"findDiffEnd(other: Fragment, pos?: number, otherPos?: number) => { a: number; b: number } | null","java":["Fragment.findDiffEnd(Fragment): FragmentFindDiffEnd","Fragment.findDiffEnd(Fragment, int): FragmentFindDiffEnd","Fragment.findDiffEnd(Fragment, int, int): FragmentFindDiffEnd"]}
+{"id":"Fragment.findDiffStart","status":"generated","ts":"findDiffStart(other: Fragment, pos?: number) => number | null","java":["Fragment.findDiffStart(Fragment): Integer","Fragment.findDiffStart(Fragment, int): Integer"]}
+{"id":"Fragment.firstChild","status":"generated","ts":"get firstChild(): Node | null","java":["Fragment.firstChild(): Node"]}
+{"id":"Fragment.forEach","status":"generated","ts":"forEach(f: (node: Node, offset: number, index: number) => void) => void","java":["Fragment.forEach(FragmentForEachF): void"]}
+{"id":"Fragment.lastChild","status":"generated","ts":"get lastChild(): Node | null","java":["Fragment.lastChild(): Node"]}
+{"id":"Fragment.maybeChild","status":"generated","ts":"maybeChild(index: number) => Node | null","java":["Fragment.maybeChild(int): Node"]}
+{"id":"Fragment.nodesBetween","status":"generated","ts":"nodesBetween(from: number, to: number, f: (node: Node, start: number, parent: Node | null, index: number) => boolean | void, nodeStart?: number, parent?: Node) => void","java":["Fragment.nodesBetween(int, int, FragmentNodesBetweenF): void","Fragment.nodesBetween(int, int, FragmentNodesBetweenF, int): void","Fragment.nodesBetween(int, int, FragmentNodesBetweenF, int, Node): void"]}
+{"id":"Fragment.replaceChild","status":"generated","ts":"replaceChild(index: number, node: Node) => Fragment","java":["Fragment.replaceChild(int, Node): Fragment"]}
+{"id":"Fragment.size","status":"generated","ts":"readonly size: number","java":["Fragment.size(): int"]}
+{"id":"Fragment.textBetween","status":"generated","ts":"textBetween(from: number, to: number, blockSeparator?: string | null, leafText?: string | null | ((leafNode: Node) => string)) => string","java":["Fragment.textBetween(int, int): String","Fragment.textBetween(int, int, String): String","Fragment.textBetween(int, int, String, String): String","Fragment.textBetween(int, int, String, FragmentTextBetweenLeafText): String"]}
+{"id":"Fragment.toJSON","status":"generated","ts":"toJSON() => any","java":["Fragment.toJSON(): JSObject"]}
+{"id":"Fragment.toString","status":"generated","ts":"toString() => string","java":["Fragment.toString(): String"]}
+{"id":"Fragment::empty","status":"generated","ts":"static empty: Fragment","java":["Fragment.empty(): Fragment static"]}
+{"id":"Fragment::from","status":"generated","ts":"from(nodes?: Fragment | Node | readonly Node[] | null) => Fragment","java":["Fragment.from(): Fragment static","Fragment.from(Fragment): Fragment static","Fragment.from(Node): Fragment static","Fragment.from(JSArrayReader<Node>): Fragment static"]}
+{"id":"Fragment::fromArray","status":"generated","ts":"fromArray(array: readonly Node[]) => Fragment","java":["Fragment.fromArray(JSArrayReader<Node>): Fragment static"]}
+{"id":"Fragment::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, value: any) => Fragment","java":["Fragment.fromJSON(Schema, JSObject): Fragment static"]}
+{"id":"FragmentDescendantsF","status":"generated","ts":"(node: Node, pos: number, parent: Node | null, index: number) => boolean | void","java":["teavmfans.ts.prosemirror_model.FragmentDescendantsF"]}
+{"id":"FragmentFindDiffEnd","status":"generated","java":["teavmfans.ts.prosemirror_model.FragmentFindDiffEnd"]}
+{"id":"FragmentFindDiffEnd.a","status":"generated","ts":"a: number","java":["FragmentFindDiffEnd.a(): int","FragmentFindDiffEnd.a(int): FragmentFindDiffEnd"]}
+{"id":"FragmentFindDiffEnd.b","status":"generated","ts":"b: number","java":["FragmentFindDiffEnd.b(): int","FragmentFindDiffEnd.b(int): FragmentFindDiffEnd"]}
+{"id":"FragmentForEachF","status":"generated","ts":"(node: Node, offset: number, index: number) => void","java":["teavmfans.ts.prosemirror_model.FragmentForEachF"]}
+{"id":"FragmentNodesBetweenF","status":"generated","ts":"(node: Node, start: number, parent: Node | null, index: number) => boolean | void","java":["teavmfans.ts.prosemirror_model.FragmentNodesBetweenF"]}
+{"id":"FragmentTextBetweenLeafText","status":"generated","ts":"(leafNode: Node) => string","java":["teavmfans.ts.prosemirror_model.FragmentTextBetweenLeafText"]}
+{"id":"GenericParseRule","status":"generated","java":["teavmfans.ts.prosemirror_model.GenericParseRule"],"line":512}
+{"id":"GenericParseRule.attrs","status":"generated","ts":"attrs?: Attrs","java":["GenericParseRule.attrs(): JSRecord<JSObject>","GenericParseRule.attrs(JSRecord<?>): GenericParseRule"]}
+{"id":"GenericParseRule.closeParent","status":"generated","ts":"closeParent?: boolean","java":["GenericParseRule.closeParent(): Boolean","GenericParseRule.closeParent(boolean): GenericParseRule"]}
+{"id":"GenericParseRule.consuming","status":"generated","ts":"consuming?: boolean","java":["GenericParseRule.consuming(): Boolean","GenericParseRule.consuming(boolean): GenericParseRule"]}
+{"id":"GenericParseRule.context","status":"generated","ts":"context?: string","java":["GenericParseRule.context(): String","GenericParseRule.context(String): GenericParseRule"]}
+{"id":"GenericParseRule.ignore","status":"generated","ts":"ignore?: boolean","java":["GenericParseRule.ignore(): Boolean","GenericParseRule.ignore(boolean): GenericParseRule"]}
+{"id":"GenericParseRule.mark","status":"generated","ts":"mark?: string","java":["GenericParseRule.mark(): String","GenericParseRule.mark(String): GenericParseRule"]}
+{"id":"GenericParseRule.priority","status":"generated","ts":"priority?: number","java":["GenericParseRule.priority(): Integer","GenericParseRule.priority(int): GenericParseRule"]}
+{"id":"GenericParseRule.skip","status":"generated","ts":"skip?: boolean","java":["GenericParseRule.skip(): Boolean","GenericParseRule.skip(boolean): GenericParseRule"]}
+{"id":"Mark","status":"generated","java":["teavmfans.ts.prosemirror_model.Mark"],"line":11}
+{"id":"Mark.addToSet","status":"generated","ts":"addToSet(set: readonly Mark[]) => readonly Mark[]","java":["Mark.addToSet(JSArrayReader<Mark>): JSArrayReader<Mark>"]}
+{"id":"Mark.attrs","status":"generated","ts":"readonly attrs: Attrs","java":["Mark.attrs(): JSRecord<JSObject>"]}
+{"id":"Mark.eq","status":"generated","ts":"eq(other: Mark) => boolean","java":["Mark.eq(Mark): boolean"]}
+{"id":"Mark.isInSet","status":"generated","ts":"isInSet(set: readonly Mark[]) => boolean","java":["Mark.isInSet(JSArrayReader<Mark>): boolean"]}
+{"id":"Mark.removeFromSet","status":"generated","ts":"removeFromSet(set: readonly Mark[]) => readonly Mark[]","java":["Mark.removeFromSet(JSArrayReader<Mark>): JSArrayReader<Mark>"]}
+{"id":"Mark.toJSON","status":"generated","ts":"toJSON() => any","java":["Mark.toJSON(): JSObject"]}
+{"id":"Mark.type","status":"generated","ts":"readonly type: MarkType","java":["Mark.type(): MarkType"]}
+{"id":"Mark::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Mark","java":["Mark.fromJSON(Schema, JSObject): Mark static"]}
+{"id":"Mark::none","status":"generated","ts":"static none: readonly Mark[]","java":["Mark.none(): JSArrayReader<Mark> static"]}
+{"id":"Mark::sameSet","status":"generated","ts":"sameSet(a: readonly Mark[], b: readonly Mark[]) => boolean","java":["Mark.sameSet(JSArrayReader<Mark>, JSArrayReader<Mark>): boolean static"]}
+{"id":"Mark::setFrom","status":"generated","ts":"setFrom(marks?: Mark | readonly Mark[] | null) => readonly Mark[]","java":["Mark.setFrom(): JSArrayReader<Mark> static","Mark.setFrom(Mark): JSArrayReader<Mark> static","Mark.setFrom(JSArrayReader<Mark>): JSArrayReader<Mark> static"]}
+{"id":"MarkSpec","status":"generated","java":["teavmfans.ts.prosemirror_model.MarkSpec"],"line":1050}
+{"id":"MarkSpec.[index]","status":"generated","ts":"[key: string]: any"}
+{"id":"MarkSpec.attrs","status":"generated","ts":"attrs?: { [name: string]: AttributeSpec }","java":["MarkSpec.attrs(): JSRecord<AttributeSpec>","MarkSpec.attrs(JSRecord<AttributeSpec>): MarkSpec"]}
+{"id":"MarkSpec.code","status":"generated","ts":"code?: boolean","java":["MarkSpec.code(): Boolean","MarkSpec.code(boolean): MarkSpec"]}
+{"id":"MarkSpec.excludes","status":"generated","ts":"excludes?: string","java":["MarkSpec.excludes(): String","MarkSpec.excludes(String): MarkSpec"]}
+{"id":"MarkSpec.group","status":"generated","ts":"group?: string","java":["MarkSpec.group(): String","MarkSpec.group(String): MarkSpec"]}
+{"id":"MarkSpec.inclusive","status":"generated","ts":"inclusive?: boolean","java":["MarkSpec.inclusive(): Boolean","MarkSpec.inclusive(boolean): MarkSpec"]}
+{"id":"MarkSpec.parseDOM","status":"simplified","reasons":["union-in-type-argument"],"ts":"parseDOM?: readonly ParseRule[]","java":["MarkSpec.parseDOM(): JSArrayReader<JSObject>","MarkSpec.parseDOM(JSArrayReader<?>): MarkSpec"]}
+{"id":"MarkSpec.spanning","status":"generated","ts":"spanning?: boolean","java":["MarkSpec.spanning(): Boolean","MarkSpec.spanning(boolean): MarkSpec"]}
+{"id":"MarkSpec.toDOM","status":"generated","ts":"toDOM?: (mark: Mark, inline: boolean) => DOMOutputSpec","java":["MarkSpec.toDOM(): MarkSpecToDOM","MarkSpec.toDOM(MarkSpecToDOM): MarkSpec"]}
+{"id":"MarkSpecToDOM","status":"simplified","reasons":["union-in-callback"],"ts":"(mark: Mark, inline: boolean) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.MarkSpecToDOM"]}
+{"id":"MarkType","status":"generated","java":["teavmfans.ts.prosemirror_model.MarkType"],"line":836}
+{"id":"MarkType.create","status":"generated","ts":"create(attrs?: Attrs | null) => Mark","java":["MarkType.create(): Mark","MarkType.create(JSRecord<?>): Mark"]}
+{"id":"MarkType.excludes","status":"generated","ts":"excludes(other: MarkType) => boolean","java":["MarkType.excludes(MarkType): boolean"]}
+{"id":"MarkType.isInSet","status":"generated","ts":"isInSet(set: readonly Mark[]) => Mark | undefined","java":["MarkType.isInSet(JSArrayReader<Mark>): Mark"]}
+{"id":"MarkType.name","status":"generated","ts":"readonly name: string","java":["MarkType.name(): String"]}
+{"id":"MarkType.removeFromSet","status":"generated","ts":"removeFromSet(set: readonly Mark[]) => readonly Mark[]","java":["MarkType.removeFromSet(JSArrayReader<Mark>): JSArrayReader<Mark>"]}
+{"id":"MarkType.schema","status":"generated","ts":"readonly schema: Schema","java":["MarkType.schema(): Schema"]}
+{"id":"MarkType.spec","status":"generated","ts":"readonly spec: MarkSpec","java":["MarkType.spec(): MarkSpec"]}
+{"id":"MatchEdge","status":"generated","java":["teavmfans.ts.prosemirror_model.MatchEdge"],"line":1362}
+{"id":"MatchEdge.next","status":"generated","ts":"next: ContentMatch","java":["MatchEdge.next(): ContentMatch","MatchEdge.next(ContentMatch): MatchEdge"]}
+{"id":"MatchEdge.type","status":"generated","ts":"type: NodeType","java":["MatchEdge.type(): NodeType","MatchEdge.type(NodeType): MatchEdge"]}
+{"id":"Node","status":"generated","java":["teavmfans.ts.prosemirror_model.Node"],"line":1434}
+{"id":"Node.attrs","status":"generated","ts":"readonly attrs: Attrs","java":["Node.attrs(): JSRecord<JSObject>"]}
+{"id":"Node.canAppend","status":"generated","ts":"canAppend(other: Node) => boolean","java":["Node.canAppend(Node): boolean"]}
+{"id":"Node.canReplace","status":"generated","ts":"canReplace(from: number, to: number, replacement?: Fragment, start?: number, end?: number) => boolean","java":["Node.canReplace(int, int): boolean","Node.canReplace(int, int, Fragment): boolean","Node.canReplace(int, int, Fragment, int): boolean","Node.canReplace(int, int, Fragment, int, int): boolean"]}
+{"id":"Node.canReplaceWith","status":"generated","ts":"canReplaceWith(from: number, to: number, type: NodeType, marks?: readonly Mark[]) => boolean","java":["Node.canReplaceWith(int, int, NodeType): boolean","Node.canReplaceWith(int, int, NodeType, JSArrayReader<Mark>): boolean"]}
+{"id":"Node.check","status":"generated","ts":"check() => void","java":["Node.check(): void"]}
+{"id":"Node.child","status":"generated","ts":"child(index: number) => Node","java":["Node.child(int): Node"]}
+{"id":"Node.childAfter","status":"generated","ts":"childAfter(pos: number) => { node: Node | null; index: number; offset: number }","java":["Node.childAfter(int): NodeChildAfter"]}
+{"id":"Node.childBefore","status":"generated","ts":"childBefore(pos: number) => { node: Node | null; index: number; offset: number }","java":["Node.childBefore(int): NodeChildBefore"]}
+{"id":"Node.childCount","status":"generated","ts":"get childCount(): number","java":["Node.childCount(): int"]}
+{"id":"Node.children","status":"generated","ts":"get children(): readonly Node[]","java":["Node.children(): JSArrayReader<Node>"]}
+{"id":"Node.content","status":"generated","ts":"readonly content: Fragment","java":["Node.content(): Fragment"]}
+{"id":"Node.contentMatchAt","status":"generated","ts":"contentMatchAt(index: number) => ContentMatch","java":["Node.contentMatchAt(int): ContentMatch"]}
+{"id":"Node.copy","status":"generated","ts":"copy(content?: Fragment | null) => Node","java":["Node.copy(): Node","Node.copy(Fragment): Node"]}
+{"id":"Node.cut","status":"generated","ts":"cut(from: number, to?: number) => Node","java":["Node.cut(int): Node","Node.cut(int, int): Node"]}
+{"id":"Node.descendants","status":"generated","ts":"descendants(f: (node: Node, pos: number, parent: Node | null, index: number) => void | boolean) => void","java":["Node.descendants(NodeDescendantsF): void"]}
+{"id":"Node.eq","status":"generated","ts":"eq(other: Node) => boolean","java":["Node.eq(Node): boolean"]}
+{"id":"Node.firstChild","status":"generated","ts":"get firstChild(): Node | null","java":["Node.firstChild(): Node"]}
+{"id":"Node.forEach","status":"generated","ts":"forEach(f: (node: Node, offset: number, index: number) => void) => void","java":["Node.forEach(NodeForEachF): void"]}
+{"id":"Node.hasMarkup","status":"generated","ts":"hasMarkup(type: NodeType, attrs?: Attrs | null, marks?: readonly Mark[]) => boolean","java":["Node.hasMarkup(NodeType): boolean","Node.hasMarkup(NodeType, JSRecord<?>): boolean","Node.hasMarkup(NodeType, JSRecord<?>, JSArrayReader<Mark>): boolean"]}
+{"id":"Node.inlineContent","status":"generated","ts":"get inlineContent(): boolean","java":["Node.inlineContent(): boolean"]}
+{"id":"Node.isAtom","status":"generated","ts":"get isAtom(): boolean","java":["Node.isAtom(): boolean"]}
+{"id":"Node.isBlock","status":"generated","ts":"get isBlock(): boolean","java":["Node.isBlock(): boolean"]}
+{"id":"Node.isInline","status":"generated","ts":"get isInline(): boolean","java":["Node.isInline(): boolean"]}
+{"id":"Node.isLeaf","status":"generated","ts":"get isLeaf(): boolean","java":["Node.isLeaf(): boolean"]}
+{"id":"Node.isText","status":"generated","ts":"get isText(): boolean","java":["Node.isText(): boolean"]}
+{"id":"Node.isTextblock","status":"generated","ts":"get isTextblock(): boolean","java":["Node.isTextblock(): boolean"]}
+{"id":"Node.lastChild","status":"generated","ts":"get lastChild(): Node | null","java":["Node.lastChild(): Node"]}
+{"id":"Node.mark","status":"generated","ts":"mark(marks: readonly Mark[]) => Node","java":["Node.mark(JSArrayReader<Mark>): Node"]}
+{"id":"Node.marks","status":"generated","ts":"readonly marks: readonly Mark[]","java":["Node.marks(): JSArrayReader<Mark>"]}
+{"id":"Node.maybeChild","status":"generated","ts":"maybeChild(index: number) => Node | null","java":["Node.maybeChild(int): Node"]}
+{"id":"Node.nodeAt","status":"generated","ts":"nodeAt(pos: number) => Node | null","java":["Node.nodeAt(int): Node"]}
+{"id":"Node.nodeSize","status":"generated","ts":"get nodeSize(): number","java":["Node.nodeSize(): int"]}
+{"id":"Node.nodesBetween","status":"generated","ts":"nodesBetween(from: number, to: number, f: (node: Node, pos: number, parent: Node | null, index: number) => void | boolean, startPos?: number) => void","java":["Node.nodesBetween(int, int, NodeNodesBetweenF): void","Node.nodesBetween(int, int, NodeNodesBetweenF, int): void"]}
+{"id":"Node.rangeHasMark","status":"generated","ts":"rangeHasMark(from: number, to: number, type: Mark | MarkType) => boolean","java":["Node.rangeHasMark(int, int, Mark): boolean","Node.rangeHasMark(int, int, MarkType): boolean"]}
+{"id":"Node.replace","status":"generated","ts":"replace(from: number, to: number, slice: Slice) => Node","java":["Node.replace(int, int, Slice): Node"]}
+{"id":"Node.resolve","status":"generated","ts":"resolve(pos: number) => ResolvedPos","java":["Node.resolve(int): ResolvedPos"]}
+{"id":"Node.sameMarkup","status":"generated","ts":"sameMarkup(other: Node) => boolean","java":["Node.sameMarkup(Node): boolean"]}
+{"id":"Node.slice","status":"generated","ts":"slice(from: number, to?: number, includeParents?: boolean) => Slice","java":["Node.slice(int): Slice","Node.slice(int, int): Slice","Node.slice(int, int, boolean): Slice"]}
+{"id":"Node.text","status":"generated","ts":"readonly text: string | undefined","java":["Node.text(): String"]}
+{"id":"Node.textBetween","status":"generated","ts":"textBetween(from: number, to: number, blockSeparator?: string | null, leafText?: null | string | ((leafNode: Node) => string)) => string","java":["Node.textBetween(int, int): String","Node.textBetween(int, int, String): String","Node.textBetween(int, int, String, String): String","Node.textBetween(int, int, String, NodeTextBetweenLeafText): String"]}
+{"id":"Node.textContent","status":"generated","ts":"get textContent(): string","java":["Node.textContent(): String"]}
+{"id":"Node.toJSON","status":"generated","ts":"toJSON() => any","java":["Node.toJSON(): JSObject"]}
+{"id":"Node.toString","status":"generated","ts":"toString() => string","java":["Node.toString(): String"]}
+{"id":"Node.type","status":"generated","ts":"readonly type: NodeType","java":["Node.type(): NodeType"]}
+{"id":"Node::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Node","java":["Node.fromJSON(Schema, JSObject): Node static"]}
+{"id":"NodeChildAfter","status":"generated","java":["teavmfans.ts.prosemirror_model.NodeChildAfter"]}
+{"id":"NodeChildAfter.index","status":"generated","ts":"index: number","java":["NodeChildAfter.index(): int","NodeChildAfter.index(int): NodeChildAfter"]}
+{"id":"NodeChildAfter.node","status":"generated","ts":"node: Node | null","java":["NodeChildAfter.node(): Node","NodeChildAfter.node(Node): NodeChildAfter"]}
+{"id":"NodeChildAfter.offset","status":"generated","ts":"offset: number","java":["NodeChildAfter.offset(): int","NodeChildAfter.offset(int): NodeChildAfter"]}
+{"id":"NodeChildBefore","status":"generated","java":["teavmfans.ts.prosemirror_model.NodeChildBefore"]}
+{"id":"NodeChildBefore.index","status":"generated","ts":"index: number","java":["NodeChildBefore.index(): int","NodeChildBefore.index(int): NodeChildBefore"]}
+{"id":"NodeChildBefore.node","status":"generated","ts":"node: Node | null","java":["NodeChildBefore.node(): Node","NodeChildBefore.node(Node): NodeChildBefore"]}
+{"id":"NodeChildBefore.offset","status":"generated","ts":"offset: number","java":["NodeChildBefore.offset(): int","NodeChildBefore.offset(int): NodeChildBefore"]}
+{"id":"NodeDescendantsF","status":"generated","ts":"(node: Node, pos: number, parent: Node | null, index: number) => void | boolean","java":["teavmfans.ts.prosemirror_model.NodeDescendantsF"]}
+{"id":"NodeForEachF","status":"generated","ts":"(node: Node, offset: number, index: number) => void","java":["teavmfans.ts.prosemirror_model.NodeForEachF"]}
+{"id":"NodeNodesBetweenF","status":"generated","ts":"(node: Node, pos: number, parent: Node | null, index: number) => void | boolean","java":["teavmfans.ts.prosemirror_model.NodeNodesBetweenF"]}
+{"id":"NodeRange","status":"generated","java":["teavmfans.ts.prosemirror_model.NodeRange"],"line":317}
+{"id":"NodeRange.$from","status":"generated","ts":"readonly $from: ResolvedPos","java":["NodeRange.$from(): ResolvedPos"]}
+{"id":"NodeRange.$to","status":"generated","ts":"readonly $to: ResolvedPos","java":["NodeRange.$to(): ResolvedPos"]}
+{"id":"NodeRange.depth","status":"generated","ts":"readonly depth: number","java":["NodeRange.depth(): int"]}
+{"id":"NodeRange.end","status":"generated","ts":"get end(): number","java":["NodeRange.end(): int"]}
+{"id":"NodeRange.endIndex","status":"generated","ts":"get endIndex(): number","java":["NodeRange.endIndex(): int"]}
+{"id":"NodeRange.new","status":"generated","ts":"new ($from: ResolvedPos, $to: ResolvedPos, depth: number) => any","java":["NodeRange(ResolvedPos, ResolvedPos, int)"]}
+{"id":"NodeRange.parent","status":"generated","ts":"get parent(): Node","java":["NodeRange.parent(): Node"]}
+{"id":"NodeRange.start","status":"generated","ts":"get start(): number","java":["NodeRange.start(): int"]}
+{"id":"NodeRange.startIndex","status":"generated","ts":"get startIndex(): number","java":["NodeRange.startIndex(): int"]}
+{"id":"NodeSpec","status":"generated","java":["teavmfans.ts.prosemirror_model.NodeSpec"],"line":904}
+{"id":"NodeSpec.[index]","status":"generated","ts":"[key: string]: any"}
+{"id":"NodeSpec.atom","status":"generated","ts":"atom?: boolean","java":["NodeSpec.atom(): Boolean","NodeSpec.atom(boolean): NodeSpec"]}
+{"id":"NodeSpec.attrs","status":"generated","ts":"attrs?: { [name: string]: AttributeSpec }","java":["NodeSpec.attrs(): JSRecord<AttributeSpec>","NodeSpec.attrs(JSRecord<AttributeSpec>): NodeSpec"]}
+{"id":"NodeSpec.code","status":"generated","ts":"code?: boolean","java":["NodeSpec.code(): Boolean","NodeSpec.code(boolean): NodeSpec"]}
+{"id":"NodeSpec.content","status":"generated","ts":"content?: string","java":["NodeSpec.content(): String","NodeSpec.content(String): NodeSpec"]}
+{"id":"NodeSpec.defining","status":"generated","ts":"defining?: boolean","java":["NodeSpec.defining(): Boolean","NodeSpec.defining(boolean): NodeSpec"]}
+{"id":"NodeSpec.definingAsContext","status":"generated","ts":"definingAsContext?: boolean","java":["NodeSpec.definingAsContext(): Boolean","NodeSpec.definingAsContext(boolean): NodeSpec"]}
+{"id":"NodeSpec.definingForContent","status":"generated","ts":"definingForContent?: boolean","java":["NodeSpec.definingForContent(): Boolean","NodeSpec.definingForContent(boolean): NodeSpec"]}
+{"id":"NodeSpec.draggable","status":"generated","ts":"draggable?: boolean","java":["NodeSpec.draggable(): Boolean","NodeSpec.draggable(boolean): NodeSpec"]}
+{"id":"NodeSpec.group","status":"generated","ts":"group?: string","java":["NodeSpec.group(): String","NodeSpec.group(String): NodeSpec"]}
+{"id":"NodeSpec.inline","status":"generated","ts":"inline?: boolean","java":["NodeSpec.inline(): Boolean","NodeSpec.inline(boolean): NodeSpec"]}
+{"id":"NodeSpec.isolating","status":"generated","ts":"isolating?: boolean","java":["NodeSpec.isolating(): Boolean","NodeSpec.isolating(boolean): NodeSpec"]}
+{"id":"NodeSpec.leafText","status":"generated","ts":"leafText?: (node: Node) => string","java":["NodeSpec.leafText(): NodeSpecLeafText","NodeSpec.leafText(NodeSpecLeafText): NodeSpec"]}
+{"id":"NodeSpec.linebreakReplacement","status":"generated","ts":"linebreakReplacement?: boolean","java":["NodeSpec.linebreakReplacement(): Boolean","NodeSpec.linebreakReplacement(boolean): NodeSpec"]}
+{"id":"NodeSpec.marks","status":"generated","ts":"marks?: string","java":["NodeSpec.marks(): String","NodeSpec.marks(String): NodeSpec"]}
+{"id":"NodeSpec.parseDOM","status":"generated","ts":"parseDOM?: readonly TagParseRule[]","java":["NodeSpec.parseDOM(): JSArrayReader<TagParseRule>","NodeSpec.parseDOM(JSArrayReader<TagParseRule>): NodeSpec"]}
+{"id":"NodeSpec.selectable","status":"generated","ts":"selectable?: boolean","java":["NodeSpec.selectable(): Boolean","NodeSpec.selectable(boolean): NodeSpec"]}
+{"id":"NodeSpec.toDOM","status":"generated","ts":"toDOM?: (node: Node) => DOMOutputSpec","java":["NodeSpec.toDOM(): NodeSpecToDOM","NodeSpec.toDOM(NodeSpecToDOM): NodeSpec"]}
+{"id":"NodeSpec.toDebugString","status":"generated","ts":"toDebugString?: (node: Node) => string","java":["NodeSpec.toDebugString(): NodeSpecToDebugString","NodeSpec.toDebugString(NodeSpecToDebugString): NodeSpec"]}
+{"id":"NodeSpec.whitespace","status":"generated","ts":"whitespace?: \"pre\" | \"normal\"","java":["NodeSpec.whitespace(): String","NodeSpec.whitespace(String): NodeSpec"]}
+{"id":"NodeSpecLeafText","status":"generated","ts":"(node: Node) => string","java":["teavmfans.ts.prosemirror_model.NodeSpecLeafText"]}
+{"id":"NodeSpecToDOM","status":"simplified","reasons":["union-in-callback"],"ts":"(node: Node) => DOMOutputSpec","java":["teavmfans.ts.prosemirror_model.NodeSpecToDOM"]}
+{"id":"NodeSpecToDebugString","status":"generated","ts":"(node: Node) => string","java":["teavmfans.ts.prosemirror_model.NodeSpecToDebugString"]}
+{"id":"NodeTextBetweenLeafText","status":"generated","ts":"(leafNode: Node) => string","java":["teavmfans.ts.prosemirror_model.NodeTextBetweenLeafText"]}
+{"id":"NodeType","status":"generated","java":["teavmfans.ts.prosemirror_model.NodeType"],"line":718}
+{"id":"NodeType.allowedMarks","status":"generated","ts":"allowedMarks(marks: readonly Mark[]) => readonly Mark[]","java":["NodeType.allowedMarks(JSArrayReader<Mark>): JSArrayReader<Mark>"]}
+{"id":"NodeType.allowsMarkType","status":"generated","ts":"allowsMarkType(markType: MarkType) => boolean","java":["NodeType.allowsMarkType(MarkType): boolean"]}
+{"id":"NodeType.allowsMarks","status":"generated","ts":"allowsMarks(marks: readonly Mark[]) => boolean","java":["NodeType.allowsMarks(JSArrayReader<Mark>): boolean"]}
+{"id":"NodeType.compatibleContent","status":"generated","ts":"compatibleContent(other: NodeType) => boolean","java":["NodeType.compatibleContent(NodeType): boolean"]}
+{"id":"NodeType.contentMatch","status":"generated","ts":"contentMatch: ContentMatch","java":["NodeType.contentMatch(): ContentMatch","NodeType.contentMatch(ContentMatch): void"]}
+{"id":"NodeType.create","status":"generated","ts":"create(attrs?: Attrs | null, content?: Fragment | Node | readonly Node[] | null, marks?: readonly Mark[]) => Node","java":["NodeType.create(): Node","NodeType.create(JSRecord<?>): Node","NodeType.create(JSRecord<?>, Fragment): Node","NodeType.create(JSRecord<?>, Node): Node","NodeType.create(JSRecord<?>, JSArrayReader<Node>): Node","NodeType.create(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node","NodeType.create(JSRecord<?>, Node, JSArrayReader<Mark>): Node","NodeType.create(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node"]}
+{"id":"NodeType.createAndFill","status":"generated","ts":"createAndFill(attrs?: Attrs | null, content?: Fragment | Node | readonly Node[] | null, marks?: readonly Mark[]) => Node | null","java":["NodeType.createAndFill(): Node","NodeType.createAndFill(JSRecord<?>): Node","NodeType.createAndFill(JSRecord<?>, Fragment): Node","NodeType.createAndFill(JSRecord<?>, Node): Node","NodeType.createAndFill(JSRecord<?>, JSArrayReader<Node>): Node","NodeType.createAndFill(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node","NodeType.createAndFill(JSRecord<?>, Node, JSArrayReader<Mark>): Node","NodeType.createAndFill(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node"]}
+{"id":"NodeType.createChecked","status":"generated","ts":"createChecked(attrs?: Attrs | null, content?: Fragment | Node | readonly Node[] | null, marks?: readonly Mark[]) => Node","java":["NodeType.createChecked(): Node","NodeType.createChecked(JSRecord<?>): Node","NodeType.createChecked(JSRecord<?>, Fragment): Node","NodeType.createChecked(JSRecord<?>, Node): Node","NodeType.createChecked(JSRecord<?>, JSArrayReader<Node>): Node","NodeType.createChecked(JSRecord<?>, Fragment, JSArrayReader<Mark>): Node","NodeType.createChecked(JSRecord<?>, Node, JSArrayReader<Mark>): Node","NodeType.createChecked(JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node"]}
+{"id":"NodeType.hasRequiredAttrs","status":"generated","ts":"hasRequiredAttrs() => boolean","java":["NodeType.hasRequiredAttrs(): boolean"]}
+{"id":"NodeType.inlineContent","status":"generated","ts":"inlineContent: boolean","java":["NodeType.inlineContent(): boolean","NodeType.inlineContent(boolean): void"]}
+{"id":"NodeType.isAtom","status":"generated","ts":"get isAtom(): boolean","java":["NodeType.isAtom(): boolean"]}
+{"id":"NodeType.isBlock","status":"generated","ts":"isBlock: boolean","java":["NodeType.isBlock(): boolean","NodeType.isBlock(boolean): void"]}
+{"id":"NodeType.isInGroup","status":"generated","ts":"isInGroup(group: string) => boolean","java":["NodeType.isInGroup(String): boolean"]}
+{"id":"NodeType.isInline","status":"generated","ts":"get isInline(): boolean","java":["NodeType.isInline(): boolean"]}
+{"id":"NodeType.isLeaf","status":"generated","ts":"get isLeaf(): boolean","java":["NodeType.isLeaf(): boolean"]}
+{"id":"NodeType.isText","status":"generated","ts":"isText: boolean","java":["NodeType.isText(): boolean","NodeType.isText(boolean): void"]}
+{"id":"NodeType.isTextblock","status":"generated","ts":"get isTextblock(): boolean","java":["NodeType.isTextblock(): boolean"]}
+{"id":"NodeType.markSet","status":"generated","ts":"markSet: readonly MarkType[] | null","java":["NodeType.markSet(): JSArrayReader<MarkType>","NodeType.markSet(JSArrayReader<MarkType>): void"]}
+{"id":"NodeType.name","status":"generated","ts":"readonly name: string","java":["NodeType.name(): String"]}
+{"id":"NodeType.schema","status":"generated","ts":"readonly schema: Schema","java":["NodeType.schema(): Schema"]}
+{"id":"NodeType.spec","status":"generated","ts":"readonly spec: NodeSpec","java":["NodeType.spec(): NodeSpec"]}
+{"id":"NodeType.validContent","status":"generated","ts":"validContent(content: Fragment) => boolean","java":["NodeType.validContent(Fragment): boolean"]}
+{"id":"NodeType.whitespace","status":"generated","ts":"get whitespace(): \"pre\" | \"normal\"","java":["NodeType.whitespace(): String"]}
+{"id":"ParseOptions","status":"generated","java":["teavmfans.ts.prosemirror_model.ParseOptions"],"line":461}
+{"id":"ParseOptions.context","status":"generated","ts":"context?: ResolvedPos","java":["ParseOptions.context(): ResolvedPos","ParseOptions.context(ResolvedPos): ParseOptions"]}
+{"id":"ParseOptions.findPositions","status":"generated","ts":"findPositions?: { node: DOMNode; offset: number; pos?: number }[]","java":["ParseOptions.findPositions(): JSArray<ParseOptionsFindPositions>","ParseOptions.findPositions(JSArray<ParseOptionsFindPositions>): ParseOptions"]}
+{"id":"ParseOptions.from","status":"generated","ts":"from?: number","java":["ParseOptions.from(): Integer","ParseOptions.from(int): ParseOptions"]}
+{"id":"ParseOptions.preserveWhitespace","status":"generated","ts":"preserveWhitespace?: boolean | \"full\"","java":["ParseOptions.preserveWhitespace(): BooleanOrString","ParseOptions.preserveWhitespace(boolean): ParseOptions","ParseOptions.preserveWhitespace(String): ParseOptions"]}
+{"id":"ParseOptions.to","status":"generated","ts":"to?: number","java":["ParseOptions.to(): Integer","ParseOptions.to(int): ParseOptions"]}
+{"id":"ParseOptions.topMatch","status":"generated","ts":"topMatch?: ContentMatch","java":["ParseOptions.topMatch(): ContentMatch","ParseOptions.topMatch(ContentMatch): ParseOptions"]}
+{"id":"ParseOptions.topNode","status":"generated","ts":"topNode?: Node","java":["ParseOptions.topNode(): Node","ParseOptions.topNode(Node): ParseOptions"]}
+{"id":"ParseOptionsFindPositions","status":"generated","java":["teavmfans.ts.prosemirror_model.ParseOptionsFindPositions"]}
+{"id":"ParseOptionsFindPositions.node","status":"generated","ts":"node: DOMNode","java":["ParseOptionsFindPositions.node(): Node","ParseOptionsFindPositions.node(Node): ParseOptionsFindPositions"]}
+{"id":"ParseOptionsFindPositions.offset","status":"generated","ts":"offset: number","java":["ParseOptionsFindPositions.offset(): int","ParseOptionsFindPositions.offset(int): ParseOptionsFindPositions"]}
+{"id":"ParseOptionsFindPositions.pos","status":"generated","ts":"pos?: number","java":["ParseOptionsFindPositions.pos(): Integer","ParseOptionsFindPositions.pos(int): ParseOptionsFindPositions"]}
+{"id":"ParseRule","status":"simplified","reasons":["union-no-test"],"ts":"TagParseRule | StyleParseRule","line":655}
+{"id":"ReplaceError","status":"generated","java":["teavmfans.ts.prosemirror_model.ReplaceError"],"line":382}
+{"id":"ResolvedPos","status":"generated","java":["teavmfans.ts.prosemirror_model.ResolvedPos"],"line":184}
+{"id":"ResolvedPos.after","status":"simplified","reasons":["null-parameter"],"ts":"after(depth?: number | null) => number","java":["ResolvedPos.after(): int","ResolvedPos.after(int): int"]}
+{"id":"ResolvedPos.before","status":"simplified","reasons":["null-parameter"],"ts":"before(depth?: number | null) => number","java":["ResolvedPos.before(): int","ResolvedPos.before(int): int"]}
+{"id":"ResolvedPos.blockRange","status":"generated","ts":"blockRange(other?: ResolvedPos, pred?: (node: Node) => boolean) => NodeRange | null","java":["ResolvedPos.blockRange(): NodeRange","ResolvedPos.blockRange(ResolvedPos): NodeRange","ResolvedPos.blockRange(ResolvedPos, ResolvedPosBlockRangePred): NodeRange"]}
+{"id":"ResolvedPos.depth","status":"generated","ts":"depth: number","java":["ResolvedPos.depth(): int","ResolvedPos.depth(int): void"]}
+{"id":"ResolvedPos.doc","status":"generated","ts":"get doc(): Node","java":["ResolvedPos.doc(): Node"]}
+{"id":"ResolvedPos.end","status":"simplified","reasons":["null-parameter"],"ts":"end(depth?: number | null) => number","java":["ResolvedPos.end(): int","ResolvedPos.end(int): int"]}
+{"id":"ResolvedPos.index","status":"simplified","reasons":["null-parameter"],"ts":"index(depth?: number | null) => number","java":["ResolvedPos.index(): int","ResolvedPos.index(int): int"]}
+{"id":"ResolvedPos.indexAfter","status":"simplified","reasons":["null-parameter"],"ts":"indexAfter(depth?: number | null) => number","java":["ResolvedPos.indexAfter(): int","ResolvedPos.indexAfter(int): int"]}
+{"id":"ResolvedPos.marks","status":"generated","ts":"marks() => readonly Mark[]","java":["ResolvedPos.marks(): JSArrayReader<Mark>"]}
+{"id":"ResolvedPos.marksAcross","status":"generated","ts":"marksAcross($end: ResolvedPos) => readonly Mark[] | null","java":["ResolvedPos.marksAcross(ResolvedPos): JSArrayReader<Mark>"]}
+{"id":"ResolvedPos.max","status":"generated","ts":"max(other: ResolvedPos) => ResolvedPos","java":["ResolvedPos.max(ResolvedPos): ResolvedPos"]}
+{"id":"ResolvedPos.min","status":"generated","ts":"min(other: ResolvedPos) => ResolvedPos","java":["ResolvedPos.min(ResolvedPos): ResolvedPos"]}
+{"id":"ResolvedPos.node","status":"simplified","reasons":["null-parameter"],"ts":"node(depth?: number | null) => Node","java":["ResolvedPos.node(): Node","ResolvedPos.node(int): Node"]}
+{"id":"ResolvedPos.nodeAfter","status":"generated","ts":"get nodeAfter(): Node | null","java":["ResolvedPos.nodeAfter(): Node"]}
+{"id":"ResolvedPos.nodeBefore","status":"generated","ts":"get nodeBefore(): Node | null","java":["ResolvedPos.nodeBefore(): Node"]}
+{"id":"ResolvedPos.parent","status":"generated","ts":"get parent(): Node","java":["ResolvedPos.parent(): Node"]}
+{"id":"ResolvedPos.parentOffset","status":"generated","ts":"readonly parentOffset: number","java":["ResolvedPos.parentOffset(): int"]}
+{"id":"ResolvedPos.pos","status":"generated","ts":"readonly pos: number","java":["ResolvedPos.pos(): int"]}
+{"id":"ResolvedPos.posAtIndex","status":"simplified","reasons":["null-parameter"],"ts":"posAtIndex(index: number, depth?: number | null) => number","java":["ResolvedPos.posAtIndex(int): int","ResolvedPos.posAtIndex(int, int): int"]}
+{"id":"ResolvedPos.sameParent","status":"generated","ts":"sameParent(other: ResolvedPos) => boolean","java":["ResolvedPos.sameParent(ResolvedPos): boolean"]}
+{"id":"ResolvedPos.sharedDepth","status":"generated","ts":"sharedDepth(pos: number) => number","java":["ResolvedPos.sharedDepth(int): int"]}
+{"id":"ResolvedPos.start","status":"simplified","reasons":["null-parameter"],"ts":"start(depth?: number | null) => number","java":["ResolvedPos.start(): int","ResolvedPos.start(int): int"]}
+{"id":"ResolvedPos.textOffset","status":"generated","ts":"get textOffset(): number","java":["ResolvedPos.textOffset(): int"]}
+{"id":"ResolvedPosBlockRangePred","status":"generated","ts":"(node: Node) => boolean","java":["teavmfans.ts.prosemirror_model.ResolvedPosBlockRangePred"]}
+{"id":"Schema","status":"generated","java":["teavmfans.ts.prosemirror_model.Schema"],"line":1147}
+{"id":"Schema.cached","status":"generated","ts":"cached: { [key: string]: any }","java":["Schema.cached(): JSRecord<JSObject>","Schema.cached(JSRecord<?>): void"]}
+{"id":"Schema.linebreakReplacement","status":"generated","ts":"linebreakReplacement: NodeType | null","java":["Schema.linebreakReplacement(): NodeType","Schema.linebreakReplacement(NodeType): void"]}
+{"id":"Schema.mark","status":"generated","ts":"mark(type: string | MarkType, attrs?: Attrs | null) => Mark","java":["Schema.mark(String): Mark","Schema.mark(MarkType): Mark","Schema.mark(String, JSRecord<?>): Mark","Schema.mark(MarkType, JSRecord<?>): Mark"]}
+{"id":"Schema.markFromJSON","status":"generated","ts":"markFromJSON: (json: any) => Mark","java":["Schema.markFromJSON(JSObject): Mark"]}
+{"id":"Schema.marks","status":"generated","ts":"marks: { readonly [name in any]: MarkType } & { readonly [key: string]: MarkType }","java":["Schema.marks(): JSRecord<MarkType>","Schema.marks(JSRecord<MarkType>): void"]}
+{"id":"Schema.new","status":"generated","ts":"new (spec: SchemaSpec<any, any>) => any","java":["Schema(SchemaSpec)"]}
+{"id":"Schema.node","status":"generated","ts":"node(type: string | NodeType, attrs?: Attrs | null, content?: Fragment | Node | readonly Node[], marks?: readonly Mark[]) => Node","java":["Schema.node(String): Node","Schema.node(NodeType): Node","Schema.node(String, JSRecord<?>): Node","Schema.node(NodeType, JSRecord<?>): Node","Schema.node(String, JSRecord<?>, Fragment): Node","Schema.node(String, JSRecord<?>, Node): Node","Schema.node(String, JSRecord<?>, JSArrayReader<Node>): Node","Schema.node(NodeType, JSRecord<?>, Fragment): Node","Schema.node(NodeType, JSRecord<?>, Node): Node","Schema.node(NodeType, JSRecord<?>, JSArrayReader<Node>): Node","Schema.node(String, JSRecord<?>, Fragment, JSArrayReader<Mark>): Node","Schema.node(String, JSRecord<?>, Node, JSArrayReader<Mark>): Node","Schema.node(String, JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node","Schema.node(NodeType, JSRecord<?>, Fragment, JSArrayReader<Mark>): Node","Schema.node(NodeType, JSRecord<?>, Node, JSArrayReader<Mark>): Node","Schema.node(NodeType, JSRecord<?>, JSArrayReader<Node>, JSArrayReader<Mark>): Node"]}
+{"id":"Schema.nodeFromJSON","status":"generated","ts":"nodeFromJSON: (json: any) => Node","java":["Schema.nodeFromJSON(JSObject): Node"]}
+{"id":"Schema.nodes","status":"generated","ts":"nodes: { readonly [name in any]: NodeType } & { readonly [key: string]: NodeType }","java":["Schema.nodes(): JSRecord<NodeType>","Schema.nodes(JSRecord<NodeType>): void"]}
+{"id":"Schema.spec","status":"generated","ts":"spec: { nodes: OrderedMap<NodeSpec>; marks: OrderedMap<MarkSpec>; topNode?: string }","java":["Schema.spec(): SchemaSpec2","Schema.spec(SchemaSpec2): void"]}
+{"id":"Schema.text","status":"generated","ts":"text(text: string, marks?: readonly Mark[] | null) => Node","java":["Schema.text(String): Node","Schema.text(String, JSArrayReader<Mark>): Node"]}
+{"id":"Schema.topNodeType","status":"generated","ts":"topNodeType: NodeType","java":["Schema.topNodeType(): NodeType","Schema.topNodeType(NodeType): void"]}
+{"id":"SchemaSpec","status":"generated","java":["teavmfans.ts.prosemirror_model.SchemaSpec"],"line":874}
+{"id":"SchemaSpec.marks","status":"generated","ts":"marks?: { [name in any]: MarkSpec } | OrderedMap<MarkSpec>","java":["SchemaSpec.marks(): MarkSpecOrderedMapOrMarkSpecRecord","SchemaSpec.marks(JSRecord<MarkSpec>): SchemaSpec","SchemaSpec.marks(OrderedMap<MarkSpec>): SchemaSpec"]}
+{"id":"SchemaSpec.nodes","status":"generated","ts":"nodes: { [name in any]: NodeSpec } | OrderedMap<NodeSpec>","java":["SchemaSpec.nodes(): NodeSpecOrderedMapOrNodeSpecRecord","SchemaSpec.nodes(JSRecord<NodeSpec>): SchemaSpec","SchemaSpec.nodes(OrderedMap<NodeSpec>): SchemaSpec"]}
+{"id":"SchemaSpec.topNode","status":"generated","ts":"topNode?: string","java":["SchemaSpec.topNode(): String","SchemaSpec.topNode(String): SchemaSpec"]}
+{"id":"SchemaSpec2","status":"generated","java":["teavmfans.ts.prosemirror_model.SchemaSpec2"]}
+{"id":"SchemaSpec2.marks","status":"generated","ts":"marks: OrderedMap<MarkSpec>","java":["SchemaSpec2.marks(): OrderedMap<MarkSpec>","SchemaSpec2.marks(OrderedMap<MarkSpec>): SchemaSpec2"]}
+{"id":"SchemaSpec2.nodes","status":"generated","ts":"nodes: OrderedMap<NodeSpec>","java":["SchemaSpec2.nodes(): OrderedMap<NodeSpec>","SchemaSpec2.nodes(OrderedMap<NodeSpec>): SchemaSpec2"]}
+{"id":"SchemaSpec2.topNode","status":"generated","ts":"topNode?: string","java":["SchemaSpec2.topNode(): String","SchemaSpec2.topNode(String): SchemaSpec2"]}
+{"id":"Slice","status":"generated","java":["teavmfans.ts.prosemirror_model.Slice"],"line":389}
+{"id":"Slice.content","status":"generated","ts":"readonly content: Fragment","java":["Slice.content(): Fragment"]}
+{"id":"Slice.eq","status":"generated","ts":"eq(other: Slice) => boolean","java":["Slice.eq(Slice): boolean"]}
+{"id":"Slice.new","status":"generated","ts":"new (content: Fragment, openStart: number, openEnd: number) => any","java":["Slice(Fragment, int, int)"]}
+{"id":"Slice.openEnd","status":"generated","ts":"readonly openEnd: number","java":["Slice.openEnd(): int"]}
+{"id":"Slice.openStart","status":"generated","ts":"readonly openStart: number","java":["Slice.openStart(): int"]}
+{"id":"Slice.size","status":"generated","ts":"get size(): number","java":["Slice.size(): int"]}
+{"id":"Slice.toJSON","status":"generated","ts":"toJSON() => any","java":["Slice.toJSON(): JSObject"]}
+{"id":"Slice::empty","status":"generated","ts":"static empty: Slice","java":["Slice.empty(): Slice static"]}
+{"id":"Slice::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Slice","java":["Slice.fromJSON(Schema, JSObject): Slice static"]}
+{"id":"Slice::maxOpen","status":"generated","ts":"maxOpen(fragment: Fragment, openIsolating?: boolean) => Slice","java":["Slice.maxOpen(Fragment): Slice static","Slice.maxOpen(Fragment, boolean): Slice static"]}
+{"id":"StyleParseRule","status":"generated","java":["teavmfans.ts.prosemirror_model.StyleParseRule"],"line":625}
+{"id":"StyleParseRule.clearMark","status":"generated","ts":"clearMark?: (mark: Mark) => boolean","java":["StyleParseRule.clearMark(): StyleParseRuleClearMark","StyleParseRule.clearMark(StyleParseRuleClearMark): StyleParseRule"]}
+{"id":"StyleParseRule.getAttrs","status":"generated","ts":"getAttrs?: (node: string) => Attrs | false | null","java":["StyleParseRule.getAttrs(): StyleParseRuleGetAttrs","StyleParseRule.getAttrs(StyleParseRuleGetAttrs): StyleParseRule"]}
+{"id":"StyleParseRule.style","status":"generated","ts":"style: string","java":["StyleParseRule.style(): String","StyleParseRule.style(String): StyleParseRule"]}
+{"id":"StyleParseRule.tag","status":"generated","ts":"tag?: undefined","java":["StyleParseRule.tag(): JSObject","StyleParseRule.tag(JSObject): StyleParseRule"]}
+{"id":"StyleParseRuleClearMark","status":"generated","ts":"(mark: Mark) => boolean","java":["teavmfans.ts.prosemirror_model.StyleParseRuleClearMark"]}
+{"id":"StyleParseRuleGetAttrs","status":"simplified","reasons":["union-in-callback"],"ts":"(node: string) => Attrs | false | null","java":["teavmfans.ts.prosemirror_model.StyleParseRuleGetAttrs"]}
+{"id":"TagParseRule","status":"generated","java":["teavmfans.ts.prosemirror_model.TagParseRule"],"line":572}
+{"id":"TagParseRule.contentElement","status":"generated","ts":"contentElement?: string | HTMLElement | ((node: HTMLElement) => HTMLElement)","java":["TagParseRule.contentElement(): HTMLElementOrStringOrTagParseRuleContentElement","TagParseRule.contentElement(String): TagParseRule","TagParseRule.contentElement(HTMLElement): TagParseRule","TagParseRule.contentElement(TagParseRuleContentElement): TagParseRule"]}
+{"id":"TagParseRule.getAttrs","status":"generated","ts":"getAttrs?: (node: HTMLElement) => Attrs | false | null","java":["TagParseRule.getAttrs(): TagParseRuleGetAttrs","TagParseRule.getAttrs(TagParseRuleGetAttrs): TagParseRule"]}
+{"id":"TagParseRule.getContent","status":"generated","ts":"getContent?: (node: DOMNode, schema: Schema) => Fragment","java":["TagParseRule.getContent(): TagParseRuleGetContent","TagParseRule.getContent(TagParseRuleGetContent): TagParseRule"]}
+{"id":"TagParseRule.namespace","status":"generated","ts":"namespace?: string","java":["TagParseRule.namespace(): String","TagParseRule.namespace(String): TagParseRule"]}
+{"id":"TagParseRule.node","status":"generated","ts":"node?: string","java":["TagParseRule.node(): String","TagParseRule.node(String): TagParseRule"]}
+{"id":"TagParseRule.preserveWhitespace","status":"generated","ts":"preserveWhitespace?: boolean | \"full\"","java":["TagParseRule.preserveWhitespace(): BooleanOrString","TagParseRule.preserveWhitespace(boolean): TagParseRule","TagParseRule.preserveWhitespace(String): TagParseRule"]}
+{"id":"TagParseRule.tag","status":"generated","ts":"tag: string","java":["TagParseRule.tag(): String","TagParseRule.tag(String): TagParseRule"]}
+{"id":"TagParseRuleContentElement","status":"generated","ts":"(node: HTMLElement) => HTMLElement","java":["teavmfans.ts.prosemirror_model.TagParseRuleContentElement"]}
+{"id":"TagParseRuleGetAttrs","status":"simplified","reasons":["union-in-callback"],"ts":"(node: HTMLElement) => Attrs | false | null","java":["teavmfans.ts.prosemirror_model.TagParseRuleGetAttrs"]}
+{"id":"TagParseRuleGetContent","status":"generated","ts":"(node: DOMNode, schema: Schema) => Fragment","java":["teavmfans.ts.prosemirror_model.TagParseRuleGetContent"]}

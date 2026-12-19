@@ -1,0 +1,194 @@
+{"id":"(module).canJoin","status":"generated","ts":"canJoin(doc: Node, pos: number) => boolean","java":["ProsemirrorTransform.canJoin(Node, int): boolean static"]}
+{"id":"(module).canSplit","status":"generated","ts":"canSplit(doc: Node, pos: number, depth?: number, typesAfter?: (null | { type: NodeType; attrs?: Attrs | null })[]) => boolean","java":["ProsemirrorTransform.canSplit(Node, int): boolean static","ProsemirrorTransform.canSplit(Node, int, int): boolean static","ProsemirrorTransform.canSplit(Node, int, int, JSArray<ProsemirrorTransformCanSplitTypesAfter>): boolean static"]}
+{"id":"(module).dropPoint","status":"generated","ts":"dropPoint(doc: Node, pos: number, slice: Slice) => number | null","java":["ProsemirrorTransform.dropPoint(Node, int, Slice): Integer static"]}
+{"id":"(module).findWrapping","status":"generated","ts":"findWrapping(range: NodeRange, nodeType: NodeType, attrs?: Attrs | null, innerRange?: NodeRange) => { type: NodeType; attrs: Attrs | null }[] | null","java":["ProsemirrorTransform.findWrapping(NodeRange, NodeType): JSArray<ProsemirrorTransformFindWrapping> static","ProsemirrorTransform.findWrapping(NodeRange, NodeType, JSRecord<?>): JSArray<ProsemirrorTransformFindWrapping> static","ProsemirrorTransform.findWrapping(NodeRange, NodeType, JSRecord<?>, NodeRange): JSArray<ProsemirrorTransformFindWrapping> static"]}
+{"id":"(module).insertPoint","status":"generated","ts":"insertPoint(doc: Node, pos: number, nodeType: NodeType) => number | null","java":["ProsemirrorTransform.insertPoint(Node, int, NodeType): Integer static"]}
+{"id":"(module).joinPoint","status":"generated","ts":"joinPoint(doc: Node, pos: number, dir?: number) => number | undefined","java":["ProsemirrorTransform.joinPoint(Node, int): Integer static","ProsemirrorTransform.joinPoint(Node, int, int): Integer static"]}
+{"id":"(module).liftTarget","status":"generated","ts":"liftTarget(range: NodeRange) => number | null","java":["ProsemirrorTransform.liftTarget(NodeRange): Integer static"]}
+{"id":"(module).replaceStep","status":"generated","ts":"replaceStep(doc: Node, from: number, to?: number, slice?: Slice) => Step | null","java":["ProsemirrorTransform.replaceStep(Node, int): Step static","ProsemirrorTransform.replaceStep(Node, int, int): Step static","ProsemirrorTransform.replaceStep(Node, int, int, Slice): Step static"]}
+{"id":"AddMarkStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.AddMarkStep"],"line":536}
+{"id":"AddMarkStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"AddMarkStep.from","status":"generated","ts":"readonly from: number","java":["AddMarkStep.from(): int"]}
+{"id":"AddMarkStep.invert","status":"generated","ts":"invert(doc: Node) => Step","java":["Step.invert(Node): Step"]}
+{"id":"AddMarkStep.map","status":"generated","ts":"map(mapping: Mappable) => Step | null","java":["Step.map(Mappable): Step"]}
+{"id":"AddMarkStep.mark","status":"generated","ts":"readonly mark: Mark","java":["AddMarkStep.mark(): Mark"]}
+{"id":"AddMarkStep.merge","status":"generated","ts":"merge(other: Step) => Step | null","java":["Step.merge(Step): Step"]}
+{"id":"AddMarkStep.new","status":"generated","ts":"new (from: number, to: number, mark: Mark) => any","java":["AddMarkStep(int, int, Mark)"]}
+{"id":"AddMarkStep.to","status":"generated","ts":"readonly to: number","java":["AddMarkStep.to(): int"]}
+{"id":"AddMarkStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"AddNodeMarkStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.AddNodeMarkStep"],"line":612}
+{"id":"AddNodeMarkStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"AddNodeMarkStep.invert","status":"generated","ts":"invert(doc: Node) => Step","java":["Step.invert(Node): Step"]}
+{"id":"AddNodeMarkStep.map","status":"generated","ts":"map(mapping: Mappable) => Step | null","java":["Step.map(Mappable): Step"]}
+{"id":"AddNodeMarkStep.mark","status":"generated","ts":"readonly mark: Mark","java":["AddNodeMarkStep.mark(): Mark"]}
+{"id":"AddNodeMarkStep.new","status":"generated","ts":"new (pos: number, mark: Mark) => any","java":["AddNodeMarkStep(int, Mark)"]}
+{"id":"AddNodeMarkStep.pos","status":"generated","ts":"readonly pos: number","java":["AddNodeMarkStep.pos(): int"]}
+{"id":"AddNodeMarkStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"AttrStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.AttrStep"],"line":803}
+{"id":"AttrStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"AttrStep.attr","status":"generated","ts":"readonly attr: string","java":["AttrStep.attr(): String"]}
+{"id":"AttrStep.getMap","status":"generated","ts":"getMap() => StepMap","java":["Step.getMap(): StepMap"]}
+{"id":"AttrStep.invert","status":"generated","ts":"invert(doc: Node) => AttrStep","java":["AttrStep.invert(Node): AttrStep"]}
+{"id":"AttrStep.map","status":"generated","ts":"map(mapping: Mappable) => AttrStep | null","java":["AttrStep.map(Mappable): AttrStep"]}
+{"id":"AttrStep.new","status":"generated","ts":"new (pos: number, attr: string, value: any) => any","java":["AttrStep(int, String, JSObject)"]}
+{"id":"AttrStep.pos","status":"generated","ts":"readonly pos: number","java":["AttrStep.pos(): int"]}
+{"id":"AttrStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"AttrStep.value","status":"generated","ts":"readonly value: any","java":["AttrStep.value(): JSObject"]}
+{"id":"AttrStep::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => AttrStep","java":["AttrStep.fromJSON(Schema, JSObject): AttrStep static"]}
+{"id":"DocAttrStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.DocAttrStep"],"line":835}
+{"id":"DocAttrStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"DocAttrStep.attr","status":"generated","ts":"readonly attr: string","java":["DocAttrStep.attr(): String"]}
+{"id":"DocAttrStep.getMap","status":"generated","ts":"getMap() => StepMap","java":["Step.getMap(): StepMap"]}
+{"id":"DocAttrStep.invert","status":"generated","ts":"invert(doc: Node) => DocAttrStep","java":["DocAttrStep.invert(Node): DocAttrStep"]}
+{"id":"DocAttrStep.map","status":"generated","ts":"map(mapping: Mappable) => this","java":["DocAttrStep.map(Mappable): DocAttrStep"]}
+{"id":"DocAttrStep.new","status":"generated","ts":"new (attr: string, value: any) => any","java":["DocAttrStep(String, JSObject)"]}
+{"id":"DocAttrStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"DocAttrStep.value","status":"generated","ts":"readonly value: any","java":["DocAttrStep.value(): JSObject"]}
+{"id":"DocAttrStep::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => DocAttrStep","java":["DocAttrStep.fromJSON(Schema, JSObject): DocAttrStep static"]}
+{"id":"MapResult","status":"generated","java":["teavmfans.ts.prosemirror_transform.MapResult"],"line":29}
+{"id":"MapResult.deleted","status":"generated","ts":"get deleted(): boolean","java":["MapResult.deleted(): boolean"]}
+{"id":"MapResult.deletedAcross","status":"generated","ts":"get deletedAcross(): boolean","java":["MapResult.deletedAcross(): boolean"]}
+{"id":"MapResult.deletedAfter","status":"generated","ts":"get deletedAfter(): boolean","java":["MapResult.deletedAfter(): boolean"]}
+{"id":"MapResult.deletedBefore","status":"generated","ts":"get deletedBefore(): boolean","java":["MapResult.deletedBefore(): boolean"]}
+{"id":"MapResult.pos","status":"generated","ts":"readonly pos: number","java":["MapResult.pos(): int"]}
+{"id":"Mappable","status":"generated","java":["teavmfans.ts.prosemirror_transform.Mappable"],"line":7}
+{"id":"Mappable.map","status":"generated","ts":"map: (pos: number, assoc?: number) => number","java":["Mappable.map(int): int","Mappable.map(int, int): int"]}
+{"id":"Mappable.map","status":"generated","ts":"map: (pos: number, assoc?: number) => number","java":["Mappable.map(MappableMap): Mappable"]}
+{"id":"Mappable.mapResult","status":"generated","ts":"mapResult: (pos: number, assoc?: number) => MapResult","java":["Mappable.mapResult(int): MapResult","Mappable.mapResult(int, int): MapResult"]}
+{"id":"Mappable.mapResult","status":"generated","ts":"mapResult: (pos: number, assoc?: number) => MapResult","java":["Mappable.mapResult(MappableMapResult): Mappable"]}
+{"id":"MappableMap","status":"simplified","reasons":["undefined-in-callback"],"ts":"(pos: number, assoc?: number) => number","java":["teavmfans.ts.prosemirror_transform.MappableMap"]}
+{"id":"MappableMapResult","status":"simplified","reasons":["undefined-in-callback"],"ts":"(pos: number, assoc?: number) => MapResult","java":["teavmfans.ts.prosemirror_transform.MappableMapResult"]}
+{"id":"Mapping","status":"generated","java":["teavmfans.ts.prosemirror_transform.Mapping"],"line":116}
+{"id":"Mapping._maps","status":"skipped","reasons":["private"],"ts":"private _maps"}
+{"id":"Mapping.appendMap","status":"generated","ts":"appendMap(map: StepMap, mirrors?: number) => void","java":["Mapping.appendMap(StepMap): void","Mapping.appendMap(StepMap, int): void"]}
+{"id":"Mapping.appendMapping","status":"generated","ts":"appendMapping(mapping: Mapping) => void","java":["Mapping.appendMapping(Mapping): void"]}
+{"id":"Mapping.appendMappingInverted","status":"generated","ts":"appendMappingInverted(mapping: Mapping) => void","java":["Mapping.appendMappingInverted(Mapping): void"]}
+{"id":"Mapping.from","status":"generated","ts":"from: number","java":["Mapping.from(): int","Mapping.from(int): void"]}
+{"id":"Mapping.getMirror","status":"generated","ts":"getMirror(n: number) => number | undefined","java":["Mapping.getMirror(int): Integer"]}
+{"id":"Mapping.invert","status":"generated","ts":"invert() => Mapping","java":["Mapping.invert(): Mapping"]}
+{"id":"Mapping.map","status":"generated","ts":"map(pos: number, assoc?: number) => number","java":["Mapping.map(int): int","Mapping.map(int, int): int"]}
+{"id":"Mapping.mapResult","status":"generated","ts":"mapResult(pos: number, assoc?: number) => MapResult","java":["Mapping.mapResult(int): MapResult","Mapping.mapResult(int, int): MapResult"]}
+{"id":"Mapping.maps","status":"generated","ts":"get maps(): readonly StepMap[]","java":["Mapping.maps(): JSArrayReader<StepMap>"]}
+{"id":"Mapping.new","status":"generated","ts":"new (maps?: readonly StepMap[], mirror?: number[] | undefined, from?: number, to?: number) => any","java":["Mapping()","Mapping(JSArrayReader<StepMap>)","Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>)","Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>, int)","Mapping(JSArrayReader<StepMap>, JSArray<JSNumber>, int, int)"]}
+{"id":"Mapping.ownData","status":"skipped","reasons":["private"],"ts":"private ownData"}
+{"id":"Mapping.slice","status":"generated","ts":"slice(from?: number, to?: number) => Mapping","java":["Mapping.slice(): Mapping","Mapping.slice(int): Mapping","Mapping.slice(int, int): Mapping"]}
+{"id":"Mapping.to","status":"generated","ts":"to: number","java":["Mapping.to(): int","Mapping.to(int): void"]}
+{"id":"ProsemirrorTransformCanSplitTypesAfter","status":"generated","java":["teavmfans.ts.prosemirror_transform.ProsemirrorTransformCanSplitTypesAfter"]}
+{"id":"ProsemirrorTransformCanSplitTypesAfter.attrs","status":"generated","ts":"attrs?: Attrs | null","java":["ProsemirrorTransformCanSplitTypesAfter.attrs(): JSRecord<JSObject>","ProsemirrorTransformCanSplitTypesAfter.attrs(JSRecord<?>): ProsemirrorTransformCanSplitTypesAfter"]}
+{"id":"ProsemirrorTransformCanSplitTypesAfter.type","status":"generated","ts":"type: NodeType","java":["ProsemirrorTransformCanSplitTypesAfter.type(): NodeType","ProsemirrorTransformCanSplitTypesAfter.type(NodeType): ProsemirrorTransformCanSplitTypesAfter"]}
+{"id":"ProsemirrorTransformFindWrapping","status":"generated","java":["teavmfans.ts.prosemirror_transform.ProsemirrorTransformFindWrapping"]}
+{"id":"ProsemirrorTransformFindWrapping.attrs","status":"generated","ts":"attrs: Attrs | null","java":["ProsemirrorTransformFindWrapping.attrs(): JSRecord<JSObject>","ProsemirrorTransformFindWrapping.attrs(JSRecord<?>): ProsemirrorTransformFindWrapping"]}
+{"id":"ProsemirrorTransformFindWrapping.type","status":"generated","ts":"type: NodeType","java":["ProsemirrorTransformFindWrapping.type(): NodeType","ProsemirrorTransformFindWrapping.type(NodeType): ProsemirrorTransformFindWrapping"]}
+{"id":"RemoveMarkStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.RemoveMarkStep"],"line":574}
+{"id":"RemoveMarkStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"RemoveMarkStep.from","status":"generated","ts":"readonly from: number","java":["RemoveMarkStep.from(): int"]}
+{"id":"RemoveMarkStep.invert","status":"generated","ts":"invert(doc: Node) => Step","java":["Step.invert(Node): Step"]}
+{"id":"RemoveMarkStep.map","status":"generated","ts":"map(mapping: Mappable) => Step | null","java":["Step.map(Mappable): Step"]}
+{"id":"RemoveMarkStep.mark","status":"generated","ts":"readonly mark: Mark","java":["RemoveMarkStep.mark(): Mark"]}
+{"id":"RemoveMarkStep.merge","status":"generated","ts":"merge(other: Step) => Step | null","java":["Step.merge(Step): Step"]}
+{"id":"RemoveMarkStep.new","status":"generated","ts":"new (from: number, to: number, mark: Mark) => any","java":["RemoveMarkStep(int, int, Mark)"]}
+{"id":"RemoveMarkStep.to","status":"generated","ts":"readonly to: number","java":["RemoveMarkStep.to(): int"]}
+{"id":"RemoveMarkStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"RemoveNodeMarkStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.RemoveNodeMarkStep"],"line":641}
+{"id":"RemoveNodeMarkStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"RemoveNodeMarkStep.invert","status":"generated","ts":"invert(doc: Node) => Step","java":["Step.invert(Node): Step"]}
+{"id":"RemoveNodeMarkStep.map","status":"generated","ts":"map(mapping: Mappable) => Step | null","java":["Step.map(Mappable): Step"]}
+{"id":"RemoveNodeMarkStep.mark","status":"generated","ts":"readonly mark: Mark","java":["RemoveNodeMarkStep.mark(): Mark"]}
+{"id":"RemoveNodeMarkStep.new","status":"generated","ts":"new (pos: number, mark: Mark) => any","java":["RemoveNodeMarkStep(int, Mark)"]}
+{"id":"RemoveNodeMarkStep.pos","status":"generated","ts":"readonly pos: number","java":["RemoveNodeMarkStep.pos(): int"]}
+{"id":"RemoveNodeMarkStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"ReplaceAroundStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.ReplaceAroundStep"],"line":731}
+{"id":"ReplaceAroundStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"ReplaceAroundStep.from","status":"generated","ts":"readonly from: number","java":["ReplaceAroundStep.from(): int"]}
+{"id":"ReplaceAroundStep.gapFrom","status":"generated","ts":"readonly gapFrom: number","java":["ReplaceAroundStep.gapFrom(): int"]}
+{"id":"ReplaceAroundStep.gapTo","status":"generated","ts":"readonly gapTo: number","java":["ReplaceAroundStep.gapTo(): int"]}
+{"id":"ReplaceAroundStep.getMap","status":"generated","ts":"getMap() => StepMap","java":["Step.getMap(): StepMap"]}
+{"id":"ReplaceAroundStep.insert","status":"generated","ts":"readonly insert: number","java":["ReplaceAroundStep.insert(): int"]}
+{"id":"ReplaceAroundStep.invert","status":"generated","ts":"invert(doc: Node) => ReplaceAroundStep","java":["ReplaceAroundStep.invert(Node): ReplaceAroundStep"]}
+{"id":"ReplaceAroundStep.map","status":"generated","ts":"map(mapping: Mappable) => ReplaceAroundStep | null","java":["ReplaceAroundStep.map(Mappable): ReplaceAroundStep"]}
+{"id":"ReplaceAroundStep.new","status":"generated","ts":"new (from: number, to: number, gapFrom: number, gapTo: number, slice: Slice, insert: number, structure?: boolean) => any","java":["ReplaceAroundStep(int, int, int, int, Slice, int)","ReplaceAroundStep(int, int, int, int, Slice, int, boolean)"]}
+{"id":"ReplaceAroundStep.slice","status":"generated","ts":"readonly slice: Slice","java":["ReplaceAroundStep.slice(): Slice"]}
+{"id":"ReplaceAroundStep.to","status":"generated","ts":"readonly to: number","java":["ReplaceAroundStep.to(): int"]}
+{"id":"ReplaceAroundStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"ReplaceStep","status":"generated","java":["teavmfans.ts.prosemirror_transform.ReplaceStep"],"line":671}
+{"id":"ReplaceStep.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"ReplaceStep.from","status":"generated","ts":"readonly from: number","java":["ReplaceStep.from(): int"]}
+{"id":"ReplaceStep.getMap","status":"generated","ts":"getMap() => StepMap","java":["Step.getMap(): StepMap"]}
+{"id":"ReplaceStep.invert","status":"generated","ts":"invert(doc: Node) => ReplaceStep","java":["ReplaceStep.invert(Node): ReplaceStep"]}
+{"id":"ReplaceStep.map","status":"generated","ts":"map(mapping: Mappable) => ReplaceStep | null","java":["ReplaceStep.map(Mappable): ReplaceStep"]}
+{"id":"ReplaceStep.merge","status":"generated","ts":"merge(other: Step) => ReplaceStep | null","java":["ReplaceStep.merge(Step): ReplaceStep"]}
+{"id":"ReplaceStep.new","status":"generated","ts":"new (from: number, to: number, slice: Slice, structure?: boolean) => any","java":["ReplaceStep(int, int, Slice)","ReplaceStep(int, int, Slice, boolean)"]}
+{"id":"ReplaceStep.slice","status":"generated","ts":"readonly slice: Slice","java":["ReplaceStep.slice(): Slice"]}
+{"id":"ReplaceStep.to","status":"generated","ts":"readonly to: number","java":["ReplaceStep.to(): int"]}
+{"id":"ReplaceStep.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"ReplaceStep::MAP_BIAS","status":"generated","ts":"static MAP_BIAS: -1 | 1","java":["ReplaceStep.MAP_BIAS(): int static"]}
+{"id":"Step","status":"generated","java":["teavmfans.ts.prosemirror_transform.Step"],"line":200}
+{"id":"Step.apply","status":"generated","ts":"apply(doc: Node) => StepResult","java":["Step.apply(Node): StepResult"]}
+{"id":"Step.getMap","status":"generated","ts":"getMap() => StepMap","java":["Step.getMap(): StepMap"]}
+{"id":"Step.invert","status":"generated","ts":"invert(doc: Node) => Step","java":["Step.invert(Node): Step"]}
+{"id":"Step.map","status":"generated","ts":"map(mapping: Mappable) => Step | null","java":["Step.map(Mappable): Step"]}
+{"id":"Step.merge","status":"generated","ts":"merge(other: Step) => Step | null","java":["Step.merge(Step): Step"]}
+{"id":"Step.toJSON","status":"generated","ts":"toJSON() => any","java":["Step.toJSON(): JSObject"]}
+{"id":"Step::fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Step","java":["Step.fromJSON(Schema, JSObject): Step static"]}
+{"id":"Step::jsonID","status":"generated","ts":"jsonID(id: string, stepClass: { fromJSON(schema: Schema, json: any): Step }) => { fromJSON(schema: Schema, json: any): Step }","java":["Step.jsonID(String, StepJsonIDStepClass): StepJsonID static"]}
+{"id":"StepJsonID","status":"generated","java":["teavmfans.ts.prosemirror_transform.StepJsonID"]}
+{"id":"StepJsonID.fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Step","java":["StepJsonID.fromJSON(Schema, JSObject): Step"]}
+{"id":"StepJsonIDStepClass","status":"generated","java":["teavmfans.ts.prosemirror_transform.StepJsonIDStepClass"]}
+{"id":"StepJsonIDStepClass.fromJSON","status":"generated","ts":"fromJSON(schema: Schema, json: any) => Step","java":["StepJsonIDStepClass.fromJSON(Schema, JSObject): Step"]}
+{"id":"StepMap","status":"generated","java":["teavmfans.ts.prosemirror_transform.StepMap"],"line":61}
+{"id":"StepMap.compose","status":"generated","ts":"compose(other: StepMap) => StepMap","java":["StepMap.compose(StepMap): StepMap"]}
+{"id":"StepMap.forEach","status":"generated","ts":"forEach(f: (oldStart: number, oldEnd: number, newStart: number, newEnd: number) => void) => void","java":["StepMap.forEach(StepMapForEachF): void"]}
+{"id":"StepMap.invert","status":"generated","ts":"invert() => StepMap","java":["StepMap.invert(): StepMap"]}
+{"id":"StepMap.map","status":"generated","ts":"map(pos: number, assoc?: number) => number","java":["StepMap.map(int): int","StepMap.map(int, int): int"]}
+{"id":"StepMap.mapResult","status":"generated","ts":"mapResult(pos: number, assoc?: number) => MapResult","java":["StepMap.mapResult(int): MapResult","StepMap.mapResult(int, int): MapResult"]}
+{"id":"StepMap.new","status":"generated","ts":"new (ranges: readonly number[], inverted?: boolean) => any","java":["StepMap(JSArrayReader<JSNumber>)","StepMap(JSArrayReader<JSNumber>, boolean)"]}
+{"id":"StepMap::empty","status":"generated","ts":"static empty: StepMap","java":["StepMap.empty(): StepMap static"]}
+{"id":"StepMap::offset","status":"generated","ts":"offset(n: number) => StepMap","java":["StepMap.offset(int): StepMap static"]}
+{"id":"StepMapForEachF","status":"generated","ts":"(oldStart: number, oldEnd: number, newStart: number, newEnd: number) => void","java":["teavmfans.ts.prosemirror_transform.StepMapForEachF"]}
+{"id":"StepResult","status":"generated","java":["teavmfans.ts.prosemirror_transform.StepResult"],"line":259}
+{"id":"StepResult.doc","status":"generated","ts":"readonly doc: Node | null","java":["StepResult.doc(): Node"]}
+{"id":"StepResult.failed","status":"generated","ts":"readonly failed: string | null","java":["StepResult.failed(): String"]}
+{"id":"StepResult::fail","status":"generated","ts":"fail(message: string) => StepResult","java":["StepResult.fail(String): StepResult static"]}
+{"id":"StepResult::fromReplace","status":"generated","ts":"fromReplace(doc: Node, from: number, to: number, slice: Slice) => StepResult","java":["StepResult.fromReplace(Node, int, int, Slice): StepResult static"]}
+{"id":"StepResult::ok","status":"generated","ts":"ok(doc: Node) => StepResult","java":["StepResult.ok(Node): StepResult static"]}
+{"id":"Transform","status":"generated","java":["teavmfans.ts.prosemirror_transform.Transform"],"line":291}
+{"id":"Transform.addMark","status":"generated","ts":"addMark(from: number, to: number, mark: Mark) => this","java":["Transform.addMark(int, int, Mark): Transform"]}
+{"id":"Transform.addNodeMark","status":"generated","ts":"addNodeMark(pos: number, mark: Mark) => this","java":["Transform.addNodeMark(int, Mark): Transform"]}
+{"id":"Transform.before","status":"generated","ts":"get before(): Node","java":["Transform.before(): Node"]}
+{"id":"Transform.changedRange","status":"generated","ts":"changedRange() => { from: number; to: number } | null","java":["Transform.changedRange(): TransformChangedRange"]}
+{"id":"Transform.clearIncompatible","status":"generated","ts":"clearIncompatible(pos: number, parentType: NodeType, match?: ContentMatch) => this","java":["Transform.clearIncompatible(int, NodeType): Transform","Transform.clearIncompatible(int, NodeType, ContentMatch): Transform"]}
+{"id":"Transform.delete","status":"generated","ts":"delete(from: number, to: number) => this","java":["Transform.delete(int, int): Transform"]}
+{"id":"Transform.deleteRange","status":"generated","ts":"deleteRange(from: number, to: number) => this","java":["Transform.deleteRange(int, int): Transform"]}
+{"id":"Transform.doc","status":"generated","ts":"doc: Node","java":["Transform.doc(): Node","Transform.doc(Node): void"]}
+{"id":"Transform.docChanged","status":"generated","ts":"get docChanged(): boolean","java":["Transform.docChanged(): boolean"]}
+{"id":"Transform.docs","status":"generated","ts":"readonly docs: Node[]","java":["Transform.docs(): JSArray<Node>"]}
+{"id":"Transform.insert","status":"generated","ts":"insert(pos: number, content: Fragment | Node | readonly Node[]) => this","java":["Transform.insert(int, Fragment): Transform","Transform.insert(int, Node): Transform","Transform.insert(int, JSArrayReader<Node>): Transform"]}
+{"id":"Transform.join","status":"generated","ts":"join(pos: number, depth?: number) => this","java":["Transform.join(int): Transform","Transform.join(int, int): Transform"]}
+{"id":"Transform.lift","status":"generated","ts":"lift(range: NodeRange, target: number) => this","java":["Transform.lift(NodeRange, int): Transform"]}
+{"id":"Transform.mapping","status":"generated","ts":"readonly mapping: Mapping","java":["Transform.mapping(): Mapping"]}
+{"id":"Transform.maybeStep","status":"generated","ts":"maybeStep(step: Step) => StepResult","java":["Transform.maybeStep(Step): StepResult"]}
+{"id":"Transform.new","status":"generated","ts":"new (doc: Node) => any","java":["Transform(Node)"]}
+{"id":"Transform.removeMark","status":"generated","ts":"removeMark(from: number, to: number, mark?: Mark | MarkType | null) => this","java":["Transform.removeMark(int, int): Transform","Transform.removeMark(int, int, Mark): Transform","Transform.removeMark(int, int, MarkType): Transform"]}
+{"id":"Transform.removeNodeMark","status":"generated","ts":"removeNodeMark(pos: number, mark: Mark | MarkType) => this","java":["Transform.removeNodeMark(int, Mark): Transform","Transform.removeNodeMark(int, MarkType): Transform"]}
+{"id":"Transform.replace","status":"generated","ts":"replace(from: number, to?: number, slice?: Slice) => this","java":["Transform.replace(int): Transform","Transform.replace(int, int): Transform","Transform.replace(int, int, Slice): Transform"]}
+{"id":"Transform.replaceRange","status":"generated","ts":"replaceRange(from: number, to: number, slice: Slice) => this","java":["Transform.replaceRange(int, int, Slice): Transform"]}
+{"id":"Transform.replaceRangeWith","status":"generated","ts":"replaceRangeWith(from: number, to: number, node: Node) => this","java":["Transform.replaceRangeWith(int, int, Node): Transform"]}
+{"id":"Transform.replaceWith","status":"generated","ts":"replaceWith(from: number, to: number, content: Fragment | Node | readonly Node[]) => this","java":["Transform.replaceWith(int, int, Fragment): Transform","Transform.replaceWith(int, int, Node): Transform","Transform.replaceWith(int, int, JSArrayReader<Node>): Transform"]}
+{"id":"Transform.setBlockType","status":"generated","ts":"setBlockType(from: number, to: number | undefined, type: NodeType, attrs?: Attrs | null | ((oldNode: Node) => Attrs)) => this","java":["Transform.setBlockType(int, int, NodeType): Transform","Transform.setBlockType(int, int, NodeType, JSRecord<?>): Transform","Transform.setBlockType(int, int, NodeType, TransformSetBlockTypeAttrs): Transform"]}
+{"id":"Transform.setDocAttribute","status":"generated","ts":"setDocAttribute(attr: string, value: any) => this","java":["Transform.setDocAttribute(String, JSObject): Transform"]}
+{"id":"Transform.setNodeAttribute","status":"generated","ts":"setNodeAttribute(pos: number, attr: string, value: any) => this","java":["Transform.setNodeAttribute(int, String, JSObject): Transform"]}
+{"id":"Transform.setNodeMarkup","status":"generated","ts":"setNodeMarkup(pos: number, type?: NodeType | null, attrs?: Attrs | null, marks?: readonly Mark[]) => this","java":["Transform.setNodeMarkup(int): Transform","Transform.setNodeMarkup(int, NodeType): Transform","Transform.setNodeMarkup(int, NodeType, JSRecord<?>): Transform","Transform.setNodeMarkup(int, NodeType, JSRecord<?>, JSArrayReader<Mark>): Transform"]}
+{"id":"Transform.split","status":"generated","ts":"split(pos: number, depth?: number, typesAfter?: (null | { type: NodeType; attrs?: Attrs | null })[]) => this","java":["Transform.split(int): Transform","Transform.split(int, int): Transform","Transform.split(int, int, JSArray<TransformSplitTypesAfter>): Transform"]}
+{"id":"Transform.step","status":"generated","ts":"step(step: Step) => this","java":["Transform.step(Step): Transform"]}
+{"id":"Transform.steps","status":"generated","ts":"readonly steps: Step[]","java":["Transform.steps(): JSArray<Step>"]}
+{"id":"Transform.wrap","status":"generated","ts":"wrap(range: NodeRange, wrappers: readonly { type: NodeType; attrs?: Attrs | null }[]) => this","java":["Transform.wrap(NodeRange, JSArrayReader<TransformWrapWrappers>): Transform"]}
+{"id":"TransformChangedRange","status":"generated","java":["teavmfans.ts.prosemirror_transform.TransformChangedRange"]}
+{"id":"TransformChangedRange.from","status":"generated","ts":"from: number","java":["TransformChangedRange.from(): int","TransformChangedRange.from(int): TransformChangedRange"]}
+{"id":"TransformChangedRange.to","status":"generated","ts":"to: number","java":["TransformChangedRange.to(): int","TransformChangedRange.to(int): TransformChangedRange"]}
+{"id":"TransformSetBlockTypeAttrs","status":"generated","ts":"(oldNode: Node) => Attrs","java":["teavmfans.ts.prosemirror_transform.TransformSetBlockTypeAttrs"]}
+{"id":"TransformSplitTypesAfter","status":"generated","java":["teavmfans.ts.prosemirror_transform.TransformSplitTypesAfter"]}
+{"id":"TransformSplitTypesAfter.attrs","status":"generated","ts":"attrs?: Attrs | null","java":["TransformSplitTypesAfter.attrs(): JSRecord<JSObject>","TransformSplitTypesAfter.attrs(JSRecord<?>): TransformSplitTypesAfter"]}
+{"id":"TransformSplitTypesAfter.type","status":"generated","ts":"type: NodeType","java":["TransformSplitTypesAfter.type(): NodeType","TransformSplitTypesAfter.type(NodeType): TransformSplitTypesAfter"]}
+{"id":"TransformWrapWrappers","status":"generated","java":["teavmfans.ts.prosemirror_transform.TransformWrapWrappers"]}
+{"id":"TransformWrapWrappers.attrs","status":"generated","ts":"attrs?: Attrs | null","java":["TransformWrapWrappers.attrs(): JSRecord<JSObject>","TransformWrapWrappers.attrs(JSRecord<?>): TransformWrapWrappers"]}
+{"id":"TransformWrapWrappers.type","status":"generated","ts":"type: NodeType","java":["TransformWrapWrappers.type(): NodeType","TransformWrapWrappers.type(NodeType): TransformWrapWrappers"]}

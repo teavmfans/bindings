@@ -1,0 +1,18 @@
+{
+  "npm" : "orderedmap",
+  "version" : "2.1.1",
+  "integrity" : "sha512-TvAWxi0nDe1j/rtMcWcIj94+Ffe6n7zhow33h40SKxmsmozs6dz/e+EajymfoFcHd7sxNn8yHM8839uixMOV6g==",
+  "generator" : "0.1",
+  "patch" : "34eab6e8cf39da61835d7d298fa93b64da8bbded0240ff6ccf79f9da2a0d5a99",
+  "output" : "e95978a995e85fab4c66b4f92c4efbe39fff0d4d076d08e01921b2ffd63a8411",
+  "checked" : "e95978a995e85fab4c66b4f92c4efbe39fff0d4d076d08e01921b2ffd63a8411",
+  "files" : 4,
+  "score" : {
+    "generated" : 16,
+    "simplified" : 0,
+    "skipped" : 0,
+    "absent" : 0,
+    "conformance" : 13,
+    "tests" : 4
+  }
+}
