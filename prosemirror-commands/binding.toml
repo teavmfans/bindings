@@ -1,0 +1,14 @@
+# The TypeScript declarations of prosemirror-commands as TeaVM bindings.
+npm = "prosemirror-commands"
+version = "1.7.2"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.prosemirror_commands"
+artifact = "teavmfans-ts-prosemirror_commands"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+allowed = []
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"

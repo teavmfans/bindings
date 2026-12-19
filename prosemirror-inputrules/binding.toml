@@ -1,0 +1,17 @@
+# The TypeScript declarations of prosemirror-inputrules as TeaVM bindings.
+npm = "prosemirror-inputrules"
+version = "1.7.0"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.prosemirror_inputrules"
+artifact = "teavmfans-ts-prosemirror_inputrules"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+allowed = []
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"
+
+# The page the editor of the tests works on.
+happyDomVersion = "21.0.4"

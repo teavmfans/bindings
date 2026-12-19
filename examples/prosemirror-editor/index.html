@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An editor written in Java</title>
+<link rel="stylesheet" href="node_modules/prosemirror-view/style/prosemirror.css">
+<style>
+  body { font: 17px/1.55 Georgia, serif; color: #222; background: #f4f2ee; margin: 0; }
+  main { max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-bottom: .6rem; }
+  .bar button { font: 15px/1 system-ui, sans-serif; padding: .5rem .75rem; border: 1px solid #b9b3a8; border-radius: 4px; background: #fff; color: #222; cursor: pointer; }
+  .bar button:hover:enabled, .bar button:focus-visible { border-color: #33589c; }
+  .bar button:disabled { color: #a39d92; background: #ece9e3; cursor: default; }
+  .bar output { margin-left: auto; font: 14px system-ui, sans-serif; color: #5d574c; }
+  .ProseMirror { background: #fff; border: 1px solid #b9b3a8; border-radius: 4px; padding: 1.2rem 1.5rem; min-height: 14rem; outline: none; }
+  .ProseMirror:focus { border-color: #33589c; }
+  .ProseMirror > :first-child { margin-top: 0; }
+  blockquote { border-left: 3px solid #b9b3a8; margin-left: 0; padding-left: 1rem; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "orderedmap": "./node_modules/orderedmap/dist/index.js",
+  "prosemirror-commands": "./node_modules/prosemirror-commands/dist/index.js",
+  "prosemirror-history": "./node_modules/prosemirror-history/dist/index.js",
+  "prosemirror-inputrules": "./node_modules/prosemirror-inputrules/dist/index.js",
+  "prosemirror-keymap": "./node_modules/prosemirror-keymap/dist/index.js",
+  "prosemirror-model": "./node_modules/prosemirror-model/dist/index.js",
+  "prosemirror-schema-basic": "./node_modules/prosemirror-schema-basic/dist/index.js",
+  "prosemirror-schema-list": "./node_modules/prosemirror-schema-list/dist/index.js",
+  "prosemirror-state": "./node_modules/prosemirror-state/dist/index.js",
+  "prosemirror-transform": "./node_modules/prosemirror-transform/dist/index.js",
+  "prosemirror-view": "./node_modules/prosemirror-view/dist/index.js",
+  "rope-sequence": "./node_modules/rope-sequence/dist/index.js",
+  "w3c-keyname": "./node_modules/w3c-keyname/index.js"
+} }
+</script>
+</head>
+<body>
+<main>
+  <div class="bar" id="bar"></div>
+  <div id="editor"></div>
+  <template id="text">
+    <h2>An editor written in Java</h2>
+    <p>The text you see is a ProseMirror document. The schema, the toolbar, the keys and the word count above are <strong>Java</strong>, compiled by TeaVM.</p>
+    <p>Type <code>## </code> at the start of a line for a heading, <code>- </code> for a list, <code>&gt; </code> for a quotation. Two hyphens become a dash.</p>
+  </template>
+</main>
+<script type="module">
+  import { main } from "./target/web/editor.js";
+  main();
+</script>
+</body>
+</html>

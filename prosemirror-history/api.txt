@@ -1,0 +1,28 @@
+teavmfans.ts.prosemirror_history.HistoryOptions interface
+teavmfans.ts.prosemirror_history.HistoryOptions.depth(): Integer
+teavmfans.ts.prosemirror_history.HistoryOptions.depth(int): HistoryOptions
+teavmfans.ts.prosemirror_history.HistoryOptions.newGroupDelay(): Integer
+teavmfans.ts.prosemirror_history.HistoryOptions.newGroupDelay(int): HistoryOptions
+teavmfans.ts.prosemirror_history.ProsemirrorHistory statics
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.closeHistory(Transaction): Transaction static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.history(): Plugin<JSObject> static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.history(HistoryOptions): Plugin<JSObject> static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.isHistoryTransaction(Transaction): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redo(): Command static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redo(EditorState): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redo(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redo(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redoDepth(EditorState): JSObject static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redoNoScroll(): Command static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redoNoScroll(EditorState): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redoNoScroll(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.redoNoScroll(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undo(): Command static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undo(EditorState): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undo(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undo(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undoDepth(EditorState): JSObject static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undoNoScroll(): Command static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undoNoScroll(EditorState): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undoNoScroll(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_history.ProsemirrorHistory.undoNoScroll(EditorState, CommandDispatch, EditorView): boolean static

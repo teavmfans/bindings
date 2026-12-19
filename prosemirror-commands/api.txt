@@ -1,0 +1,118 @@
+teavmfans.ts.prosemirror_commands.Functions statics
+teavmfans.ts.prosemirror_commands.Functions.of(Command): JSFunction static
+teavmfans.ts.prosemirror_commands.Functions.of(ProsemirrorCommandsAutoJoinIsJoinable): JSFunction static
+teavmfans.ts.prosemirror_commands.Functions.of(ProsemirrorCommandsSplitBlockAsSplitNode): JSFunction static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands statics
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.autoJoin(Command, JSArrayReader<JSString>): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.autoJoin(Command, ProsemirrorCommandsAutoJoinIsJoinable): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.baseKeymap(): JSRecord<JSFunction> static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.chainCommands(Command...): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.createParagraphNear(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.createParagraphNear(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.createParagraphNear(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.createParagraphNear(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.deleteSelection(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.deleteSelection(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.deleteSelection(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.deleteSelection(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.exitCode(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.exitCode(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.exitCode(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.exitCode(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinBackward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinBackward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinBackward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinBackward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinDown(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinDown(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinDown(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinDown(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinForward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinForward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinForward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinForward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockBackward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockBackward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockBackward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockBackward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockForward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockForward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockForward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinTextblockForward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinUp(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinUp(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinUp(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.joinUp(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.lift(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.lift(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.lift(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.lift(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.liftEmptyBlock(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.liftEmptyBlock(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.liftEmptyBlock(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.liftEmptyBlock(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.macBaseKeymap(): JSRecord<JSFunction> static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.newlineInCode(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.newlineInCode(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.newlineInCode(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.newlineInCode(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.pcBaseKeymap(): JSRecord<JSFunction> static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectAll(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectAll(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectAll(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectAll(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeBackward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeBackward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeBackward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeBackward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeForward(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeForward(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeForward(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectNodeForward(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectParentNode(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectParentNode(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectParentNode(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectParentNode(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockEnd(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockEnd(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockEnd(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockEnd(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockStart(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockStart(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockStart(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.selectTextblockStart(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.setBlockType(NodeType): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.setBlockType(NodeType, JSRecord<?>): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlock(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlock(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlock(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlock(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockAs(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockAs(ProsemirrorCommandsSplitBlockAsSplitNode): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockKeepMarks(): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockKeepMarks(EditorState): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockKeepMarks(EditorState, CommandDispatch): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.splitBlockKeepMarks(EditorState, CommandDispatch, EditorView): boolean static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.toggleMark(MarkType): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.toggleMark(MarkType, JSRecord<?>): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.toggleMark(MarkType, JSRecord<?>, ProsemirrorCommandsToggleMarkOptions): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.wrapIn(NodeType): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommands.wrapIn(NodeType, JSRecord<?>): Command static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsAutoJoinIsJoinable functor
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsAutoJoinIsJoinable.call(Node, Node): boolean
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsAutoJoinIsJoinable.js(ProsemirrorCommandsAutoJoinIsJoinable): JSFunction static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNode functor
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNode.call(Node, boolean, ResolvedPos): ProsemirrorCommandsSplitBlockAsSplitNodeResult
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNode.js(ProsemirrorCommandsSplitBlockAsSplitNode): JSFunction static
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNodeResult interface
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNodeResult.attrs(): JSRecord<JSObject>
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNodeResult.attrs(JSRecord<?>): ProsemirrorCommandsSplitBlockAsSplitNodeResult
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNodeResult.type(): NodeType
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsSplitBlockAsSplitNodeResult.type(NodeType): ProsemirrorCommandsSplitBlockAsSplitNodeResult
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions interface
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.enterInlineAtoms(): Boolean
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.enterInlineAtoms(boolean): ProsemirrorCommandsToggleMarkOptions
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.includeWhitespace(): Boolean
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.includeWhitespace(boolean): ProsemirrorCommandsToggleMarkOptions
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.removeWhenPresent(): Boolean
+teavmfans.ts.prosemirror_commands.ProsemirrorCommandsToggleMarkOptions.removeWhenPresent(boolean): ProsemirrorCommandsToggleMarkOptions

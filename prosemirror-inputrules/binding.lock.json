@@ -1,0 +1,22 @@
+{
+  "npm" : "prosemirror-inputrules",
+  "version" : "1.7.0",
+  "integrity" : "sha512-8osbijqTD9BtFWbtWbrJ47zvwwiC4/+Y993VzCKRYjPw3jK+CixvRlFu7UgT6mExqPnu12WOh+IF9l6921vqhA==",
+  "dependencies" : {
+    "teavmfans-ts-prosemirror_model" : "1.25.13-1-SNAPSHOT",
+    "teavmfans-ts-prosemirror_view" : "1.44.4-1-SNAPSHOT"
+  },
+  "generator" : "0.1",
+  "patch" : "7e16f131a4e7b8cd49a9dcbc5f173877ffa11366c710fef84a1e7c8ee3b58af6",
+  "output" : "93a8693c5db5c02cc9e74237e855476429e0abc6fe2a912a3cd803f4f1fb6ae3",
+  "checked" : "93a8693c5db5c02cc9e74237e855476429e0abc6fe2a912a3cd803f4f1fb6ae3",
+  "files" : 18,
+  "score" : {
+    "generated" : 44,
+    "simplified" : 0,
+    "skipped" : 0,
+    "absent" : 0,
+    "conformance" : 13,
+    "tests" : 3
+  }
+}

@@ -1,0 +1,3 @@
+{"id":"(module).keydownHandler","status":"simplified","reasons":["function-in-type-argument"],"ts":"keydownHandler(bindings: { [key: string]: Command }) => (view: EditorView, event: KeyboardEvent) => boolean","java":["ProsemirrorKeymap.keydownHandler(JSRecord<JSFunction>): ProsemirrorKeymapKeydownHandler static"]}
+{"id":"(module).keymap","status":"simplified","reasons":["function-in-type-argument"],"ts":"keymap(bindings: { [key: string]: Command }) => Plugin","java":["ProsemirrorKeymap.keymap(JSRecord<JSFunction>): Plugin<JSObject> static"]}
+{"id":"ProsemirrorKeymapKeydownHandler","status":"generated","ts":"(view: EditorView, event: KeyboardEvent) => boolean","java":["teavmfans.ts.prosemirror_keymap.ProsemirrorKeymapKeydownHandler"]}

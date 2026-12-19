@@ -7,6 +7,8 @@ Java bindings for [TeaVM](https://teavm.org), generated from each library's own 
   - [`prosemirror-model`](prosemirror-model): documents, schemas, and the way to and from HTML
   - [`prosemirror-transform`](prosemirror-transform): changes to a document as steps
   - [`prosemirror-view`](prosemirror-view): the editor on the page, with `prosemirror-state` (the editor's state, selections, plugins) in the same artifact, because the two import each other
+  - [`prosemirror-commands`](prosemirror-commands), [`prosemirror-keymap`](prosemirror-keymap), [`prosemirror-history`](prosemirror-history), [`prosemirror-inputrules`](prosemirror-inputrules): what an editor does, its keys, undo, and replacements while typing
+  - [`prosemirror-schema-basic`](prosemirror-schema-basic), [`prosemirror-schema-list`](prosemirror-schema-list): ready-made kinds of text, and lists
   - [`orderedmap`](orderedmap): the small map ProseMirror keeps its schemas in
 
 ## Use
@@ -31,10 +33,16 @@ Snapshots are on Maven Central's snapshot repository; there is no release yet.
 ```
 
 ```java
-var state = EditorState.create(EditorStateConfig.create().doc(doc));
+Command hello = (state, dispatch, view) -> {
+    if (dispatch != null) dispatch.call(state.tr().insertText("Hello"));
+    return true;
+};
+var keys = JSRecord.<JSFunction>create().put("Mod-z", Command.js(undo())).put("Mod-h", Command.js(hello));
+var state = EditorState.create(EditorStateConfig.create().schema(schema()).plugins(JSArray.of(history(), keymap(keys), keymap(baseKeymap()))));
 var view = new EditorView(place, DirectEditorProps.create().state(state));
-view.dispatch(view.state().tr().insertText("Hello", 1));
 ```
+
+[`examples/prosemirror-editor`](examples/prosemirror-editor) is a whole editor like this, with a toolbar, keys, undo, lists and input rules: 120 lines of Java, 40 KB of JavaScript beside ProseMirror itself.
 
 The binding only describes the library. Its JavaScript comes from npm as usual: TeaVM's output imports `prosemirror-view` by name, and a bundler or an import map finds it.
 

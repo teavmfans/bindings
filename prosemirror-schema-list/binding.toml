@@ -1,0 +1,17 @@
+# The TypeScript declarations of prosemirror-schema-list as TeaVM bindings.
+npm = "prosemirror-schema-list"
+version = "1.6.1"
+types = "dist/index.d.ts"
+package = "teavmfans.ts.prosemirror_schema_list"
+artifact = "teavmfans-ts-prosemirror_schema_list"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+allowed = []
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"
+
+# The page the editor of the tests works on.
+happyDomVersion = "21.0.4"

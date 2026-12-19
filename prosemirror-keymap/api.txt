@@ -1,0 +1,9 @@
+teavmfans.ts.prosemirror_keymap.Functions statics
+teavmfans.ts.prosemirror_keymap.Functions.of(Command): JSFunction static
+teavmfans.ts.prosemirror_keymap.Functions.of(ProsemirrorKeymapKeydownHandler): JSFunction static
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymap statics
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymap.keydownHandler(JSRecord<JSFunction>): ProsemirrorKeymapKeydownHandler static
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymap.keymap(JSRecord<JSFunction>): Plugin<JSObject> static
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymapKeydownHandler functor
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymapKeydownHandler.call(EditorView, KeyboardEvent): boolean
+teavmfans.ts.prosemirror_keymap.ProsemirrorKeymapKeydownHandler.js(ProsemirrorKeymapKeydownHandler): JSFunction static

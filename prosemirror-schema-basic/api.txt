@@ -1,0 +1,32 @@
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasic statics
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasic.marks(): ProsemirrorSchemaBasicMarks static
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasic.nodes(): ProsemirrorSchemaBasicNodes static
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasic.schema(): Schema static
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks interface
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.code(): MarkSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.code(MarkSpec): ProsemirrorSchemaBasicMarks
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.em(): MarkSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.em(MarkSpec): ProsemirrorSchemaBasicMarks
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.link(): MarkSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.link(MarkSpec): ProsemirrorSchemaBasicMarks
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.strong(): MarkSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicMarks.strong(MarkSpec): ProsemirrorSchemaBasicMarks
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes interface
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.blockquote(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.blockquote(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.code_block(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.code_block(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.doc(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.doc(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.hard_break(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.hard_break(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.heading(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.heading(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.horizontal_rule(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.horizontal_rule(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.image(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.image(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.paragraph(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.paragraph(NodeSpec): ProsemirrorSchemaBasicNodes
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.text(): NodeSpec
+teavmfans.ts.prosemirror_schema_basic.ProsemirrorSchemaBasicNodes.text(NodeSpec): ProsemirrorSchemaBasicNodes

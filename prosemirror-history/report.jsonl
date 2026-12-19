@@ -1,0 +1,16 @@
+{"id":"(module).closeHistory","status":"generated","ts":"closeHistory(tr: Transaction) => Transaction","java":["ProsemirrorHistory.closeHistory(Transaction): Transaction static"]}
+{"id":"(module).history","status":"generated","ts":"history(config?: HistoryOptions) => Plugin","java":["ProsemirrorHistory.history(): Plugin<JSObject> static","ProsemirrorHistory.history(HistoryOptions): Plugin<JSObject> static"]}
+{"id":"(module).isHistoryTransaction","status":"generated","ts":"isHistoryTransaction(tr: Transaction) => boolean","java":["ProsemirrorHistory.isHistoryTransaction(Transaction): boolean static"]}
+{"id":"(module).redo","status":"generated","ts":"readonly redo: Command","java":["ProsemirrorHistory.redo(EditorState): boolean static","ProsemirrorHistory.redo(EditorState, CommandDispatch): boolean static","ProsemirrorHistory.redo(EditorState, CommandDispatch, EditorView): boolean static"]}
+{"id":"(module).redo","status":"generated","ts":"readonly redo: Command","java":["ProsemirrorHistory.redo(): Command static"]}
+{"id":"(module).redoDepth","status":"generated","ts":"redoDepth(state: EditorState) => any","java":["ProsemirrorHistory.redoDepth(EditorState): JSObject static"]}
+{"id":"(module).redoNoScroll","status":"generated","ts":"readonly redoNoScroll: Command","java":["ProsemirrorHistory.redoNoScroll(EditorState): boolean static","ProsemirrorHistory.redoNoScroll(EditorState, CommandDispatch): boolean static","ProsemirrorHistory.redoNoScroll(EditorState, CommandDispatch, EditorView): boolean static"]}
+{"id":"(module).redoNoScroll","status":"generated","ts":"readonly redoNoScroll: Command","java":["ProsemirrorHistory.redoNoScroll(): Command static"]}
+{"id":"(module).undo","status":"generated","ts":"readonly undo: Command","java":["ProsemirrorHistory.undo(EditorState): boolean static","ProsemirrorHistory.undo(EditorState, CommandDispatch): boolean static","ProsemirrorHistory.undo(EditorState, CommandDispatch, EditorView): boolean static"]}
+{"id":"(module).undo","status":"generated","ts":"readonly undo: Command","java":["ProsemirrorHistory.undo(): Command static"]}
+{"id":"(module).undoDepth","status":"generated","ts":"undoDepth(state: EditorState) => any","java":["ProsemirrorHistory.undoDepth(EditorState): JSObject static"]}
+{"id":"(module).undoNoScroll","status":"generated","ts":"readonly undoNoScroll: Command","java":["ProsemirrorHistory.undoNoScroll(EditorState): boolean static","ProsemirrorHistory.undoNoScroll(EditorState, CommandDispatch): boolean static","ProsemirrorHistory.undoNoScroll(EditorState, CommandDispatch, EditorView): boolean static"]}
+{"id":"(module).undoNoScroll","status":"generated","ts":"readonly undoNoScroll: Command","java":["ProsemirrorHistory.undoNoScroll(): Command static"]}
+{"id":"HistoryOptions","status":"generated","java":["teavmfans.ts.prosemirror_history.HistoryOptions"],"line":9}
+{"id":"HistoryOptions.depth","status":"generated","ts":"depth?: number","java":["HistoryOptions.depth(): Integer","HistoryOptions.depth(int): HistoryOptions"]}
+{"id":"HistoryOptions.newGroupDelay","status":"generated","ts":"newGroupDelay?: number","java":["HistoryOptions.newGroupDelay(): Integer","HistoryOptions.newGroupDelay(int): HistoryOptions"]}
