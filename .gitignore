@@ -1,0 +1,9 @@
+target/
+*.log
+*.jar
+.claude/
+CLAUDE.md
+prp/
+.idea/
+*.iml
+curation/

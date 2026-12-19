@@ -1,0 +1,18 @@
+{
+  "npm" : "@cloudflare/workers-types",
+  "version" : "5.20261007.1",
+  "integrity" : "sha512-NUzZ+p0tDFK6RXbJ/pa7sTG93y5zoK34gIV2PGvUMA+pwoKBBAeTlnvrLaQsDWswYW5gQA/b124+XZc0tn8Ihg==",
+  "generator" : "0.1",
+  "patch" : "5f47702e3fba1a92c8299a80901c69c1d7a7f2bc4a17072d4d8254e329ed3fbe",
+  "output" : "241c2b6bb715d7e10022db4c6e76ff51bd43083473f40586ec76cbd64b15a1eb",
+  "checked" : "241c2b6bb715d7e10022db4c6e76ff51bd43083473f40586ec76cbd64b15a1eb",
+  "files" : 1657,
+  "score" : {
+    "generated" : 7021,
+    "simplified" : 583,
+    "skipped" : 32,
+    "absent" : 6,
+    "conformance" : 340,
+    "tests" : 27
+  }
+}

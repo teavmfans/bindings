@@ -1,0 +1,20 @@
+# The TypeScript declarations of Cloudflare Workers as TeaVM bindings.
+npm = "@cloudflare/workers-types"
+version = "5.20261007.1"
+types = "index.d.ts"
+package = "teavmfans.ts.cloudflare_workers_types"
+artifact = "teavmfans-ts-cloudflare_workers_types"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+# Looked at for this library on 2026-12-19 and fine as they are: the RPC type arithmetic of the Rpc namespace
+# (conditional, mapped and indexed types, too deep to follow) and "assets:*", which is a pattern and no module.
+allowed = ["conditional-type", "mapped-type", "indexed-access", "intersection-part", "too-deep", "wildcard-module"]
+
+# Where the checks run: Cloudflare's own runtime, by exact version.
+runtime = "workerd"
+runtimeVersion = "1.20261006.1"
+compatibilityDate = "2026-10-01"
+compatibilityFlags = []
+# workerd alone has no cloudflare-internal:email, which this module stands on; the service has it.
+notInTestRuntime = ["cloudflare:email/_EmailMessage"]
