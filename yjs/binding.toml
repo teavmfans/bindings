@@ -1,0 +1,22 @@
+# The TypeScript declarations of yjs as TeaVM bindings.
+npm = "yjs"
+version = "13.6.33"
+types = "dist/src/index.d.ts"
+package = "teavmfans.ts.yjs"
+artifact = "teavmfans-ts-yjs"
+
+# The AI step runs only when something is open (auto), never, or on request.
+curation = "auto"
+# lib0's encoders and decoders are the inside of the wire format; they are handed on as plain objects.
+allowed = ["unresolved:lib0/decoding#Decoder", "unresolved:lib0/decoding#IntDiffOptRleDecoder", "unresolved:lib0/decoding#RleDecoder", "unresolved:lib0/decoding#StringDecoder", "unresolved:lib0/decoding#UintOptRleDecoder",
+    "unresolved:lib0/encoding#Encoder", "unresolved:lib0/encoding#IntDiffOptRleEncoder", "unresolved:lib0/encoding#RleEncoder", "unresolved:lib0/encoding#StringEncoder", "unresolved:lib0/encoding#UintOptRleEncoder"]
+
+# Where the checks run: bun, by exact version, with the real library.
+runtime = "bun"
+runtimeVersion = "1.5.0"
+
+# What the library needs when it runs and has no binding.
+npmDependencies = { "isomorphic.js" = "0.2.5", "lib0" = "0.2.121" }
+
+# Doc and UndoManager are built on a class of lib0: without it they would have no on() and off().
+inline = ["lib0/observable"]

@@ -10,6 +10,7 @@ Java bindings for [TeaVM](https://teavm.org), generated from each library's own 
   - [`prosemirror-commands`](prosemirror-commands), [`prosemirror-keymap`](prosemirror-keymap), [`prosemirror-history`](prosemirror-history), [`prosemirror-inputrules`](prosemirror-inputrules): what an editor does, its keys, undo, and replacements while typing
   - [`prosemirror-schema-basic`](prosemirror-schema-basic), [`prosemirror-schema-list`](prosemirror-schema-list): ready-made kinds of text, and lists
   - [`orderedmap`](orderedmap): the small map ProseMirror keeps its schemas in
+- [`yjs`](yjs): [Yjs](https://yjs.dev), shared text, lists, maps and XML that several people edit at once, also offline, and that merge without conflicts. A document is a `Doc`, its types `YText`, `YArray`, `YMap`; changes travel as bytes, `doc.onUpdate(...)` and `applyUpdate(...)`.
 
 ## Use
 
@@ -23,7 +24,7 @@ The Cloudflare binding is on Maven Central:
 </dependency>
 ```
 
-The ProseMirror bindings are snapshots for now, so Maven needs Central's snapshot repository:
+The ProseMirror and Yjs bindings are snapshots for now, so Maven needs Central's snapshot repository:
 
 ```xml
 <repositories>
@@ -66,4 +67,4 @@ Versions are `<npm version>-<revision>`, for example `5.20261007.1-1`.
 
 ## Licence
 
-Apache-2.0. The documentation comments in the generated code come from the libraries' own declarations; `@cloudflare/workers-types` is © Cloudflare, licensed MIT or Apache-2.0; ProseMirror and orderedmap are © Marijn Haverbeke and others, licensed MIT.
+Apache-2.0. The documentation comments in the generated code come from the libraries' own declarations; `@cloudflare/workers-types` is © Cloudflare, licensed MIT or Apache-2.0; ProseMirror and orderedmap are © Marijn Haverbeke and others, Yjs and lib0 are © Kevin Jahns and others, all licensed MIT.

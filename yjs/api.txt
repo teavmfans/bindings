@@ -1,0 +1,1276 @@
+teavmfans.ts.yjs.AbsolutePosition class
+teavmfans.ts.yjs.AbsolutePosition(AbstractType<?>, int)
+teavmfans.ts.yjs.AbsolutePosition(AbstractType<?>, int, int)
+teavmfans.ts.yjs.AbsolutePosition.assoc(): int
+teavmfans.ts.yjs.AbsolutePosition.assoc(int): void
+teavmfans.ts.yjs.AbsolutePosition.index(): int
+teavmfans.ts.yjs.AbsolutePosition.index(int): void
+teavmfans.ts.yjs.AbsolutePosition.type(): AbstractType<JSObject>
+teavmfans.ts.yjs.AbsolutePosition.type(AbstractType<?>): void
+teavmfans.ts.yjs.AbstractConnector class : ObservableV2<JSObject>
+teavmfans.ts.yjs.AbstractConnector(Doc, JSObject)
+teavmfans.ts.yjs.AbstractConnector.awareness(): JSObject
+teavmfans.ts.yjs.AbstractConnector.awareness(JSObject): void
+teavmfans.ts.yjs.AbstractConnector.doc(): Doc
+teavmfans.ts.yjs.AbstractConnector.doc(Doc): void
+teavmfans.ts.yjs.AbstractContent class
+teavmfans.ts.yjs.AbstractContent.copy(): AbstractContent
+teavmfans.ts.yjs.AbstractContent.delete(Transaction): void
+teavmfans.ts.yjs.AbstractContent.gc(StructStore): void
+teavmfans.ts.yjs.AbstractContent.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.AbstractContent.getLength(): int
+teavmfans.ts.yjs.AbstractContent.getRef(): int
+teavmfans.ts.yjs.AbstractContent.integrate(Transaction, Item): void
+teavmfans.ts.yjs.AbstractContent.isCountable(): boolean
+teavmfans.ts.yjs.AbstractContent.mergeWith(AbstractContent): boolean
+teavmfans.ts.yjs.AbstractContent.splice(int): AbstractContent
+teavmfans.ts.yjs.AbstractContent.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.AbstractContent.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.AbstractStruct class
+teavmfans.ts.yjs.AbstractStruct(ID, int)
+teavmfans.ts.yjs.AbstractStruct.deleted(): boolean
+teavmfans.ts.yjs.AbstractStruct.id(): ID
+teavmfans.ts.yjs.AbstractStruct.id(ID): void
+teavmfans.ts.yjs.AbstractStruct.integrate(Transaction, int): void
+teavmfans.ts.yjs.AbstractStruct.length(): int
+teavmfans.ts.yjs.AbstractStruct.length(int): void
+teavmfans.ts.yjs.AbstractStruct.mergeWith(AbstractStruct): boolean
+teavmfans.ts.yjs.AbstractStruct.write(UpdateEncoderV1, int, int): void
+teavmfans.ts.yjs.AbstractStruct.write(UpdateEncoderV2, int, int): void
+teavmfans.ts.yjs.AbstractType class
+teavmfans.ts.yjs.AbstractType()
+teavmfans.ts.yjs.AbstractType._callObserver(Transaction, JSSet<JSString>): void
+teavmfans.ts.yjs.AbstractType._copy(): AbstractType<TEventType>
+teavmfans.ts.yjs.AbstractType._dEH(): EventHandler<JSArray<YEvent<JSObject>>, Transaction>
+teavmfans.ts.yjs.AbstractType._dEH(EventHandler<? extends JSArray<? extends YEvent<?>>, Transaction>): void
+teavmfans.ts.yjs.AbstractType._eH(): EventHandler<TEventType, Transaction>
+teavmfans.ts.yjs.AbstractType._eH(EventHandler<TEventType, Transaction>): void
+teavmfans.ts.yjs.AbstractType._first(): Item
+teavmfans.ts.yjs.AbstractType._integrate(Doc, Item): void
+teavmfans.ts.yjs.AbstractType._item(): Item
+teavmfans.ts.yjs.AbstractType._item(Item): void
+teavmfans.ts.yjs.AbstractType._length(): int
+teavmfans.ts.yjs.AbstractType._length(int): void
+teavmfans.ts.yjs.AbstractType._map(): JSMap<JSString, Item>
+teavmfans.ts.yjs.AbstractType._map(JSMap<JSString, Item>): void
+teavmfans.ts.yjs.AbstractType._searchMarker(): JSArray<ArraySearchMarker>
+teavmfans.ts.yjs.AbstractType._searchMarker(JSArray<ArraySearchMarker>): void
+teavmfans.ts.yjs.AbstractType._start(): Item
+teavmfans.ts.yjs.AbstractType._start(Item): void
+teavmfans.ts.yjs.AbstractType._write(UpdateEncoderV1): void
+teavmfans.ts.yjs.AbstractType._write(UpdateEncoderV2): void
+teavmfans.ts.yjs.AbstractType.clone(): AbstractType<TEventType>
+teavmfans.ts.yjs.AbstractType.doc(): Doc
+teavmfans.ts.yjs.AbstractType.doc(Doc): void
+teavmfans.ts.yjs.AbstractType.observe(AbstractTypeObserveF<TEventType>): void
+teavmfans.ts.yjs.AbstractType.observeDeep(AbstractTypeObserveDeepF): void
+teavmfans.ts.yjs.AbstractType.parent(): AbstractType<JSObject>
+teavmfans.ts.yjs.AbstractType.toJSON(): JSObject
+teavmfans.ts.yjs.AbstractType.unobserve(AbstractTypeObserveF<TEventType>): void
+teavmfans.ts.yjs.AbstractType.unobserveDeep(AbstractTypeObserveDeepF): void
+teavmfans.ts.yjs.AbstractTypeObserveDeepF functor
+teavmfans.ts.yjs.AbstractTypeObserveDeepF.call(JSArray<YEvent<JSObject>>, Transaction): void
+teavmfans.ts.yjs.AbstractTypeObserveDeepF.js(AbstractTypeObserveDeepF): JSFunction static
+teavmfans.ts.yjs.AbstractTypeObserveF functor
+teavmfans.ts.yjs.AbstractTypeObserveF.call(TEventType, Transaction): void
+teavmfans.ts.yjs.AbstractTypeObserveF.js(AbstractTypeObserveF<TEventType>): JSFunction static
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array union
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.Num(double)
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.OfAbstractType(AbstractType<JSObject>)
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.OfArray(JSArray<JSObject>)
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.OfRecord(JSRecord<JSObject>)
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.OfUint8Array(Uint8Array)
+teavmfans.ts.yjs.AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array.Str(String)
+teavmfans.ts.yjs.AbstractTypeOrDoc union
+teavmfans.ts.yjs.AbstractTypeOrDoc.OfAbstractType(AbstractType<JSObject>)
+teavmfans.ts.yjs.AbstractTypeOrDoc.OfDoc(Doc)
+teavmfans.ts.yjs.AbstractTypeOrID union
+teavmfans.ts.yjs.AbstractTypeOrID.OfAbstractType(AbstractType<JSObject>)
+teavmfans.ts.yjs.AbstractTypeOrID.OfID(ID)
+teavmfans.ts.yjs.ArrayOrString union
+teavmfans.ts.yjs.ArrayOrString.OfArray(JSArray<JSObject>)
+teavmfans.ts.yjs.ArrayOrString.Str(String)
+teavmfans.ts.yjs.ArraySearchMarker class
+teavmfans.ts.yjs.ArraySearchMarker.index(): int
+teavmfans.ts.yjs.ArraySearchMarker.index(int): void
+teavmfans.ts.yjs.ArraySearchMarker.p(): Item
+teavmfans.ts.yjs.ArraySearchMarker.p(Item): void
+teavmfans.ts.yjs.ArraySearchMarker.timestamp(): int
+teavmfans.ts.yjs.ArraySearchMarker.timestamp(int): void
+teavmfans.ts.yjs.ContentAny class
+teavmfans.ts.yjs.ContentAny(JSArray<?>)
+teavmfans.ts.yjs.ContentAny.arr(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentAny.arr(JSArray<?>): void
+teavmfans.ts.yjs.ContentAny.copy(): ContentAny
+teavmfans.ts.yjs.ContentAny.delete(Transaction): void
+teavmfans.ts.yjs.ContentAny.gc(StructStore): void
+teavmfans.ts.yjs.ContentAny.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentAny.getLength(): int
+teavmfans.ts.yjs.ContentAny.getRef(): int
+teavmfans.ts.yjs.ContentAny.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentAny.isCountable(): boolean
+teavmfans.ts.yjs.ContentAny.mergeWith(ContentAny): boolean
+teavmfans.ts.yjs.ContentAny.splice(int): ContentAny
+teavmfans.ts.yjs.ContentAny.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentAny.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentBinary class
+teavmfans.ts.yjs.ContentBinary(Uint8Array)
+teavmfans.ts.yjs.ContentBinary.content(): Uint8Array
+teavmfans.ts.yjs.ContentBinary.content(Uint8Array): void
+teavmfans.ts.yjs.ContentBinary.copy(): ContentBinary
+teavmfans.ts.yjs.ContentBinary.delete(Transaction): void
+teavmfans.ts.yjs.ContentBinary.gc(StructStore): void
+teavmfans.ts.yjs.ContentBinary.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentBinary.getLength(): int
+teavmfans.ts.yjs.ContentBinary.getRef(): int
+teavmfans.ts.yjs.ContentBinary.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentBinary.isCountable(): boolean
+teavmfans.ts.yjs.ContentBinary.mergeWith(ContentBinary): boolean
+teavmfans.ts.yjs.ContentBinary.splice(int): ContentBinary
+teavmfans.ts.yjs.ContentBinary.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentBinary.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentDeleted class
+teavmfans.ts.yjs.ContentDeleted(int)
+teavmfans.ts.yjs.ContentDeleted.copy(): ContentDeleted
+teavmfans.ts.yjs.ContentDeleted.delete(Transaction): void
+teavmfans.ts.yjs.ContentDeleted.gc(StructStore): void
+teavmfans.ts.yjs.ContentDeleted.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentDeleted.getLength(): int
+teavmfans.ts.yjs.ContentDeleted.getRef(): int
+teavmfans.ts.yjs.ContentDeleted.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentDeleted.isCountable(): boolean
+teavmfans.ts.yjs.ContentDeleted.len(): int
+teavmfans.ts.yjs.ContentDeleted.len(int): void
+teavmfans.ts.yjs.ContentDeleted.mergeWith(ContentDeleted): boolean
+teavmfans.ts.yjs.ContentDeleted.splice(int): ContentDeleted
+teavmfans.ts.yjs.ContentDeleted.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentDeleted.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentDoc class
+teavmfans.ts.yjs.ContentDoc(Doc)
+teavmfans.ts.yjs.ContentDoc.copy(): ContentDoc
+teavmfans.ts.yjs.ContentDoc.delete(Transaction): void
+teavmfans.ts.yjs.ContentDoc.doc(): Doc
+teavmfans.ts.yjs.ContentDoc.doc(Doc): void
+teavmfans.ts.yjs.ContentDoc.gc(StructStore): void
+teavmfans.ts.yjs.ContentDoc.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentDoc.getLength(): int
+teavmfans.ts.yjs.ContentDoc.getRef(): int
+teavmfans.ts.yjs.ContentDoc.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentDoc.isCountable(): boolean
+teavmfans.ts.yjs.ContentDoc.mergeWith(ContentDoc): boolean
+teavmfans.ts.yjs.ContentDoc.opts(): JSObject
+teavmfans.ts.yjs.ContentDoc.opts(JSObject): void
+teavmfans.ts.yjs.ContentDoc.splice(int): ContentDoc
+teavmfans.ts.yjs.ContentDoc.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentDoc.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentEmbed class
+teavmfans.ts.yjs.ContentEmbed(JSObject)
+teavmfans.ts.yjs.ContentEmbed.copy(): ContentEmbed
+teavmfans.ts.yjs.ContentEmbed.delete(Transaction): void
+teavmfans.ts.yjs.ContentEmbed.embed(): JSObject
+teavmfans.ts.yjs.ContentEmbed.embed(JSObject): void
+teavmfans.ts.yjs.ContentEmbed.gc(StructStore): void
+teavmfans.ts.yjs.ContentEmbed.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentEmbed.getLength(): int
+teavmfans.ts.yjs.ContentEmbed.getRef(): int
+teavmfans.ts.yjs.ContentEmbed.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentEmbed.isCountable(): boolean
+teavmfans.ts.yjs.ContentEmbed.mergeWith(ContentEmbed): boolean
+teavmfans.ts.yjs.ContentEmbed.splice(int): ContentEmbed
+teavmfans.ts.yjs.ContentEmbed.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentEmbed.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentFormat class
+teavmfans.ts.yjs.ContentFormat(String, JSObject)
+teavmfans.ts.yjs.ContentFormat.copy(): ContentFormat
+teavmfans.ts.yjs.ContentFormat.delete(Transaction): void
+teavmfans.ts.yjs.ContentFormat.gc(StructStore): void
+teavmfans.ts.yjs.ContentFormat.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentFormat.getLength(): int
+teavmfans.ts.yjs.ContentFormat.getRef(): int
+teavmfans.ts.yjs.ContentFormat.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentFormat.isCountable(): boolean
+teavmfans.ts.yjs.ContentFormat.key(): String
+teavmfans.ts.yjs.ContentFormat.key(String): void
+teavmfans.ts.yjs.ContentFormat.mergeWith(ContentFormat): boolean
+teavmfans.ts.yjs.ContentFormat.splice(int): ContentFormat
+teavmfans.ts.yjs.ContentFormat.value(): JSObject
+teavmfans.ts.yjs.ContentFormat.value(JSObject): void
+teavmfans.ts.yjs.ContentFormat.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentFormat.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentJSON class
+teavmfans.ts.yjs.ContentJSON(JSArray<?>)
+teavmfans.ts.yjs.ContentJSON.arr(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentJSON.arr(JSArray<?>): void
+teavmfans.ts.yjs.ContentJSON.copy(): ContentJSON
+teavmfans.ts.yjs.ContentJSON.delete(Transaction): void
+teavmfans.ts.yjs.ContentJSON.gc(StructStore): void
+teavmfans.ts.yjs.ContentJSON.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentJSON.getLength(): int
+teavmfans.ts.yjs.ContentJSON.getRef(): int
+teavmfans.ts.yjs.ContentJSON.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentJSON.isCountable(): boolean
+teavmfans.ts.yjs.ContentJSON.mergeWith(ContentJSON): boolean
+teavmfans.ts.yjs.ContentJSON.splice(int): ContentJSON
+teavmfans.ts.yjs.ContentJSON.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentJSON.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentString class
+teavmfans.ts.yjs.ContentString(String)
+teavmfans.ts.yjs.ContentString.copy(): ContentString
+teavmfans.ts.yjs.ContentString.delete(Transaction): void
+teavmfans.ts.yjs.ContentString.gc(StructStore): void
+teavmfans.ts.yjs.ContentString.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentString.getLength(): int
+teavmfans.ts.yjs.ContentString.getRef(): int
+teavmfans.ts.yjs.ContentString.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentString.isCountable(): boolean
+teavmfans.ts.yjs.ContentString.mergeWith(ContentString): boolean
+teavmfans.ts.yjs.ContentString.splice(int): ContentString
+teavmfans.ts.yjs.ContentString.str(): String
+teavmfans.ts.yjs.ContentString.str(String): void
+teavmfans.ts.yjs.ContentString.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentString.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.ContentType class
+teavmfans.ts.yjs.ContentType(AbstractType<?>)
+teavmfans.ts.yjs.ContentType.copy(): ContentType
+teavmfans.ts.yjs.ContentType.delete(Transaction): void
+teavmfans.ts.yjs.ContentType.gc(StructStore): void
+teavmfans.ts.yjs.ContentType.getContent(): JSArray<JSObject>
+teavmfans.ts.yjs.ContentType.getLength(): int
+teavmfans.ts.yjs.ContentType.getRef(): int
+teavmfans.ts.yjs.ContentType.integrate(Transaction, Item): void
+teavmfans.ts.yjs.ContentType.isCountable(): boolean
+teavmfans.ts.yjs.ContentType.mergeWith(ContentType): boolean
+teavmfans.ts.yjs.ContentType.splice(int): ContentType
+teavmfans.ts.yjs.ContentType.type(): AbstractType<JSObject>
+teavmfans.ts.yjs.ContentType.type(AbstractType<?>): void
+teavmfans.ts.yjs.ContentType.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.ContentType.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.DSDecoderV1 class
+teavmfans.ts.yjs.DSDecoderV1.readDsClock(): int
+teavmfans.ts.yjs.DSDecoderV1.readDsLen(): int
+teavmfans.ts.yjs.DSDecoderV1.resetDsCurVal(): void
+teavmfans.ts.yjs.DSDecoderV1.restDecoder(): JSObject
+teavmfans.ts.yjs.DSDecoderV1.restDecoder(JSObject): void
+teavmfans.ts.yjs.DSDecoderV2 class
+teavmfans.ts.yjs.DSDecoderV2.readDsClock(): int
+teavmfans.ts.yjs.DSDecoderV2.readDsLen(): int
+teavmfans.ts.yjs.DSDecoderV2.resetDsCurVal(): void
+teavmfans.ts.yjs.DSDecoderV2.restDecoder(): JSObject
+teavmfans.ts.yjs.DSDecoderV2.restDecoder(JSObject): void
+teavmfans.ts.yjs.DSEncoderV1 class
+teavmfans.ts.yjs.DSEncoderV1.resetDsCurVal(): void
+teavmfans.ts.yjs.DSEncoderV1.restEncoder(): JSObject
+teavmfans.ts.yjs.DSEncoderV1.restEncoder(JSObject): void
+teavmfans.ts.yjs.DSEncoderV1.toUint8Array(): Uint8Array
+teavmfans.ts.yjs.DSEncoderV1.writeDsClock(int): void
+teavmfans.ts.yjs.DSEncoderV1.writeDsLen(int): void
+teavmfans.ts.yjs.DSEncoderV2 class
+teavmfans.ts.yjs.DSEncoderV2.dsCurrVal(): int
+teavmfans.ts.yjs.DSEncoderV2.dsCurrVal(int): void
+teavmfans.ts.yjs.DSEncoderV2.resetDsCurVal(): void
+teavmfans.ts.yjs.DSEncoderV2.restEncoder(): JSObject
+teavmfans.ts.yjs.DSEncoderV2.restEncoder(JSObject): void
+teavmfans.ts.yjs.DSEncoderV2.toUint8Array(): Uint8Array
+teavmfans.ts.yjs.DSEncoderV2.writeDsClock(int): void
+teavmfans.ts.yjs.DSEncoderV2.writeDsLen(int): void
+teavmfans.ts.yjs.DeleteItem class
+teavmfans.ts.yjs.DeleteItem.clock(): int
+teavmfans.ts.yjs.DeleteItem.clock(int): void
+teavmfans.ts.yjs.DeleteItem.len(): int
+teavmfans.ts.yjs.DeleteItem.len(int): void
+teavmfans.ts.yjs.DeleteSet class
+teavmfans.ts.yjs.DeleteSet.clients(): JSMap<JSNumber, JSArray<DeleteItem>>
+teavmfans.ts.yjs.DeleteSet.clients(JSMap<JSNumber, JSArray<DeleteItem>>): void
+teavmfans.ts.yjs.Doc class : ObservableV2<DocEvents>
+teavmfans.ts.yjs.Doc()
+teavmfans.ts.yjs.Doc(DocOpts)
+teavmfans.ts.yjs.Doc._item(): Item
+teavmfans.ts.yjs.Doc._item(Item): void
+teavmfans.ts.yjs.Doc._transaction(): Transaction
+teavmfans.ts.yjs.Doc._transaction(Transaction): void
+teavmfans.ts.yjs.Doc._transactionCleanups(): JSArray<Transaction>
+teavmfans.ts.yjs.Doc._transactionCleanups(JSArray<Transaction>): void
+teavmfans.ts.yjs.Doc.autoLoad(): boolean
+teavmfans.ts.yjs.Doc.autoLoad(boolean): void
+teavmfans.ts.yjs.Doc.clientID(): double
+teavmfans.ts.yjs.Doc.clientID(double): void
+teavmfans.ts.yjs.Doc.collectionid(): String
+teavmfans.ts.yjs.Doc.collectionid(String): void
+teavmfans.ts.yjs.Doc.gc(): boolean
+teavmfans.ts.yjs.Doc.gc(boolean): void
+teavmfans.ts.yjs.Doc.gcFilter(Item): boolean
+teavmfans.ts.yjs.Doc.get(String): JSObject
+teavmfans.ts.yjs.Doc.get(String, TType): JSObject
+teavmfans.ts.yjs.Doc.getArray(): YArray<TT1>
+teavmfans.ts.yjs.Doc.getArray(String): YArray<TT1>
+teavmfans.ts.yjs.Doc.getMap(): YMap<TT2>
+teavmfans.ts.yjs.Doc.getMap(String): YMap<TT2>
+teavmfans.ts.yjs.Doc.getSubdocGuids(): JSSet<JSString>
+teavmfans.ts.yjs.Doc.getSubdocs(): JSSet<Doc>
+teavmfans.ts.yjs.Doc.getText(): YText
+teavmfans.ts.yjs.Doc.getText(String): YText
+teavmfans.ts.yjs.Doc.getXmlElement(): YXmlElement
+teavmfans.ts.yjs.Doc.getXmlElement(String): YXmlElement
+teavmfans.ts.yjs.Doc.getXmlFragment(): YXmlFragment
+teavmfans.ts.yjs.Doc.getXmlFragment(String): YXmlFragment
+teavmfans.ts.yjs.Doc.guid(): String
+teavmfans.ts.yjs.Doc.guid(String): void
+teavmfans.ts.yjs.Doc.isDestroyed(): boolean
+teavmfans.ts.yjs.Doc.isDestroyed(boolean): void
+teavmfans.ts.yjs.Doc.isLoaded(): boolean
+teavmfans.ts.yjs.Doc.isLoaded(boolean): void
+teavmfans.ts.yjs.Doc.isSynced(): boolean
+teavmfans.ts.yjs.Doc.isSynced(boolean): void
+teavmfans.ts.yjs.Doc.load(): void
+teavmfans.ts.yjs.Doc.meta(): JSObject
+teavmfans.ts.yjs.Doc.meta(JSObject): void
+teavmfans.ts.yjs.Doc.offAfterAllTransactions(DocEventsAfterAllTransactions): void
+teavmfans.ts.yjs.Doc.offAfterTransaction(DocEventsAfterTransaction): void
+teavmfans.ts.yjs.Doc.offAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void
+teavmfans.ts.yjs.Doc.offBeforeAllTransactions(DocEventsBeforeAllTransactions): void
+teavmfans.ts.yjs.Doc.offBeforeObserverCalls(DocEventsBeforeObserverCalls): void
+teavmfans.ts.yjs.Doc.offBeforeTransaction(DocEventsBeforeTransaction): void
+teavmfans.ts.yjs.Doc.offDestroy(DocEventsDestroy): void
+teavmfans.ts.yjs.Doc.offLoad(DocEventsLoad): void
+teavmfans.ts.yjs.Doc.offSubdocs(DocEventsSubdocs): void
+teavmfans.ts.yjs.Doc.offSync(DocEventsSync): void
+teavmfans.ts.yjs.Doc.offUpdate(DocEventsUpdate): void
+teavmfans.ts.yjs.Doc.offUpdateV2(DocEventsUpdateV2): void
+teavmfans.ts.yjs.Doc.onAfterAllTransactions(DocEventsAfterAllTransactions): void
+teavmfans.ts.yjs.Doc.onAfterTransaction(DocEventsAfterTransaction): void
+teavmfans.ts.yjs.Doc.onAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void
+teavmfans.ts.yjs.Doc.onBeforeAllTransactions(DocEventsBeforeAllTransactions): void
+teavmfans.ts.yjs.Doc.onBeforeObserverCalls(DocEventsBeforeObserverCalls): void
+teavmfans.ts.yjs.Doc.onBeforeTransaction(DocEventsBeforeTransaction): void
+teavmfans.ts.yjs.Doc.onDestroy(DocEventsDestroy): void
+teavmfans.ts.yjs.Doc.onLoad(DocEventsLoad): void
+teavmfans.ts.yjs.Doc.onSubdocs(DocEventsSubdocs): void
+teavmfans.ts.yjs.Doc.onSync(DocEventsSync): void
+teavmfans.ts.yjs.Doc.onUpdate(DocEventsUpdate): void
+teavmfans.ts.yjs.Doc.onUpdateV2(DocEventsUpdateV2): void
+teavmfans.ts.yjs.Doc.onceAfterAllTransactions(DocEventsAfterAllTransactions): void
+teavmfans.ts.yjs.Doc.onceAfterTransaction(DocEventsAfterTransaction): void
+teavmfans.ts.yjs.Doc.onceAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void
+teavmfans.ts.yjs.Doc.onceBeforeAllTransactions(DocEventsBeforeAllTransactions): void
+teavmfans.ts.yjs.Doc.onceBeforeObserverCalls(DocEventsBeforeObserverCalls): void
+teavmfans.ts.yjs.Doc.onceBeforeTransaction(DocEventsBeforeTransaction): void
+teavmfans.ts.yjs.Doc.onceDestroy(DocEventsDestroy): void
+teavmfans.ts.yjs.Doc.onceLoad(DocEventsLoad): void
+teavmfans.ts.yjs.Doc.onceSubdocs(DocEventsSubdocs): void
+teavmfans.ts.yjs.Doc.onceSync(DocEventsSync): void
+teavmfans.ts.yjs.Doc.onceUpdate(DocEventsUpdate): void
+teavmfans.ts.yjs.Doc.onceUpdateV2(DocEventsUpdateV2): void
+teavmfans.ts.yjs.Doc.share(): JSMap<JSString, AbstractType<YEvent<JSObject>>>
+teavmfans.ts.yjs.Doc.share(JSMap<JSString, ? extends AbstractType<? extends YEvent<?>>>): void
+teavmfans.ts.yjs.Doc.shouldLoad(): boolean
+teavmfans.ts.yjs.Doc.shouldLoad(boolean): void
+teavmfans.ts.yjs.Doc.store(): StructStore
+teavmfans.ts.yjs.Doc.store(StructStore): void
+teavmfans.ts.yjs.Doc.subdocs(): JSSet<Doc>
+teavmfans.ts.yjs.Doc.subdocs(JSSet<Doc>): void
+teavmfans.ts.yjs.Doc.toJSON(): JSRecord<JSObject>
+teavmfans.ts.yjs.Doc.transact(DocTransactF<T>): T
+teavmfans.ts.yjs.Doc.transact(DocTransactF<T>, JSObject): T
+teavmfans.ts.yjs.Doc.whenLoaded(): JSPromise<JSObject>
+teavmfans.ts.yjs.Doc.whenLoaded(JSPromise<?>): void
+teavmfans.ts.yjs.Doc.whenSynced(): JSPromise<JSObject>
+teavmfans.ts.yjs.Doc.whenSynced(JSPromise<?>): void
+teavmfans.ts.yjs.DocEvents interface
+teavmfans.ts.yjs.DocEvents.afterAllTransactions(Doc, JSArray<Transaction>): void
+teavmfans.ts.yjs.DocEvents.afterAllTransactions(DocEventsAfterAllTransactions): DocEvents
+teavmfans.ts.yjs.DocEvents.afterTransaction(DocEventsAfterTransaction): DocEvents
+teavmfans.ts.yjs.DocEvents.afterTransaction(Transaction, Doc): void
+teavmfans.ts.yjs.DocEvents.afterTransactionCleanup(DocEventsAfterTransactionCleanup): DocEvents
+teavmfans.ts.yjs.DocEvents.afterTransactionCleanup(Transaction, Doc): void
+teavmfans.ts.yjs.DocEvents.beforeAllTransactions(Doc): void
+teavmfans.ts.yjs.DocEvents.beforeAllTransactions(DocEventsBeforeAllTransactions): DocEvents
+teavmfans.ts.yjs.DocEvents.beforeObserverCalls(DocEventsBeforeObserverCalls): DocEvents
+teavmfans.ts.yjs.DocEvents.beforeObserverCalls(Transaction, Doc): void
+teavmfans.ts.yjs.DocEvents.beforeTransaction(DocEventsBeforeTransaction): DocEvents
+teavmfans.ts.yjs.DocEvents.beforeTransaction(Transaction, Doc): void
+teavmfans.ts.yjs.DocEvents.destroy(Doc): void
+teavmfans.ts.yjs.DocEvents.destroy(DocEventsDestroy): DocEvents
+teavmfans.ts.yjs.DocEvents.load(Doc): void
+teavmfans.ts.yjs.DocEvents.load(DocEventsLoad): DocEvents
+teavmfans.ts.yjs.DocEvents.subdocs(DocEventsSubdocs): DocEvents
+teavmfans.ts.yjs.DocEvents.subdocs(DocEventsSubdocsArg0, Doc, Transaction): void
+teavmfans.ts.yjs.DocEvents.sync(DocEventsSync): DocEvents
+teavmfans.ts.yjs.DocEvents.sync(boolean, Doc): void
+teavmfans.ts.yjs.DocEvents.update(DocEventsUpdate): DocEvents
+teavmfans.ts.yjs.DocEvents.update(Uint8Array, JSObject, Doc, Transaction): void
+teavmfans.ts.yjs.DocEvents.updateV2(DocEventsUpdateV2): DocEvents
+teavmfans.ts.yjs.DocEvents.updateV2(Uint8Array, JSObject, Doc, Transaction): void
+teavmfans.ts.yjs.DocEventsAfterAllTransactions functor
+teavmfans.ts.yjs.DocEventsAfterAllTransactions.call(Doc, JSArray<Transaction>): void
+teavmfans.ts.yjs.DocEventsAfterAllTransactions.js(DocEventsAfterAllTransactions): JSFunction static
+teavmfans.ts.yjs.DocEventsAfterTransaction functor
+teavmfans.ts.yjs.DocEventsAfterTransaction.call(Transaction, Doc): void
+teavmfans.ts.yjs.DocEventsAfterTransaction.js(DocEventsAfterTransaction): JSFunction static
+teavmfans.ts.yjs.DocEventsAfterTransactionCleanup functor
+teavmfans.ts.yjs.DocEventsAfterTransactionCleanup.call(Transaction, Doc): void
+teavmfans.ts.yjs.DocEventsAfterTransactionCleanup.js(DocEventsAfterTransactionCleanup): JSFunction static
+teavmfans.ts.yjs.DocEventsBeforeAllTransactions functor
+teavmfans.ts.yjs.DocEventsBeforeAllTransactions.call(Doc): void
+teavmfans.ts.yjs.DocEventsBeforeAllTransactions.js(DocEventsBeforeAllTransactions): JSFunction static
+teavmfans.ts.yjs.DocEventsBeforeObserverCalls functor
+teavmfans.ts.yjs.DocEventsBeforeObserverCalls.call(Transaction, Doc): void
+teavmfans.ts.yjs.DocEventsBeforeObserverCalls.js(DocEventsBeforeObserverCalls): JSFunction static
+teavmfans.ts.yjs.DocEventsBeforeTransaction functor
+teavmfans.ts.yjs.DocEventsBeforeTransaction.call(Transaction, Doc): void
+teavmfans.ts.yjs.DocEventsBeforeTransaction.js(DocEventsBeforeTransaction): JSFunction static
+teavmfans.ts.yjs.DocEventsDestroy functor
+teavmfans.ts.yjs.DocEventsDestroy.call(Doc): void
+teavmfans.ts.yjs.DocEventsDestroy.js(DocEventsDestroy): JSFunction static
+teavmfans.ts.yjs.DocEventsLoad functor
+teavmfans.ts.yjs.DocEventsLoad.call(Doc): void
+teavmfans.ts.yjs.DocEventsLoad.js(DocEventsLoad): JSFunction static
+teavmfans.ts.yjs.DocEventsSubdocs functor
+teavmfans.ts.yjs.DocEventsSubdocs.call(DocEventsSubdocsArg0, Doc, Transaction): void
+teavmfans.ts.yjs.DocEventsSubdocs.js(DocEventsSubdocs): JSFunction static
+teavmfans.ts.yjs.DocEventsSubdocsArg0 interface
+teavmfans.ts.yjs.DocEventsSubdocsArg0.added(): JSSet<Doc>
+teavmfans.ts.yjs.DocEventsSubdocsArg0.added(JSSet<Doc>): DocEventsSubdocsArg0
+teavmfans.ts.yjs.DocEventsSubdocsArg0.loaded(): JSSet<Doc>
+teavmfans.ts.yjs.DocEventsSubdocsArg0.loaded(JSSet<Doc>): DocEventsSubdocsArg0
+teavmfans.ts.yjs.DocEventsSubdocsArg0.removed(): JSSet<Doc>
+teavmfans.ts.yjs.DocEventsSubdocsArg0.removed(JSSet<Doc>): DocEventsSubdocsArg0
+teavmfans.ts.yjs.DocEventsSync functor
+teavmfans.ts.yjs.DocEventsSync.call(boolean, Doc): void
+teavmfans.ts.yjs.DocEventsSync.js(DocEventsSync): JSFunction static
+teavmfans.ts.yjs.DocEventsUpdate functor
+teavmfans.ts.yjs.DocEventsUpdate.call(Uint8Array, JSObject, Doc, Transaction): void
+teavmfans.ts.yjs.DocEventsUpdate.js(DocEventsUpdate): JSFunction static
+teavmfans.ts.yjs.DocEventsUpdateV2 functor
+teavmfans.ts.yjs.DocEventsUpdateV2.call(Uint8Array, JSObject, Doc, Transaction): void
+teavmfans.ts.yjs.DocEventsUpdateV2.js(DocEventsUpdateV2): JSFunction static
+teavmfans.ts.yjs.DocOpts interface
+teavmfans.ts.yjs.DocOpts.autoLoad(): Boolean
+teavmfans.ts.yjs.DocOpts.autoLoad(boolean): DocOpts
+teavmfans.ts.yjs.DocOpts.collectionid(): String
+teavmfans.ts.yjs.DocOpts.collectionid(String): DocOpts
+teavmfans.ts.yjs.DocOpts.gc(): Boolean
+teavmfans.ts.yjs.DocOpts.gc(boolean): DocOpts
+teavmfans.ts.yjs.DocOpts.gcFilter(): DocOptsGcFilter
+teavmfans.ts.yjs.DocOpts.gcFilter(DocOptsGcFilter): DocOpts
+teavmfans.ts.yjs.DocOpts.guid(): String
+teavmfans.ts.yjs.DocOpts.guid(String): DocOpts
+teavmfans.ts.yjs.DocOpts.meta(): JSObject
+teavmfans.ts.yjs.DocOpts.meta(JSObject): DocOpts
+teavmfans.ts.yjs.DocOpts.shouldLoad(): Boolean
+teavmfans.ts.yjs.DocOpts.shouldLoad(boolean): DocOpts
+teavmfans.ts.yjs.DocOptsGcFilter functor
+teavmfans.ts.yjs.DocOptsGcFilter.call(Item): boolean
+teavmfans.ts.yjs.DocOptsGcFilter.js(DocOptsGcFilter): JSFunction static
+teavmfans.ts.yjs.DocTransactF functor
+teavmfans.ts.yjs.DocTransactF.call(Transaction): T
+teavmfans.ts.yjs.DocTransactF.js(DocTransactF<T>): JSFunction static
+teavmfans.ts.yjs.EventHandler class
+teavmfans.ts.yjs.EventHandler.l(): JSArray<JSFunction>
+teavmfans.ts.yjs.EventHandler.l(JSArray<JSFunction>): void
+teavmfans.ts.yjs.EventHandlerL functor
+teavmfans.ts.yjs.EventHandlerL.call(TARG0, TARG1): void
+teavmfans.ts.yjs.EventHandlerL.js(EventHandlerL<TARG0, TARG1>): JSFunction static
+teavmfans.ts.yjs.Functions statics
+teavmfans.ts.yjs.Functions.of(AbstractTypeObserveDeepF): JSFunction static
+teavmfans.ts.yjs.Functions.of(AbstractTypeObserveF<?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsAfterAllTransactions): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsAfterTransaction): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsAfterTransactionCleanup): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsBeforeAllTransactions): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsBeforeObserverCalls): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsBeforeTransaction): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsDestroy): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsLoad): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsSubdocs): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsSync): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsUpdate): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocEventsUpdateV2): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocOptsGcFilter): JSFunction static
+teavmfans.ts.yjs.Functions.of(DocTransactF<?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(EventHandlerL<?, ?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(PermanentUserDataSetUserMappingOptions4Filter): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerEVENTSStackCleared): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerEVENTSStackItemAdded): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerEVENTSStackItemPopped): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerEVENTSStackItemUpdated): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerOptionsCaptureTransaction): JSFunction static
+teavmfans.ts.yjs.Functions.of(UndoManagerOptionsDeleteFilter): JSFunction static
+teavmfans.ts.yjs.Functions.of(YArrayForEachF<?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(YArrayMapF<?, ?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(YMapForEachF<?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(YTextPending): JSFunction static
+teavmfans.ts.yjs.Functions.of(YTextToDeltaComputeYChange): JSFunction static
+teavmfans.ts.yjs.Functions.of(YXmlFragmentCreateTreeWalkerFilter): JSFunction static
+teavmfans.ts.yjs.Functions.of(YXmlFragmentForEachF): JSFunction static
+teavmfans.ts.yjs.Functions.of(YjsIterateDeletedStructsF): JSFunction static
+teavmfans.ts.yjs.Functions.of(YjsTransactF<?>): JSFunction static
+teavmfans.ts.yjs.Functions.of(YjsTryGcGcFilter): JSFunction static
+teavmfans.ts.yjs.GC class : AbstractStruct
+teavmfans.ts.yjs.GC()
+teavmfans.ts.yjs.GC(ID, int)
+teavmfans.ts.yjs.GC.delete(): void
+teavmfans.ts.yjs.GC.getMissing(Transaction, StructStore): Double
+teavmfans.ts.yjs.GC.mergeWith(GC): boolean
+teavmfans.ts.yjs.GC.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.GC.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.GCOrItem union
+teavmfans.ts.yjs.GCOrItem.OfGC(GC)
+teavmfans.ts.yjs.GCOrItem.OfItem(Item)
+teavmfans.ts.yjs.GCOrItemOrSkip union
+teavmfans.ts.yjs.GCOrItemOrSkip.OfGC(GC)
+teavmfans.ts.yjs.GCOrItemOrSkip.OfItem(Item)
+teavmfans.ts.yjs.GCOrItemOrSkip.OfSkip(Skip)
+teavmfans.ts.yjs.ID class
+teavmfans.ts.yjs.ID(double, double)
+teavmfans.ts.yjs.ID.client(): double
+teavmfans.ts.yjs.ID.client(double): void
+teavmfans.ts.yjs.ID.clock(): int
+teavmfans.ts.yjs.ID.clock(int): void
+teavmfans.ts.yjs.Item class : AbstractStruct
+teavmfans.ts.yjs.Item(ID, Item, ID, Item, ID, AbstractType<?>, String, AbstractContent)
+teavmfans.ts.yjs.Item(ID, Item, ID, Item, ID, ID, String, AbstractContent)
+teavmfans.ts.yjs.Item.content(): AbstractContent
+teavmfans.ts.yjs.Item.content(AbstractContent): void
+teavmfans.ts.yjs.Item.countable(): boolean
+teavmfans.ts.yjs.Item.delete(Transaction): void
+teavmfans.ts.yjs.Item.deleted(boolean): void
+teavmfans.ts.yjs.Item.gc(StructStore, boolean): void
+teavmfans.ts.yjs.Item.getMissing(Transaction, StructStore): Double
+teavmfans.ts.yjs.Item.info(): int
+teavmfans.ts.yjs.Item.info(int): void
+teavmfans.ts.yjs.Item.keep(): boolean
+teavmfans.ts.yjs.Item.keep(boolean): void
+teavmfans.ts.yjs.Item.lastId(): ID
+teavmfans.ts.yjs.Item.left(): Item
+teavmfans.ts.yjs.Item.left(Item): void
+teavmfans.ts.yjs.Item.markDeleted(): void
+teavmfans.ts.yjs.Item.marker(): boolean
+teavmfans.ts.yjs.Item.marker(boolean): void
+teavmfans.ts.yjs.Item.mergeWith(Item): boolean
+teavmfans.ts.yjs.Item.next(): Item
+teavmfans.ts.yjs.Item.origin(): ID
+teavmfans.ts.yjs.Item.origin(ID): void
+teavmfans.ts.yjs.Item.parent(): AbstractTypeOrID
+teavmfans.ts.yjs.Item.parent(AbstractType<?>): void
+teavmfans.ts.yjs.Item.parent(ID): void
+teavmfans.ts.yjs.Item.parentSub(): String
+teavmfans.ts.yjs.Item.parentSub(String): void
+teavmfans.ts.yjs.Item.prev(): Item
+teavmfans.ts.yjs.Item.redone(): ID
+teavmfans.ts.yjs.Item.redone(ID): void
+teavmfans.ts.yjs.Item.right(): Item
+teavmfans.ts.yjs.Item.right(Item): void
+teavmfans.ts.yjs.Item.rightOrigin(): ID
+teavmfans.ts.yjs.Item.rightOrigin(ID): void
+teavmfans.ts.yjs.Item.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.Item.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.NumberOrString union
+teavmfans.ts.yjs.NumberOrString.Num(double)
+teavmfans.ts.yjs.NumberOrString.Str(String)
+teavmfans.ts.yjs.ObfuscatorOptions interface
+teavmfans.ts.yjs.ObfuscatorOptions.formatting(): Boolean
+teavmfans.ts.yjs.ObfuscatorOptions.formatting(boolean): ObfuscatorOptions
+teavmfans.ts.yjs.ObfuscatorOptions.subdocs(): Boolean
+teavmfans.ts.yjs.ObfuscatorOptions.subdocs(boolean): ObfuscatorOptions
+teavmfans.ts.yjs.ObfuscatorOptions.yxml(): Boolean
+teavmfans.ts.yjs.ObfuscatorOptions.yxml(boolean): ObfuscatorOptions
+teavmfans.ts.yjs.ObservableV2 class
+teavmfans.ts.yjs.ObservableV2._observers(): JSMap<JSString, JSSet<JSObject>>
+teavmfans.ts.yjs.ObservableV2._observers(JSMap<JSString, ? extends JSSet<?>>): void
+teavmfans.ts.yjs.ObservableV2.destroy(): void
+teavmfans.ts.yjs.ObservableV2.emit(String, JSArray<?>): void
+teavmfans.ts.yjs.ObservableV2.off(String, JSObject): void
+teavmfans.ts.yjs.ObservableV2.on(String, JSObject): JSObject
+teavmfans.ts.yjs.ObservableV2.once(String, JSObject): void
+teavmfans.ts.yjs.PermanentUserData class
+teavmfans.ts.yjs.PermanentUserData(Doc)
+teavmfans.ts.yjs.PermanentUserData(Doc, YMap<?>)
+teavmfans.ts.yjs.PermanentUserData.clients(): JSMap<JSNumber, JSString>
+teavmfans.ts.yjs.PermanentUserData.clients(JSMap<JSNumber, JSString>): void
+teavmfans.ts.yjs.PermanentUserData.doc(): Doc
+teavmfans.ts.yjs.PermanentUserData.doc(Doc): void
+teavmfans.ts.yjs.PermanentUserData.dss(): JSMap<JSString, DeleteSet>
+teavmfans.ts.yjs.PermanentUserData.dss(JSMap<JSString, DeleteSet>): void
+teavmfans.ts.yjs.PermanentUserData.getUserByClientId(double): JSObject
+teavmfans.ts.yjs.PermanentUserData.getUserByDeletedId(ID): String
+teavmfans.ts.yjs.PermanentUserData.setUserMapping(Doc, double, String): void
+teavmfans.ts.yjs.PermanentUserData.setUserMapping(Doc, double, String, PermanentUserDataSetUserMappingOptions4): void
+teavmfans.ts.yjs.PermanentUserData.yusers(): YMap<JSObject>
+teavmfans.ts.yjs.PermanentUserData.yusers(YMap<?>): void
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4 interface
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4.filter(): PermanentUserDataSetUserMappingOptions4Filter
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4.filter(PermanentUserDataSetUserMappingOptions4Filter): PermanentUserDataSetUserMappingOptions4
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4Filter functor
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4Filter.call(Transaction, DeleteSet): boolean
+teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4Filter.js(PermanentUserDataSetUserMappingOptions4Filter): JSFunction static
+teavmfans.ts.yjs.RelativePosition class
+teavmfans.ts.yjs.RelativePosition(ID, String, ID)
+teavmfans.ts.yjs.RelativePosition(ID, String, ID, int)
+teavmfans.ts.yjs.RelativePosition.assoc(): int
+teavmfans.ts.yjs.RelativePosition.assoc(int): void
+teavmfans.ts.yjs.RelativePosition.item(): ID
+teavmfans.ts.yjs.RelativePosition.item(ID): void
+teavmfans.ts.yjs.RelativePosition.tname(): String
+teavmfans.ts.yjs.RelativePosition.tname(String): void
+teavmfans.ts.yjs.RelativePosition.type(): ID
+teavmfans.ts.yjs.RelativePosition.type(ID): void
+teavmfans.ts.yjs.Skip class : AbstractStruct
+teavmfans.ts.yjs.Skip()
+teavmfans.ts.yjs.Skip(ID, int)
+teavmfans.ts.yjs.Skip.delete(): void
+teavmfans.ts.yjs.Skip.getMissing(Transaction, StructStore): Double
+teavmfans.ts.yjs.Skip.mergeWith(Skip): boolean
+teavmfans.ts.yjs.Skip.write(UpdateEncoderV1, int): void
+teavmfans.ts.yjs.Skip.write(UpdateEncoderV2, int): void
+teavmfans.ts.yjs.Snapshot class
+teavmfans.ts.yjs.Snapshot(DeleteSet, JSMap<JSNumber, JSNumber>)
+teavmfans.ts.yjs.Snapshot.ds(): DeleteSet
+teavmfans.ts.yjs.Snapshot.ds(DeleteSet): void
+teavmfans.ts.yjs.Snapshot.sv(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.Snapshot.sv(JSMap<JSNumber, JSNumber>): void
+teavmfans.ts.yjs.StackItem class
+teavmfans.ts.yjs.StackItem.deletions(): DeleteSet
+teavmfans.ts.yjs.StackItem.deletions(DeleteSet): void
+teavmfans.ts.yjs.StackItem.insertions(): DeleteSet
+teavmfans.ts.yjs.StackItem.insertions(DeleteSet): void
+teavmfans.ts.yjs.StackItem.meta(): JSMap<JSObject, JSObject>
+teavmfans.ts.yjs.StackItem.meta(JSMap<?, ?>): void
+teavmfans.ts.yjs.StackItemEvent interface
+teavmfans.ts.yjs.StackItemEvent.changedParentTypes(): JSMap<AbstractType<YEvent<JSObject>>, JSArray<YEvent<JSObject>>>
+teavmfans.ts.yjs.StackItemEvent.changedParentTypes(JSMap<? extends AbstractType<? extends YEvent<?>>, ? extends JSArray<? extends YEvent<?>>>): StackItemEvent
+teavmfans.ts.yjs.StackItemEvent.origin(): JSObject
+teavmfans.ts.yjs.StackItemEvent.origin(JSObject): StackItemEvent
+teavmfans.ts.yjs.StackItemEvent.stackItem(): StackItem
+teavmfans.ts.yjs.StackItemEvent.stackItem(StackItem): StackItemEvent
+teavmfans.ts.yjs.StackItemEvent.type(): String
+teavmfans.ts.yjs.StackItemEvent.type(String): StackItemEvent
+teavmfans.ts.yjs.StructStore class
+teavmfans.ts.yjs.StructStore.clients(): JSMap<JSNumber, JSArray<JSObject>>
+teavmfans.ts.yjs.StructStore.clients(JSMap<JSNumber, ? extends JSArray<?>>): void
+teavmfans.ts.yjs.StructStore.pendingDs(): Uint8Array
+teavmfans.ts.yjs.StructStore.pendingDs(Uint8Array): void
+teavmfans.ts.yjs.StructStore.pendingStructs(): StructStorePendingStructs
+teavmfans.ts.yjs.StructStore.pendingStructs(StructStorePendingStructs): void
+teavmfans.ts.yjs.StructStorePendingStructs interface
+teavmfans.ts.yjs.StructStorePendingStructs.missing(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.StructStorePendingStructs.missing(JSMap<JSNumber, JSNumber>): StructStorePendingStructs
+teavmfans.ts.yjs.StructStorePendingStructs.update(): Uint8Array
+teavmfans.ts.yjs.StructStorePendingStructs.update(Uint8Array): StructStorePendingStructs
+teavmfans.ts.yjs.Transaction class
+teavmfans.ts.yjs.Transaction(Doc, JSObject, boolean)
+teavmfans.ts.yjs.Transaction._mergeStructs(): JSArray<AbstractStruct>
+teavmfans.ts.yjs.Transaction._mergeStructs(JSArray<AbstractStruct>): void
+teavmfans.ts.yjs.Transaction._needFormattingCleanup(): boolean
+teavmfans.ts.yjs.Transaction._needFormattingCleanup(boolean): void
+teavmfans.ts.yjs.Transaction.afterState(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.Transaction.afterState(JSMap<JSNumber, JSNumber>): void
+teavmfans.ts.yjs.Transaction.beforeState(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.Transaction.beforeState(JSMap<JSNumber, JSNumber>): void
+teavmfans.ts.yjs.Transaction.changed(): JSMap<AbstractType<YEvent<JSObject>>, JSSet<JSString>>
+teavmfans.ts.yjs.Transaction.changed(JSMap<? extends AbstractType<? extends YEvent<?>>, JSSet<JSString>>): void
+teavmfans.ts.yjs.Transaction.changedParentTypes(): JSMap<AbstractType<YEvent<JSObject>>, JSArray<YEvent<JSObject>>>
+teavmfans.ts.yjs.Transaction.changedParentTypes(JSMap<? extends AbstractType<? extends YEvent<?>>, ? extends JSArray<? extends YEvent<?>>>): void
+teavmfans.ts.yjs.Transaction.deleteSet(): DeleteSet
+teavmfans.ts.yjs.Transaction.deleteSet(DeleteSet): void
+teavmfans.ts.yjs.Transaction.doc(): Doc
+teavmfans.ts.yjs.Transaction.doc(Doc): void
+teavmfans.ts.yjs.Transaction.local(): boolean
+teavmfans.ts.yjs.Transaction.local(boolean): void
+teavmfans.ts.yjs.Transaction.meta(): JSMap<JSObject, JSObject>
+teavmfans.ts.yjs.Transaction.meta(JSMap<?, ?>): void
+teavmfans.ts.yjs.Transaction.origin(): JSObject
+teavmfans.ts.yjs.Transaction.origin(JSObject): void
+teavmfans.ts.yjs.Transaction.subdocsAdded(): JSSet<Doc>
+teavmfans.ts.yjs.Transaction.subdocsAdded(JSSet<Doc>): void
+teavmfans.ts.yjs.Transaction.subdocsLoaded(): JSSet<Doc>
+teavmfans.ts.yjs.Transaction.subdocsLoaded(JSSet<Doc>): void
+teavmfans.ts.yjs.Transaction.subdocsRemoved(): JSSet<Doc>
+teavmfans.ts.yjs.Transaction.subdocsRemoved(JSSet<Doc>): void
+teavmfans.ts.yjs.UndoManager class : ObservableV2<UndoManagerEVENTS>
+teavmfans.ts.yjs.UndoManager(AbstractType<?>)
+teavmfans.ts.yjs.UndoManager(AbstractType<?>, UndoManagerOptions)
+teavmfans.ts.yjs.UndoManager(Doc)
+teavmfans.ts.yjs.UndoManager(Doc, UndoManagerOptions)
+teavmfans.ts.yjs.UndoManager(JSArray<? extends AbstractType<?>>)
+teavmfans.ts.yjs.UndoManager(JSArray<? extends AbstractType<?>>, UndoManagerOptions)
+teavmfans.ts.yjs.UndoManager.addToScope(AbstractType<?>): void
+teavmfans.ts.yjs.UndoManager.addToScope(Doc): void
+teavmfans.ts.yjs.UndoManager.addToScope(JSArray<?>): void
+teavmfans.ts.yjs.UndoManager.addTrackedOrigin(JSObject): void
+teavmfans.ts.yjs.UndoManager.afterTransactionHandler(Transaction): void
+teavmfans.ts.yjs.UndoManager.canRedo(): boolean
+teavmfans.ts.yjs.UndoManager.canUndo(): boolean
+teavmfans.ts.yjs.UndoManager.captureTimeout(): int
+teavmfans.ts.yjs.UndoManager.captureTimeout(int): void
+teavmfans.ts.yjs.UndoManager.captureTransaction(Transaction): boolean
+teavmfans.ts.yjs.UndoManager.clear(): void
+teavmfans.ts.yjs.UndoManager.clear(boolean): void
+teavmfans.ts.yjs.UndoManager.clear(boolean, boolean): void
+teavmfans.ts.yjs.UndoManager.currStackItem(): StackItem
+teavmfans.ts.yjs.UndoManager.currStackItem(StackItem): void
+teavmfans.ts.yjs.UndoManager.deleteFilter(Item): boolean
+teavmfans.ts.yjs.UndoManager.doc(): Doc
+teavmfans.ts.yjs.UndoManager.doc(Doc): void
+teavmfans.ts.yjs.UndoManager.ignoreRemoteMapChanges(): boolean
+teavmfans.ts.yjs.UndoManager.ignoreRemoteMapChanges(boolean): void
+teavmfans.ts.yjs.UndoManager.lastChange(): double
+teavmfans.ts.yjs.UndoManager.lastChange(double): void
+teavmfans.ts.yjs.UndoManager.offStackCleared(UndoManagerEVENTSStackCleared): void
+teavmfans.ts.yjs.UndoManager.offStackItemAdded(UndoManagerEVENTSStackItemAdded): void
+teavmfans.ts.yjs.UndoManager.offStackItemPopped(UndoManagerEVENTSStackItemPopped): void
+teavmfans.ts.yjs.UndoManager.offStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void
+teavmfans.ts.yjs.UndoManager.onStackCleared(UndoManagerEVENTSStackCleared): void
+teavmfans.ts.yjs.UndoManager.onStackItemAdded(UndoManagerEVENTSStackItemAdded): void
+teavmfans.ts.yjs.UndoManager.onStackItemPopped(UndoManagerEVENTSStackItemPopped): void
+teavmfans.ts.yjs.UndoManager.onStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void
+teavmfans.ts.yjs.UndoManager.onceStackCleared(UndoManagerEVENTSStackCleared): void
+teavmfans.ts.yjs.UndoManager.onceStackItemAdded(UndoManagerEVENTSStackItemAdded): void
+teavmfans.ts.yjs.UndoManager.onceStackItemPopped(UndoManagerEVENTSStackItemPopped): void
+teavmfans.ts.yjs.UndoManager.onceStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void
+teavmfans.ts.yjs.UndoManager.redo(): StackItem
+teavmfans.ts.yjs.UndoManager.redoStack(): JSArray<StackItem>
+teavmfans.ts.yjs.UndoManager.redoStack(JSArray<StackItem>): void
+teavmfans.ts.yjs.UndoManager.redoing(): boolean
+teavmfans.ts.yjs.UndoManager.redoing(boolean): void
+teavmfans.ts.yjs.UndoManager.removeTrackedOrigin(JSObject): void
+teavmfans.ts.yjs.UndoManager.scope(): JSArray<JSObject>
+teavmfans.ts.yjs.UndoManager.scope(JSArray<?>): void
+teavmfans.ts.yjs.UndoManager.stopCapturing(): void
+teavmfans.ts.yjs.UndoManager.trackedOrigins(): JSSet<JSObject>
+teavmfans.ts.yjs.UndoManager.trackedOrigins(JSSet<?>): void
+teavmfans.ts.yjs.UndoManager.undo(): StackItem
+teavmfans.ts.yjs.UndoManager.undoStack(): JSArray<StackItem>
+teavmfans.ts.yjs.UndoManager.undoStack(JSArray<StackItem>): void
+teavmfans.ts.yjs.UndoManager.undoing(): boolean
+teavmfans.ts.yjs.UndoManager.undoing(boolean): void
+teavmfans.ts.yjs.UndoManagerEVENTS interface
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_cleared(UndoManagerEVENTSStackCleared): UndoManagerEVENTS
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_cleared(UndoManagerEVENTSStackClearedArg0): void
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_added(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_added(UndoManagerEVENTSStackItemAdded): UndoManagerEVENTS
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_popped(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_popped(UndoManagerEVENTSStackItemPopped): UndoManagerEVENTS
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_updated(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTS.stack_item_updated(UndoManagerEVENTSStackItemUpdated): UndoManagerEVENTS
+teavmfans.ts.yjs.UndoManagerEVENTSStackCleared functor
+teavmfans.ts.yjs.UndoManagerEVENTSStackCleared.call(UndoManagerEVENTSStackClearedArg0): void
+teavmfans.ts.yjs.UndoManagerEVENTSStackCleared.js(UndoManagerEVENTSStackCleared): JSFunction static
+teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0 interface
+teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0.redoStackCleared(): boolean
+teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0.redoStackCleared(boolean): UndoManagerEVENTSStackClearedArg0
+teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0.undoStackCleared(): boolean
+teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0.undoStackCleared(boolean): UndoManagerEVENTSStackClearedArg0
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemAdded functor
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemAdded.call(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemAdded.js(UndoManagerEVENTSStackItemAdded): JSFunction static
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemPopped functor
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemPopped.call(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemPopped.js(UndoManagerEVENTSStackItemPopped): JSFunction static
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemUpdated functor
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemUpdated.call(StackItemEvent, UndoManager): void
+teavmfans.ts.yjs.UndoManagerEVENTSStackItemUpdated.js(UndoManagerEVENTSStackItemUpdated): JSFunction static
+teavmfans.ts.yjs.UndoManagerOptions interface
+teavmfans.ts.yjs.UndoManagerOptions.captureTimeout(): Integer
+teavmfans.ts.yjs.UndoManagerOptions.captureTimeout(int): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptions.captureTransaction(): UndoManagerOptionsCaptureTransaction
+teavmfans.ts.yjs.UndoManagerOptions.captureTransaction(UndoManagerOptionsCaptureTransaction): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptions.deleteFilter(): UndoManagerOptionsDeleteFilter
+teavmfans.ts.yjs.UndoManagerOptions.deleteFilter(UndoManagerOptionsDeleteFilter): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptions.doc(): Doc
+teavmfans.ts.yjs.UndoManagerOptions.doc(Doc): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptions.ignoreRemoteMapChanges(): Boolean
+teavmfans.ts.yjs.UndoManagerOptions.ignoreRemoteMapChanges(boolean): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptions.trackedOrigins(): JSSet<JSObject>
+teavmfans.ts.yjs.UndoManagerOptions.trackedOrigins(JSSet<?>): UndoManagerOptions
+teavmfans.ts.yjs.UndoManagerOptionsCaptureTransaction functor
+teavmfans.ts.yjs.UndoManagerOptionsCaptureTransaction.call(Transaction): boolean
+teavmfans.ts.yjs.UndoManagerOptionsCaptureTransaction.js(UndoManagerOptionsCaptureTransaction): JSFunction static
+teavmfans.ts.yjs.UndoManagerOptionsDeleteFilter functor
+teavmfans.ts.yjs.UndoManagerOptionsDeleteFilter.call(Item): boolean
+teavmfans.ts.yjs.UndoManagerOptionsDeleteFilter.js(UndoManagerOptionsDeleteFilter): JSFunction static
+teavmfans.ts.yjs.UpdateDecoderV1 class : DSDecoderV1
+teavmfans.ts.yjs.UpdateDecoderV1()
+teavmfans.ts.yjs.UpdateDecoderV1.readAny(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV1.readBuf(): Uint8Array
+teavmfans.ts.yjs.UpdateDecoderV1.readClient(): double
+teavmfans.ts.yjs.UpdateDecoderV1.readInfo(): int
+teavmfans.ts.yjs.UpdateDecoderV1.readJSON(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV1.readKey(): String
+teavmfans.ts.yjs.UpdateDecoderV1.readLeftID(): ID
+teavmfans.ts.yjs.UpdateDecoderV1.readLen(): int
+teavmfans.ts.yjs.UpdateDecoderV1.readParentInfo(): boolean
+teavmfans.ts.yjs.UpdateDecoderV1.readRightID(): ID
+teavmfans.ts.yjs.UpdateDecoderV1.readString(): String
+teavmfans.ts.yjs.UpdateDecoderV1.readTypeRef(): int
+teavmfans.ts.yjs.UpdateDecoderV2 class : DSDecoderV2
+teavmfans.ts.yjs.UpdateDecoderV2()
+teavmfans.ts.yjs.UpdateDecoderV2.clientDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.clientDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.infoDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.infoDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.keyClockDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.keyClockDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.keys(): JSArray<JSString>
+teavmfans.ts.yjs.UpdateDecoderV2.keys(JSArray<JSString>): void
+teavmfans.ts.yjs.UpdateDecoderV2.leftClockDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.leftClockDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.lenDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.lenDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.parentInfoDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.parentInfoDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.readAny(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.readBuf(): Uint8Array
+teavmfans.ts.yjs.UpdateDecoderV2.readClient(): double
+teavmfans.ts.yjs.UpdateDecoderV2.readInfo(): int
+teavmfans.ts.yjs.UpdateDecoderV2.readJSON(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.readKey(): String
+teavmfans.ts.yjs.UpdateDecoderV2.readLeftID(): ID
+teavmfans.ts.yjs.UpdateDecoderV2.readLen(): int
+teavmfans.ts.yjs.UpdateDecoderV2.readParentInfo(): boolean
+teavmfans.ts.yjs.UpdateDecoderV2.readRightID(): ID
+teavmfans.ts.yjs.UpdateDecoderV2.readString(): String
+teavmfans.ts.yjs.UpdateDecoderV2.readTypeRef(): int
+teavmfans.ts.yjs.UpdateDecoderV2.rightClockDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.rightClockDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.stringDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.stringDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateDecoderV2.typeRefDecoder(): JSObject
+teavmfans.ts.yjs.UpdateDecoderV2.typeRefDecoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV1 class : DSEncoderV1
+teavmfans.ts.yjs.UpdateEncoderV1()
+teavmfans.ts.yjs.UpdateEncoderV1.writeAny(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeBuf(Uint8Array): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeClient(double): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeInfo(int): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeJSON(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeKey(String): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeLeftID(ID): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeLen(int): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeParentInfo(boolean): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeRightID(ID): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeString(String): void
+teavmfans.ts.yjs.UpdateEncoderV1.writeTypeRef(int): void
+teavmfans.ts.yjs.UpdateEncoderV2 class : DSEncoderV2
+teavmfans.ts.yjs.UpdateEncoderV2()
+teavmfans.ts.yjs.UpdateEncoderV2.clientEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.clientEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.infoEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.infoEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.keyClock(): int
+teavmfans.ts.yjs.UpdateEncoderV2.keyClock(int): void
+teavmfans.ts.yjs.UpdateEncoderV2.keyClockEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.keyClockEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.keyMap(): JSMap<JSString, JSNumber>
+teavmfans.ts.yjs.UpdateEncoderV2.keyMap(JSMap<JSString, JSNumber>): void
+teavmfans.ts.yjs.UpdateEncoderV2.leftClockEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.leftClockEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.lenEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.lenEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.parentInfoEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.parentInfoEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.rightClockEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.rightClockEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.stringEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.stringEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.typeRefEncoder(): JSObject
+teavmfans.ts.yjs.UpdateEncoderV2.typeRefEncoder(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeAny(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeBuf(Uint8Array): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeClient(double): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeInfo(int): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeJSON(JSObject): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeKey(String): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeLeftID(ID): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeLen(int): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeParentInfo(boolean): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeRightID(ID): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeString(String): void
+teavmfans.ts.yjs.UpdateEncoderV2.writeTypeRef(int): void
+teavmfans.ts.yjs.YArray class : AbstractType<YArrayEvent<T>>, JSIterable<T>
+teavmfans.ts.yjs.YArray()
+teavmfans.ts.yjs.YArray._copy(): YArray<T>
+teavmfans.ts.yjs.YArray.clone(): YArray<T>
+teavmfans.ts.yjs.YArray.delete(int): void
+teavmfans.ts.yjs.YArray.delete(int, int): void
+teavmfans.ts.yjs.YArray.forEach(YArrayForEachF<T>): void
+teavmfans.ts.yjs.YArray.from(JSArray<TT1>): YArray<TT1> static
+teavmfans.ts.yjs.YArray.get(int): T
+teavmfans.ts.yjs.YArray.insert(int, JSArray<T>): void
+teavmfans.ts.yjs.YArray.length(): int
+teavmfans.ts.yjs.YArray.map(YArrayMapF<T, M>): JSArray<M>
+teavmfans.ts.yjs.YArray.push(JSArray<T>): void
+teavmfans.ts.yjs.YArray.slice(): JSArray<T>
+teavmfans.ts.yjs.YArray.slice(int): JSArray<T>
+teavmfans.ts.yjs.YArray.slice(int, int): JSArray<T>
+teavmfans.ts.yjs.YArray.toArray(): JSArray<T>
+teavmfans.ts.yjs.YArray.toJSON(): JSArray<JSObject>
+teavmfans.ts.yjs.YArray.unshift(JSArray<T>): void
+teavmfans.ts.yjs.YArrayEvent class : YEvent<YArray<T>>
+teavmfans.ts.yjs.YArrayEvent(YArray<T>, Transaction)
+teavmfans.ts.yjs.YArrayForEachF functor
+teavmfans.ts.yjs.YArrayForEachF.call(T, int, YArray<T>): void
+teavmfans.ts.yjs.YArrayForEachF.js(YArrayForEachF<T>): JSFunction static
+teavmfans.ts.yjs.YArrayMapF functor
+teavmfans.ts.yjs.YArrayMapF.call(T, int, YArray<T>): M
+teavmfans.ts.yjs.YArrayMapF.js(YArrayMapF<T, M>): JSFunction static
+teavmfans.ts.yjs.YEvent class
+teavmfans.ts.yjs.YEvent(T, Transaction)
+teavmfans.ts.yjs.YEvent._changes(): JSObject
+teavmfans.ts.yjs.YEvent._changes(JSObject): void
+teavmfans.ts.yjs.YEvent._delta(): JSArray<YEventDelta>
+teavmfans.ts.yjs.YEvent._delta(JSArray<YEventDelta>): void
+teavmfans.ts.yjs.YEvent._keys(): JSMap<JSString, YEventKeys>
+teavmfans.ts.yjs.YEvent._keys(JSMap<JSString, YEventKeys>): void
+teavmfans.ts.yjs.YEvent._path(): JSArray<JSObject>
+teavmfans.ts.yjs.YEvent._path(JSArray<?>): void
+teavmfans.ts.yjs.YEvent.adds(AbstractStruct): boolean
+teavmfans.ts.yjs.YEvent.changes(): YEventChanges
+teavmfans.ts.yjs.YEvent.currentTarget(): AbstractType<JSObject>
+teavmfans.ts.yjs.YEvent.currentTarget(AbstractType<?>): void
+teavmfans.ts.yjs.YEvent.deletes(AbstractStruct): boolean
+teavmfans.ts.yjs.YEvent.delta(): JSArray<YEventDelta>
+teavmfans.ts.yjs.YEvent.keys(): JSMap<JSString, YEventKeys>
+teavmfans.ts.yjs.YEvent.path(): JSArray<JSObject>
+teavmfans.ts.yjs.YEvent.target(): T
+teavmfans.ts.yjs.YEvent.target(T): void
+teavmfans.ts.yjs.YEvent.transaction(): Transaction
+teavmfans.ts.yjs.YEvent.transaction(Transaction): void
+teavmfans.ts.yjs.YEventChanges interface
+teavmfans.ts.yjs.YEventChanges.added(): JSSet<Item>
+teavmfans.ts.yjs.YEventChanges.added(JSSet<Item>): YEventChanges
+teavmfans.ts.yjs.YEventChanges.deleted(): JSSet<Item>
+teavmfans.ts.yjs.YEventChanges.deleted(JSSet<Item>): YEventChanges
+teavmfans.ts.yjs.YEventChanges.delta(): JSArray<YEventChangesDelta>
+teavmfans.ts.yjs.YEventChanges.delta(JSArray<YEventChangesDelta>): YEventChanges
+teavmfans.ts.yjs.YEventChanges.keys(): JSMap<JSString, YEventChangesKeys>
+teavmfans.ts.yjs.YEventChanges.keys(JSMap<JSString, YEventChangesKeys>): YEventChanges
+teavmfans.ts.yjs.YEventChangesDelta interface
+teavmfans.ts.yjs.YEventChangesDelta.delete(): Integer
+teavmfans.ts.yjs.YEventChangesDelta.delete(int): YEventChangesDelta
+teavmfans.ts.yjs.YEventChangesDelta.insert(): ArrayOrString
+teavmfans.ts.yjs.YEventChangesDelta.insert(JSArray<?>): YEventChangesDelta
+teavmfans.ts.yjs.YEventChangesDelta.insert(String): YEventChangesDelta
+teavmfans.ts.yjs.YEventChangesDelta.retain(): Integer
+teavmfans.ts.yjs.YEventChangesDelta.retain(int): YEventChangesDelta
+teavmfans.ts.yjs.YEventChangesKeys interface
+teavmfans.ts.yjs.YEventChangesKeys.action(): String
+teavmfans.ts.yjs.YEventChangesKeys.action(String): YEventChangesKeys
+teavmfans.ts.yjs.YEventChangesKeys.oldValue(): JSObject
+teavmfans.ts.yjs.YEventChangesKeys.oldValue(JSObject): YEventChangesKeys
+teavmfans.ts.yjs.YEventDelta interface
+teavmfans.ts.yjs.YEventDelta.attributes(): JSRecord<JSObject>
+teavmfans.ts.yjs.YEventDelta.attributes(JSRecord<?>): YEventDelta
+teavmfans.ts.yjs.YEventDelta.delete(): Integer
+teavmfans.ts.yjs.YEventDelta.delete(int): YEventDelta
+teavmfans.ts.yjs.YEventDelta.insert(): JSObject
+teavmfans.ts.yjs.YEventDelta.insert(JSObject): YEventDelta
+teavmfans.ts.yjs.YEventDelta.retain(): Integer
+teavmfans.ts.yjs.YEventDelta.retain(int): YEventDelta
+teavmfans.ts.yjs.YEventKeys interface
+teavmfans.ts.yjs.YEventKeys.action(): String
+teavmfans.ts.yjs.YEventKeys.action(String): YEventKeys
+teavmfans.ts.yjs.YEventKeys.oldValue(): JSObject
+teavmfans.ts.yjs.YEventKeys.oldValue(JSObject): YEventKeys
+teavmfans.ts.yjs.YMap class : AbstractType<YMapEvent<TMapType>>, JSIterable<JSArray<JSObject>>
+teavmfans.ts.yjs.YMap()
+teavmfans.ts.yjs.YMap(JSIterable<? extends JSArray<?>>)
+teavmfans.ts.yjs.YMap._copy(): YMap<TMapType>
+teavmfans.ts.yjs.YMap.clear(): void
+teavmfans.ts.yjs.YMap.clone(): YMap<TMapType>
+teavmfans.ts.yjs.YMap.delete(String): void
+teavmfans.ts.yjs.YMap.entries(): JSIterator<JSArray<JSObject>>
+teavmfans.ts.yjs.YMap.forEach(YMapForEachF<TMapType>): void
+teavmfans.ts.yjs.YMap.get(String): TMapType
+teavmfans.ts.yjs.YMap.has(String): boolean
+teavmfans.ts.yjs.YMap.keys(): JSIterator<JSString>
+teavmfans.ts.yjs.YMap.set(String, TVAL): TVAL
+teavmfans.ts.yjs.YMap.size(): int
+teavmfans.ts.yjs.YMap.toJSON(): JSRecord<JSObject>
+teavmfans.ts.yjs.YMap.values(): JSIterator<TMapType>
+teavmfans.ts.yjs.YMapEvent class : YEvent<YMap<T>>
+teavmfans.ts.yjs.YMapEvent(YMap<T>, Transaction, JSSet<?>)
+teavmfans.ts.yjs.YMapEvent.keysChanged(): JSSet<JSObject>
+teavmfans.ts.yjs.YMapEvent.keysChanged(JSSet<?>): void
+teavmfans.ts.yjs.YMapForEachF functor
+teavmfans.ts.yjs.YMapForEachF.call(TMapType, String, YMap<TMapType>): void
+teavmfans.ts.yjs.YMapForEachF.js(YMapForEachF<TMapType>): JSFunction static
+teavmfans.ts.yjs.YText class : AbstractType<YTextEvent>
+teavmfans.ts.yjs.YText()
+teavmfans.ts.yjs.YText(String)
+teavmfans.ts.yjs.YText._copy(): YText
+teavmfans.ts.yjs.YText._hasFormatting(): boolean
+teavmfans.ts.yjs.YText._hasFormatting(boolean): void
+teavmfans.ts.yjs.YText._pending(): JSArray<JSFunction>
+teavmfans.ts.yjs.YText._pending(JSArray<JSFunction>): void
+teavmfans.ts.yjs.YText.applyDelta(JSArray<?>): void
+teavmfans.ts.yjs.YText.applyDelta(JSArray<?>, YTextApplyDeltaOptions2): void
+teavmfans.ts.yjs.YText.clone(): YText
+teavmfans.ts.yjs.YText.delete(int, int): void
+teavmfans.ts.yjs.YText.format(int, int, JSObject): void
+teavmfans.ts.yjs.YText.getAttribute(String): JSObject
+teavmfans.ts.yjs.YText.getAttributes(): JSRecord<JSObject>
+teavmfans.ts.yjs.YText.insert(int, String): void
+teavmfans.ts.yjs.YText.insert(int, String, JSObject): void
+teavmfans.ts.yjs.YText.insertEmbed(int, JSObject): void
+teavmfans.ts.yjs.YText.insertEmbed(int, JSObject, JSObject): void
+teavmfans.ts.yjs.YText.length(): int
+teavmfans.ts.yjs.YText.removeAttribute(String): void
+teavmfans.ts.yjs.YText.setAttribute(String, JSObject): void
+teavmfans.ts.yjs.YText.toDelta(): JSObject
+teavmfans.ts.yjs.YText.toDelta(Snapshot): JSObject
+teavmfans.ts.yjs.YText.toDelta(Snapshot, Snapshot): JSObject
+teavmfans.ts.yjs.YText.toDelta(Snapshot, Snapshot, YTextToDeltaComputeYChange): JSObject
+teavmfans.ts.yjs.YTextApplyDeltaOptions2 interface
+teavmfans.ts.yjs.YTextApplyDeltaOptions2.sanitize(): Boolean
+teavmfans.ts.yjs.YTextApplyDeltaOptions2.sanitize(boolean): YTextApplyDeltaOptions2
+teavmfans.ts.yjs.YTextEvent class : YEvent<YText>
+teavmfans.ts.yjs.YTextEvent(YText, Transaction, JSSet<?>)
+teavmfans.ts.yjs.YTextEvent.keysChanged(): JSSet<JSString>
+teavmfans.ts.yjs.YTextEvent.keysChanged(JSSet<JSString>): void
+teavmfans.ts.yjs.YTextEventDelta interface
+teavmfans.ts.yjs.YTextEventDelta.attributes(): JSRecord<JSObject>
+teavmfans.ts.yjs.YTextEventDelta.attributes(JSRecord<?>): YTextEventDelta
+teavmfans.ts.yjs.YTextEventDelta.delete(): Integer
+teavmfans.ts.yjs.YTextEventDelta.delete(int): YTextEventDelta
+teavmfans.ts.yjs.YTextEventDelta.insert(): JSObject
+teavmfans.ts.yjs.YTextEventDelta.insert(JSObject): YTextEventDelta
+teavmfans.ts.yjs.YTextEventDelta.retain(): Integer
+teavmfans.ts.yjs.YTextEventDelta.retain(int): YTextEventDelta
+teavmfans.ts.yjs.YTextPending functor
+teavmfans.ts.yjs.YTextPending.call(): void
+teavmfans.ts.yjs.YTextPending.js(YTextPending): JSFunction static
+teavmfans.ts.yjs.YTextToDeltaComputeYChange functor
+teavmfans.ts.yjs.YTextToDeltaComputeYChange.call(String, ID): JSObject
+teavmfans.ts.yjs.YTextToDeltaComputeYChange.js(YTextToDeltaComputeYChange): JSFunction static
+teavmfans.ts.yjs.YXmlElement class : YXmlFragment
+teavmfans.ts.yjs.YXmlElement()
+teavmfans.ts.yjs.YXmlElement(String)
+teavmfans.ts.yjs.YXmlElement._copy(): YXmlElement
+teavmfans.ts.yjs.YXmlElement._prelimAttrs(): JSMap<JSString, JSObject>
+teavmfans.ts.yjs.YXmlElement._prelimAttrs(JSMap<JSString, ?>): void
+teavmfans.ts.yjs.YXmlElement.clone(): YXmlElement
+teavmfans.ts.yjs.YXmlElement.getAttribute(String): String
+teavmfans.ts.yjs.YXmlElement.getAttributes(): JSRecord<JSString>
+teavmfans.ts.yjs.YXmlElement.getAttributes(Snapshot): JSRecord<JSString>
+teavmfans.ts.yjs.YXmlElement.hasAttribute(String): boolean
+teavmfans.ts.yjs.YXmlElement.nextSibling(): YXmlElementOrYXmlText
+teavmfans.ts.yjs.YXmlElement.nodeName(): String
+teavmfans.ts.yjs.YXmlElement.nodeName(String): void
+teavmfans.ts.yjs.YXmlElement.prevSibling(): YXmlElementOrYXmlText
+teavmfans.ts.yjs.YXmlElement.removeAttribute(String): void
+teavmfans.ts.yjs.YXmlElement.setAttribute(String, String): void
+teavmfans.ts.yjs.YXmlElementOrYXmlFragment union
+teavmfans.ts.yjs.YXmlElementOrYXmlFragment.OfYXmlElement(YXmlElement)
+teavmfans.ts.yjs.YXmlElementOrYXmlFragment.OfYXmlFragment(YXmlFragment)
+teavmfans.ts.yjs.YXmlElementOrYXmlFragmentOrYXmlText union
+teavmfans.ts.yjs.YXmlElementOrYXmlFragmentOrYXmlText.OfYXmlElement(YXmlElement)
+teavmfans.ts.yjs.YXmlElementOrYXmlFragmentOrYXmlText.OfYXmlFragment(YXmlFragment)
+teavmfans.ts.yjs.YXmlElementOrYXmlFragmentOrYXmlText.OfYXmlText(YXmlText)
+teavmfans.ts.yjs.YXmlElementOrYXmlHookOrYXmlText union
+teavmfans.ts.yjs.YXmlElementOrYXmlHookOrYXmlText.OfYXmlElement(YXmlElement)
+teavmfans.ts.yjs.YXmlElementOrYXmlHookOrYXmlText.OfYXmlHook(YXmlHook)
+teavmfans.ts.yjs.YXmlElementOrYXmlHookOrYXmlText.OfYXmlText(YXmlText)
+teavmfans.ts.yjs.YXmlElementOrYXmlText union
+teavmfans.ts.yjs.YXmlElementOrYXmlText.OfYXmlElement(YXmlElement)
+teavmfans.ts.yjs.YXmlElementOrYXmlText.OfYXmlText(YXmlText)
+teavmfans.ts.yjs.YXmlEvent class : YEvent<JSObject>
+teavmfans.ts.yjs.YXmlEvent(YXmlElement, JSSet<JSString>, Transaction)
+teavmfans.ts.yjs.YXmlEvent(YXmlFragment, JSSet<JSString>, Transaction)
+teavmfans.ts.yjs.YXmlEvent(YXmlText, JSSet<JSString>, Transaction)
+teavmfans.ts.yjs.YXmlEvent.attributesChanged(): JSSet<JSString>
+teavmfans.ts.yjs.YXmlEvent.attributesChanged(JSSet<JSString>): void
+teavmfans.ts.yjs.YXmlFragment class : AbstractType<YXmlEvent>
+teavmfans.ts.yjs.YXmlFragment()
+teavmfans.ts.yjs.YXmlFragment._copy(): YXmlFragment
+teavmfans.ts.yjs.YXmlFragment._prelimContent(): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment._prelimContent(JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.clone(): YXmlFragment
+teavmfans.ts.yjs.YXmlFragment.createTreeWalker(YXmlFragmentCreateTreeWalkerFilter): YXmlTreeWalker
+teavmfans.ts.yjs.YXmlFragment.delete(int): void
+teavmfans.ts.yjs.YXmlFragment.delete(int, int): void
+teavmfans.ts.yjs.YXmlFragment.firstChild(): YXmlElementOrYXmlText
+teavmfans.ts.yjs.YXmlFragment.forEach(YXmlFragmentForEachF): void
+teavmfans.ts.yjs.YXmlFragment.get(int): YXmlFragmentInsertContent
+teavmfans.ts.yjs.YXmlFragment.insert(int, JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.insertAfter(Item, JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.insertAfter(YXmlElement, JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.insertAfter(YXmlText, JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.length(): int
+teavmfans.ts.yjs.YXmlFragment.push(JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragment.querySelector(String): YXmlElementOrYXmlHookOrYXmlText
+teavmfans.ts.yjs.YXmlFragment.querySelectorAll(String): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment.slice(): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment.slice(int): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment.slice(int, int): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment.toArray(): JSArray<JSObject>
+teavmfans.ts.yjs.YXmlFragment.toDOM(): Node
+teavmfans.ts.yjs.YXmlFragment.toDOM(Document): Node
+teavmfans.ts.yjs.YXmlFragment.toDOM(Document, JSRecord<?>): Node
+teavmfans.ts.yjs.YXmlFragment.toDOM(Document, JSRecord<?>, JSObject): Node
+teavmfans.ts.yjs.YXmlFragment.unshift(JSArray<?>): void
+teavmfans.ts.yjs.YXmlFragmentCreateTreeWalkerFilter functor
+teavmfans.ts.yjs.YXmlFragmentCreateTreeWalkerFilter.call(AbstractType<JSObject>): boolean
+teavmfans.ts.yjs.YXmlFragmentCreateTreeWalkerFilter.js(YXmlFragmentCreateTreeWalkerFilter): JSFunction static
+teavmfans.ts.yjs.YXmlFragmentForEachF functor
+teavmfans.ts.yjs.YXmlFragmentForEachF.call(JSObject, int, JSFunction): void
+teavmfans.ts.yjs.YXmlFragmentForEachF.js(YXmlFragmentForEachF): JSFunction static
+teavmfans.ts.yjs.YXmlFragmentInsertContent union
+teavmfans.ts.yjs.YXmlFragmentInsertContent.OfYXmlElement(YXmlElement)
+teavmfans.ts.yjs.YXmlFragmentInsertContent.OfYXmlText(YXmlText)
+teavmfans.ts.yjs.YXmlHook class : YMap<JSObject>
+teavmfans.ts.yjs.YXmlHook(String)
+teavmfans.ts.yjs.YXmlHook._copy(): YXmlHook
+teavmfans.ts.yjs.YXmlHook.clone(): YXmlHook
+teavmfans.ts.yjs.YXmlHook.hookName(): String
+teavmfans.ts.yjs.YXmlHook.hookName(String): void
+teavmfans.ts.yjs.YXmlHook.toDOM(): Element
+teavmfans.ts.yjs.YXmlHook.toDOM(Document): Element
+teavmfans.ts.yjs.YXmlHook.toDOM(Document, JSRecord<?>): Element
+teavmfans.ts.yjs.YXmlHook.toDOM(Document, JSRecord<?>, JSObject): Element
+teavmfans.ts.yjs.YXmlText class : YText
+teavmfans.ts.yjs.YXmlText()
+teavmfans.ts.yjs.YXmlText(String)
+teavmfans.ts.yjs.YXmlText._copy(): YXmlText
+teavmfans.ts.yjs.YXmlText.clone(): YXmlText
+teavmfans.ts.yjs.YXmlText.nextSibling(): YXmlElementOrYXmlText
+teavmfans.ts.yjs.YXmlText.prevSibling(): YXmlElementOrYXmlText
+teavmfans.ts.yjs.YXmlText.toDOM(): Text
+teavmfans.ts.yjs.YXmlText.toDOM(Document): Text
+teavmfans.ts.yjs.YXmlText.toDOM(Document, JSRecord<?>): Text
+teavmfans.ts.yjs.YXmlText.toDOM(Document, JSRecord<?>, JSObject): Text
+teavmfans.ts.yjs.YXmlTreeWalker class : JSIterable<JSObject>
+teavmfans.ts.yjs.YXmlTreeWalker._currentNode(): Item
+teavmfans.ts.yjs.YXmlTreeWalker._currentNode(Item): void
+teavmfans.ts.yjs.YXmlTreeWalker._filter(AbstractType<?>): boolean
+teavmfans.ts.yjs.YXmlTreeWalker._firstCall(): boolean
+teavmfans.ts.yjs.YXmlTreeWalker._firstCall(boolean): void
+teavmfans.ts.yjs.YXmlTreeWalker._root(): YXmlElementOrYXmlFragment
+teavmfans.ts.yjs.YXmlTreeWalker._root(YXmlElement): void
+teavmfans.ts.yjs.YXmlTreeWalker._root(YXmlFragment): void
+teavmfans.ts.yjs.YXmlTreeWalker.next(): JSIteratorResult<JSObject>
+teavmfans.ts.yjs.Yjs statics
+teavmfans.ts.yjs.Yjs.applyUpdate(Doc, Uint8Array): void static
+teavmfans.ts.yjs.Yjs.applyUpdate(Doc, Uint8Array, JSObject): void static
+teavmfans.ts.yjs.Yjs.applyUpdateV2(Doc, Uint8Array): void static
+teavmfans.ts.yjs.Yjs.applyUpdateV2(Doc, Uint8Array, JSObject): void static
+teavmfans.ts.yjs.Yjs.applyUpdateV2(Doc, Uint8Array, JSObject, JSFunction): void static
+teavmfans.ts.yjs.Yjs.cleanupYTextFormatting(YText): int static
+teavmfans.ts.yjs.Yjs.compareIDs(ID, ID): boolean static
+teavmfans.ts.yjs.Yjs.compareRelativePositions(RelativePosition, RelativePosition): boolean static
+teavmfans.ts.yjs.Yjs.convertUpdateFormatV1ToV2(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.convertUpdateFormatV2ToV1(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.createAbsolutePositionFromRelativePosition(RelativePosition, Doc): AbsolutePosition static
+teavmfans.ts.yjs.Yjs.createAbsolutePositionFromRelativePosition(RelativePosition, Doc, boolean): AbsolutePosition static
+teavmfans.ts.yjs.Yjs.createDeleteSet(): DeleteSet static
+teavmfans.ts.yjs.Yjs.createDeleteSetFromStructStore(StructStore): DeleteSet static
+teavmfans.ts.yjs.Yjs.createDocFromSnapshot(Doc, Snapshot): Doc static
+teavmfans.ts.yjs.Yjs.createDocFromSnapshot(Doc, Snapshot, Doc): Doc static
+teavmfans.ts.yjs.Yjs.createID(double, double): ID static
+teavmfans.ts.yjs.Yjs.createRelativePositionFromJSON(JSObject): RelativePosition static
+teavmfans.ts.yjs.Yjs.createRelativePositionFromTypeIndex(AbstractType<?>, int): RelativePosition static
+teavmfans.ts.yjs.Yjs.createRelativePositionFromTypeIndex(AbstractType<?>, int, int): RelativePosition static
+teavmfans.ts.yjs.Yjs.createSnapshot(DeleteSet, JSMap<JSNumber, JSNumber>): Snapshot static
+teavmfans.ts.yjs.Yjs.decodeRelativePosition(Uint8Array): RelativePosition static
+teavmfans.ts.yjs.Yjs.decodeSnapshot(Uint8Array): Snapshot static
+teavmfans.ts.yjs.Yjs.decodeSnapshotV2(Uint8Array): Snapshot static
+teavmfans.ts.yjs.Yjs.decodeSnapshotV2(Uint8Array, DSDecoderV1): Snapshot static
+teavmfans.ts.yjs.Yjs.decodeSnapshotV2(Uint8Array, DSDecoderV2): Snapshot static
+teavmfans.ts.yjs.Yjs.decodeStateVector(Uint8Array): JSMap<JSNumber, JSNumber> static
+teavmfans.ts.yjs.Yjs.decodeUpdate(Uint8Array): YjsDecodeUpdate static
+teavmfans.ts.yjs.Yjs.decodeUpdateV2(Uint8Array): YjsDecodeUpdateV2 static
+teavmfans.ts.yjs.Yjs.decodeUpdateV2(Uint8Array, JSFunction): YjsDecodeUpdateV2 static
+teavmfans.ts.yjs.Yjs.diffUpdate(Uint8Array, Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.diffUpdateV2(Uint8Array, Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.diffUpdateV2(Uint8Array, Uint8Array, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.diffUpdateV2(Uint8Array, Uint8Array, JSFunction, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.emptySnapshot(): Snapshot static
+teavmfans.ts.yjs.Yjs.encodeRelativePosition(RelativePosition): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeSnapshot(Snapshot): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeSnapshotV2(Snapshot): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeSnapshotV2(Snapshot, DSEncoderV1): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeSnapshotV2(Snapshot, DSEncoderV2): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdate(Doc): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdate(Doc, Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdateV2(Doc): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdateV2(Doc, Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdateV2(Doc, Uint8Array, UpdateEncoderV1): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateAsUpdateV2(Doc, Uint8Array, UpdateEncoderV2): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVector(Doc): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVector(JSMap<JSNumber, JSNumber>): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVectorFromUpdate(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVectorFromUpdateV2(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVectorFromUpdateV2(Uint8Array, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.encodeStateVectorFromUpdateV2(Uint8Array, JSFunction, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.equalDeleteSets(DeleteSet, DeleteSet): boolean static
+teavmfans.ts.yjs.Yjs.equalSnapshots(Snapshot, Snapshot): boolean static
+teavmfans.ts.yjs.Yjs.findIndexSS(JSArray<?>, int): int static
+teavmfans.ts.yjs.Yjs.findRootTypeKey(AbstractType<?>): String static
+teavmfans.ts.yjs.Yjs.getItem(StructStore, ID): Item static
+teavmfans.ts.yjs.Yjs.getItemCleanEnd(Transaction, StructStore, ID): Item static
+teavmfans.ts.yjs.Yjs.getItemCleanStart(Transaction, ID): Item static
+teavmfans.ts.yjs.Yjs.getState(StructStore, double): double static
+teavmfans.ts.yjs.Yjs.getTypeChildren(AbstractType<?>): JSArray<Item> static
+teavmfans.ts.yjs.Yjs.isDeleted(DeleteSet, ID): boolean static
+teavmfans.ts.yjs.Yjs.isParentOf(AbstractType<?>, Item): boolean static
+teavmfans.ts.yjs.Yjs.iterateDeletedStructs(Transaction, DeleteSet, YjsIterateDeletedStructsF): void static
+teavmfans.ts.yjs.Yjs.logType(AbstractType<?>): void static
+teavmfans.ts.yjs.Yjs.logUpdate(Uint8Array): void static
+teavmfans.ts.yjs.Yjs.logUpdateV2(Uint8Array): void static
+teavmfans.ts.yjs.Yjs.logUpdateV2(Uint8Array, JSFunction): void static
+teavmfans.ts.yjs.Yjs.mergeDeleteSets(JSArray<DeleteSet>): DeleteSet static
+teavmfans.ts.yjs.Yjs.mergeUpdates(JSArray<Uint8Array>): Uint8Array static
+teavmfans.ts.yjs.Yjs.mergeUpdatesV2(JSArray<Uint8Array>): Uint8Array static
+teavmfans.ts.yjs.Yjs.mergeUpdatesV2(JSArray<Uint8Array>, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.mergeUpdatesV2(JSArray<Uint8Array>, JSFunction, JSFunction): Uint8Array static
+teavmfans.ts.yjs.Yjs.obfuscateUpdate(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.obfuscateUpdate(Uint8Array, ObfuscatorOptions): Uint8Array static
+teavmfans.ts.yjs.Yjs.obfuscateUpdateV2(Uint8Array): Uint8Array static
+teavmfans.ts.yjs.Yjs.obfuscateUpdateV2(Uint8Array, ObfuscatorOptions): Uint8Array static
+teavmfans.ts.yjs.Yjs.parseUpdateMeta(Uint8Array): YjsParseUpdateMeta static
+teavmfans.ts.yjs.Yjs.parseUpdateMetaV2(Uint8Array): YjsParseUpdateMetaV2 static
+teavmfans.ts.yjs.Yjs.parseUpdateMetaV2(Uint8Array, JSFunction): YjsParseUpdateMetaV2 static
+teavmfans.ts.yjs.Yjs.readUpdate(JSObject, Doc): void static
+teavmfans.ts.yjs.Yjs.readUpdate(JSObject, Doc, JSObject): void static
+teavmfans.ts.yjs.Yjs.readUpdateV2(JSObject, Doc): void static
+teavmfans.ts.yjs.Yjs.readUpdateV2(JSObject, Doc, JSObject): void static
+teavmfans.ts.yjs.Yjs.readUpdateV2(JSObject, Doc, JSObject, UpdateDecoderV1): void static
+teavmfans.ts.yjs.Yjs.readUpdateV2(JSObject, Doc, JSObject, UpdateDecoderV2): void static
+teavmfans.ts.yjs.Yjs.relativePositionToJSON(RelativePosition): JSObject static
+teavmfans.ts.yjs.Yjs.snapshot(Doc): Snapshot static
+teavmfans.ts.yjs.Yjs.snapshotContainsUpdate(Snapshot, Uint8Array): boolean static
+teavmfans.ts.yjs.Yjs.transact(Doc, YjsTransactF<T>): T static
+teavmfans.ts.yjs.Yjs.transact(Doc, YjsTransactF<T>, JSObject): T static
+teavmfans.ts.yjs.Yjs.transact(Doc, YjsTransactF<T>, JSObject, boolean): T static
+teavmfans.ts.yjs.Yjs.tryGc(DeleteSet, StructStore, YjsTryGcGcFilter): void static
+teavmfans.ts.yjs.Yjs.typeListToArraySnapshot(AbstractType<?>, Snapshot): JSArray<JSObject> static
+teavmfans.ts.yjs.Yjs.typeMapGetAllSnapshot(AbstractType<?>, Snapshot): JSRecord<JSObject> static
+teavmfans.ts.yjs.Yjs.typeMapGetSnapshot(AbstractType<?>, String, Snapshot): AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array static
+teavmfans.ts.yjs.YjsDecodeUpdate interface
+teavmfans.ts.yjs.YjsDecodeUpdate.ds(): DeleteSet
+teavmfans.ts.yjs.YjsDecodeUpdate.ds(DeleteSet): YjsDecodeUpdate
+teavmfans.ts.yjs.YjsDecodeUpdate.structs(): JSArray<JSObject>
+teavmfans.ts.yjs.YjsDecodeUpdate.structs(JSArray<?>): YjsDecodeUpdate
+teavmfans.ts.yjs.YjsDecodeUpdateV2 interface
+teavmfans.ts.yjs.YjsDecodeUpdateV2.ds(): DeleteSet
+teavmfans.ts.yjs.YjsDecodeUpdateV2.ds(DeleteSet): YjsDecodeUpdateV2
+teavmfans.ts.yjs.YjsDecodeUpdateV2.structs(): JSArray<JSObject>
+teavmfans.ts.yjs.YjsDecodeUpdateV2.structs(JSArray<?>): YjsDecodeUpdateV2
+teavmfans.ts.yjs.YjsIterateDeletedStructsF functor
+teavmfans.ts.yjs.YjsIterateDeletedStructsF.call(JSObject): void
+teavmfans.ts.yjs.YjsIterateDeletedStructsF.js(YjsIterateDeletedStructsF): JSFunction static
+teavmfans.ts.yjs.YjsParseUpdateMeta interface
+teavmfans.ts.yjs.YjsParseUpdateMeta.from(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.YjsParseUpdateMeta.from(JSMap<JSNumber, JSNumber>): YjsParseUpdateMeta
+teavmfans.ts.yjs.YjsParseUpdateMeta.to(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.YjsParseUpdateMeta.to(JSMap<JSNumber, JSNumber>): YjsParseUpdateMeta
+teavmfans.ts.yjs.YjsParseUpdateMetaV2 interface
+teavmfans.ts.yjs.YjsParseUpdateMetaV2.from(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.YjsParseUpdateMetaV2.from(JSMap<JSNumber, JSNumber>): YjsParseUpdateMetaV2
+teavmfans.ts.yjs.YjsParseUpdateMetaV2.to(): JSMap<JSNumber, JSNumber>
+teavmfans.ts.yjs.YjsParseUpdateMetaV2.to(JSMap<JSNumber, JSNumber>): YjsParseUpdateMetaV2
+teavmfans.ts.yjs.YjsTransactF functor
+teavmfans.ts.yjs.YjsTransactF.call(Transaction): T
+teavmfans.ts.yjs.YjsTransactF.js(YjsTransactF<T>): JSFunction static
+teavmfans.ts.yjs.YjsTryGcGcFilter functor
+teavmfans.ts.yjs.YjsTryGcGcFilter.call(Item): boolean
+teavmfans.ts.yjs.YjsTryGcGcFilter.js(YjsTryGcGcFilter): JSFunction static

@@ -1,0 +1,829 @@
+{"id":"(module).applyUpdate","status":"generated","ts":"applyUpdate(ydoc: Doc, update: Uint8Array, transactionOrigin?: any) => void","java":["Yjs.applyUpdate(Doc, Uint8Array): void static","Yjs.applyUpdate(Doc, Uint8Array, JSObject): void static"]}
+{"id":"(module).applyUpdateV2","status":"simplified","reasons":["class-value"],"ts":"applyUpdateV2(ydoc: Doc, update: Uint8Array, transactionOrigin?: any, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2 | undefined) => void","java":["Yjs.applyUpdateV2(Doc, Uint8Array): void static","Yjs.applyUpdateV2(Doc, Uint8Array, JSObject): void static","Yjs.applyUpdateV2(Doc, Uint8Array, JSObject, JSFunction): void static"]}
+{"id":"(module).cleanupYTextFormatting","status":"generated","ts":"cleanupYTextFormatting(type: YText) => number","java":["Yjs.cleanupYTextFormatting(YText): int static"]}
+{"id":"(module).compareIDs","status":"generated","ts":"compareIDs(a: ID | null, b: ID | null) => boolean","java":["Yjs.compareIDs(ID, ID): boolean static"]}
+{"id":"(module).compareRelativePositions","status":"generated","ts":"compareRelativePositions(a: RelativePosition | null, b: RelativePosition | null) => boolean","java":["Yjs.compareRelativePositions(RelativePosition, RelativePosition): boolean static"]}
+{"id":"(module).convertUpdateFormatV1ToV2","status":"generated","ts":"convertUpdateFormatV1ToV2(update: Uint8Array) => Uint8Array","java":["Yjs.convertUpdateFormatV1ToV2(Uint8Array): Uint8Array static"]}
+{"id":"(module).convertUpdateFormatV2ToV1","status":"generated","ts":"convertUpdateFormatV2ToV1(update: Uint8Array) => Uint8Array","java":["Yjs.convertUpdateFormatV2ToV1(Uint8Array): Uint8Array static"]}
+{"id":"(module).createAbsolutePositionFromRelativePosition","status":"generated","ts":"createAbsolutePositionFromRelativePosition(rpos: RelativePosition, doc: Doc, followUndoneDeletions?: boolean) => AbsolutePosition | null","java":["Yjs.createAbsolutePositionFromRelativePosition(RelativePosition, Doc): AbsolutePosition static","Yjs.createAbsolutePositionFromRelativePosition(RelativePosition, Doc, boolean): AbsolutePosition static"]}
+{"id":"(module).createDeleteSet","status":"generated","ts":"createDeleteSet() => DeleteSet","java":["Yjs.createDeleteSet(): DeleteSet static"]}
+{"id":"(module).createDeleteSetFromStructStore","status":"generated","ts":"createDeleteSetFromStructStore(ss: StructStore) => DeleteSet","java":["Yjs.createDeleteSetFromStructStore(StructStore): DeleteSet static"]}
+{"id":"(module).createDocFromSnapshot","status":"generated","ts":"createDocFromSnapshot(originDoc: Doc, snapshot: Snapshot, newDoc?: Doc | undefined) => Doc","java":["Yjs.createDocFromSnapshot(Doc, Snapshot): Doc static","Yjs.createDocFromSnapshot(Doc, Snapshot, Doc): Doc static"]}
+{"id":"(module).createID","status":"generated","ts":"createID(client: number, clock: number) => ID","java":["Yjs.createID(double, double): ID static"]}
+{"id":"(module).createRelativePositionFromJSON","status":"generated","ts":"createRelativePositionFromJSON(json: any) => RelativePosition","java":["Yjs.createRelativePositionFromJSON(JSObject): RelativePosition static"]}
+{"id":"(module).createRelativePositionFromTypeIndex","status":"generated","ts":"createRelativePositionFromTypeIndex(type: AbstractType<any>, index: number, assoc?: number | undefined) => RelativePosition","java":["Yjs.createRelativePositionFromTypeIndex(AbstractType<?>, int): RelativePosition static","Yjs.createRelativePositionFromTypeIndex(AbstractType<?>, int, int): RelativePosition static"]}
+{"id":"(module).createSnapshot","status":"generated","ts":"createSnapshot(ds: DeleteSet, sm: Map<number, number>) => Snapshot","java":["Yjs.createSnapshot(DeleteSet, JSMap<JSNumber, JSNumber>): Snapshot static"]}
+{"id":"(module).decodeRelativePosition","status":"generated","ts":"decodeRelativePosition(uint8Array: Uint8Array) => RelativePosition","java":["Yjs.decodeRelativePosition(Uint8Array): RelativePosition static"]}
+{"id":"(module).decodeSnapshot","status":"generated","ts":"decodeSnapshot(buf: Uint8Array) => Snapshot","java":["Yjs.decodeSnapshot(Uint8Array): Snapshot static"]}
+{"id":"(module).decodeSnapshotV2","status":"generated","ts":"decodeSnapshotV2(buf: Uint8Array, decoder?: DSDecoderV1 | DSDecoderV2 | undefined) => Snapshot","java":["Yjs.decodeSnapshotV2(Uint8Array): Snapshot static","Yjs.decodeSnapshotV2(Uint8Array, DSDecoderV1): Snapshot static","Yjs.decodeSnapshotV2(Uint8Array, DSDecoderV2): Snapshot static"]}
+{"id":"(module).decodeStateVector","status":"generated","ts":"decodeStateVector(decodedState: Uint8Array) => Map<number, number>","java":["Yjs.decodeStateVector(Uint8Array): JSMap<JSNumber, JSNumber> static"]}
+{"id":"(module).decodeUpdate","status":"generated","ts":"decodeUpdate(update: Uint8Array) => { structs: (GC | Item | Skip)[]; ds: DeleteSet }","java":["Yjs.decodeUpdate(Uint8Array): YjsDecodeUpdate static"]}
+{"id":"(module).decodeUpdateV2","status":"simplified","reasons":["class-value"],"ts":"decodeUpdateV2(update: Uint8Array, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2 | undefined) => { structs: (GC | Item | Skip)[]; ds: DeleteSet }","java":["Yjs.decodeUpdateV2(Uint8Array): YjsDecodeUpdateV2 static","Yjs.decodeUpdateV2(Uint8Array, JSFunction): YjsDecodeUpdateV2 static"]}
+{"id":"(module).diffUpdate","status":"generated","ts":"diffUpdate(update: Uint8Array, sv: Uint8Array) => Uint8Array","java":["Yjs.diffUpdate(Uint8Array, Uint8Array): Uint8Array static"]}
+{"id":"(module).diffUpdateV2","status":"simplified","reasons":["class-value"],"ts":"diffUpdateV2(update: Uint8Array, sv: Uint8Array, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2 | undefined, YEncoder?: typeof UpdateEncoderV2 | typeof UpdateEncoderV1 | undefined) => Uint8Array","java":["Yjs.diffUpdateV2(Uint8Array, Uint8Array): Uint8Array static","Yjs.diffUpdateV2(Uint8Array, Uint8Array, JSFunction): Uint8Array static","Yjs.diffUpdateV2(Uint8Array, Uint8Array, JSFunction, JSFunction): Uint8Array static"]}
+{"id":"(module).emptySnapshot","status":"generated","ts":"readonly emptySnapshot: Snapshot","java":["Yjs.emptySnapshot(): Snapshot static"]}
+{"id":"(module).encodeRelativePosition","status":"generated","ts":"encodeRelativePosition(rpos: RelativePosition) => Uint8Array","java":["Yjs.encodeRelativePosition(RelativePosition): Uint8Array static"]}
+{"id":"(module).encodeSnapshot","status":"generated","ts":"encodeSnapshot(snapshot: Snapshot) => Uint8Array","java":["Yjs.encodeSnapshot(Snapshot): Uint8Array static"]}
+{"id":"(module).encodeSnapshotV2","status":"generated","ts":"encodeSnapshotV2(snapshot: Snapshot, encoder?: DSEncoderV1 | DSEncoderV2 | undefined) => Uint8Array","java":["Yjs.encodeSnapshotV2(Snapshot): Uint8Array static","Yjs.encodeSnapshotV2(Snapshot, DSEncoderV1): Uint8Array static","Yjs.encodeSnapshotV2(Snapshot, DSEncoderV2): Uint8Array static"]}
+{"id":"(module).encodeStateAsUpdate","status":"generated","ts":"encodeStateAsUpdate(doc: Doc, encodedTargetStateVector?: Uint8Array | undefined) => Uint8Array","java":["Yjs.encodeStateAsUpdate(Doc): Uint8Array static","Yjs.encodeStateAsUpdate(Doc, Uint8Array): Uint8Array static"]}
+{"id":"(module).encodeStateAsUpdateV2","status":"generated","ts":"encodeStateAsUpdateV2(doc: Doc, encodedTargetStateVector?: Uint8Array | undefined, encoder?: UpdateEncoderV2 | UpdateEncoderV1 | undefined) => Uint8Array","java":["Yjs.encodeStateAsUpdateV2(Doc): Uint8Array static","Yjs.encodeStateAsUpdateV2(Doc, Uint8Array): Uint8Array static","Yjs.encodeStateAsUpdateV2(Doc, Uint8Array, UpdateEncoderV2): Uint8Array static","Yjs.encodeStateAsUpdateV2(Doc, Uint8Array, UpdateEncoderV1): Uint8Array static"]}
+{"id":"(module).encodeStateVector","status":"generated","ts":"encodeStateVector(doc: Doc | Map<number, number>) => Uint8Array","java":["Yjs.encodeStateVector(Doc): Uint8Array static","Yjs.encodeStateVector(JSMap<JSNumber, JSNumber>): Uint8Array static"]}
+{"id":"(module).encodeStateVectorFromUpdate","status":"generated","ts":"encodeStateVectorFromUpdate(update: Uint8Array) => Uint8Array","java":["Yjs.encodeStateVectorFromUpdate(Uint8Array): Uint8Array static"]}
+{"id":"(module).encodeStateVectorFromUpdateV2","status":"simplified","reasons":["class-value"],"ts":"encodeStateVectorFromUpdateV2(update: Uint8Array, YEncoder?: typeof DSEncoderV1 | typeof DSEncoderV2, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2) => Uint8Array","java":["Yjs.encodeStateVectorFromUpdateV2(Uint8Array): Uint8Array static","Yjs.encodeStateVectorFromUpdateV2(Uint8Array, JSFunction): Uint8Array static","Yjs.encodeStateVectorFromUpdateV2(Uint8Array, JSFunction, JSFunction): Uint8Array static"]}
+{"id":"(module).equalDeleteSets","status":"generated","ts":"equalDeleteSets(ds1: DeleteSet, ds2: DeleteSet) => boolean","java":["Yjs.equalDeleteSets(DeleteSet, DeleteSet): boolean static"]}
+{"id":"(module).equalSnapshots","status":"generated","ts":"equalSnapshots(snap1: Snapshot, snap2: Snapshot) => boolean","java":["Yjs.equalSnapshots(Snapshot, Snapshot): boolean static"]}
+{"id":"(module).findIndexSS","status":"simplified","reasons":["union-in-type-argument"],"ts":"findIndexSS(structs: Array<Item | GC>, clock: number) => number","java":["Yjs.findIndexSS(JSArray<?>, int): int static"]}
+{"id":"(module).findRootTypeKey","status":"generated","ts":"findRootTypeKey(type: AbstractType<any>) => string","java":["Yjs.findRootTypeKey(AbstractType<?>): String static"]}
+{"id":"(module).getItem","status":"generated","ts":"getItem(arg0: StructStore, arg1: ID) => Item","java":["Yjs.getItem(StructStore, ID): Item static"]}
+{"id":"(module).getItemCleanEnd","status":"generated","ts":"getItemCleanEnd(transaction: Transaction, store: StructStore, id: ID) => Item","java":["Yjs.getItemCleanEnd(Transaction, StructStore, ID): Item static"]}
+{"id":"(module).getItemCleanStart","status":"generated","ts":"getItemCleanStart(transaction: Transaction, id: ID) => Item","java":["Yjs.getItemCleanStart(Transaction, ID): Item static"]}
+{"id":"(module).getState","status":"generated","ts":"getState(store: StructStore, client: number) => number","java":["Yjs.getState(StructStore, double): double static"]}
+{"id":"(module).getTypeChildren","status":"generated","ts":"getTypeChildren(t: AbstractType<any>) => Array<Item>","java":["Yjs.getTypeChildren(AbstractType<?>): JSArray<Item> static"]}
+{"id":"(module).isDeleted","status":"generated","ts":"isDeleted(ds: DeleteSet, id: ID) => boolean","java":["Yjs.isDeleted(DeleteSet, ID): boolean static"]}
+{"id":"(module).isParentOf","status":"generated","ts":"isParentOf(parent: AbstractType<any>, child: Item | null) => boolean","java":["Yjs.isParentOf(AbstractType<?>, Item): boolean static"]}
+{"id":"(module).iterateDeletedStructs","status":"generated","ts":"iterateDeletedStructs(transaction: Transaction, ds: DeleteSet, f: (arg0: GC | Item) => void) => void","java":["Yjs.iterateDeletedStructs(Transaction, DeleteSet, YjsIterateDeletedStructsF): void static"]}
+{"id":"(module).logType","status":"generated","ts":"logType(type: AbstractType<any>) => void","java":["Yjs.logType(AbstractType<?>): void static"]}
+{"id":"(module).logUpdate","status":"generated","ts":"logUpdate(update: Uint8Array) => void","java":["Yjs.logUpdate(Uint8Array): void static"]}
+{"id":"(module).logUpdateV2","status":"simplified","reasons":["class-value"],"ts":"logUpdateV2(update: Uint8Array, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2 | undefined) => void","java":["Yjs.logUpdateV2(Uint8Array): void static","Yjs.logUpdateV2(Uint8Array, JSFunction): void static"]}
+{"id":"(module).mergeDeleteSets","status":"generated","ts":"mergeDeleteSets(dss: Array<DeleteSet>) => DeleteSet","java":["Yjs.mergeDeleteSets(JSArray<DeleteSet>): DeleteSet static"]}
+{"id":"(module).mergeUpdates","status":"generated","ts":"mergeUpdates(updates: Array<Uint8Array>) => Uint8Array","java":["Yjs.mergeUpdates(JSArray<Uint8Array>): Uint8Array static"]}
+{"id":"(module).mergeUpdatesV2","status":"simplified","reasons":["class-value"],"ts":"mergeUpdatesV2(updates: Array<Uint8Array>, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2 | undefined, YEncoder?: typeof UpdateEncoderV2 | typeof UpdateEncoderV1 | undefined) => Uint8Array","java":["Yjs.mergeUpdatesV2(JSArray<Uint8Array>): Uint8Array static","Yjs.mergeUpdatesV2(JSArray<Uint8Array>, JSFunction): Uint8Array static","Yjs.mergeUpdatesV2(JSArray<Uint8Array>, JSFunction, JSFunction): Uint8Array static"]}
+{"id":"(module).obfuscateUpdate","status":"generated","ts":"obfuscateUpdate(update: Uint8Array, opts?: ObfuscatorOptions | undefined) => Uint8Array","java":["Yjs.obfuscateUpdate(Uint8Array): Uint8Array static","Yjs.obfuscateUpdate(Uint8Array, ObfuscatorOptions): Uint8Array static"]}
+{"id":"(module).obfuscateUpdateV2","status":"generated","ts":"obfuscateUpdateV2(update: Uint8Array, opts?: ObfuscatorOptions | undefined) => Uint8Array","java":["Yjs.obfuscateUpdateV2(Uint8Array): Uint8Array static","Yjs.obfuscateUpdateV2(Uint8Array, ObfuscatorOptions): Uint8Array static"]}
+{"id":"(module).parseUpdateMeta","status":"generated","ts":"parseUpdateMeta(update: Uint8Array) => { from: Map<number, number>; to: Map<number, number> }","java":["Yjs.parseUpdateMeta(Uint8Array): YjsParseUpdateMeta static"]}
+{"id":"(module).parseUpdateMetaV2","status":"simplified","reasons":["class-value"],"ts":"parseUpdateMetaV2(update: Uint8Array, YDecoder?: typeof UpdateDecoderV1 | typeof UpdateDecoderV2) => { from: Map<number, number>; to: Map<number, number> }","java":["Yjs.parseUpdateMetaV2(Uint8Array): YjsParseUpdateMetaV2 static","Yjs.parseUpdateMetaV2(Uint8Array, JSFunction): YjsParseUpdateMetaV2 static"]}
+{"id":"(module).readUpdate","status":"simplified","reasons":["unresolved:lib0/decoding#Decoder"],"ts":"readUpdate(decoder: Decoder, ydoc: Doc, transactionOrigin?: any) => void","java":["Yjs.readUpdate(JSObject, Doc): void static","Yjs.readUpdate(JSObject, Doc, JSObject): void static"]}
+{"id":"(module).readUpdateV2","status":"simplified","reasons":["unresolved:lib0/decoding#Decoder"],"ts":"readUpdateV2(decoder: Decoder, ydoc: Doc, transactionOrigin?: any, structDecoder?: UpdateDecoderV1 | UpdateDecoderV2 | undefined) => void","java":["Yjs.readUpdateV2(JSObject, Doc): void static","Yjs.readUpdateV2(JSObject, Doc, JSObject): void static","Yjs.readUpdateV2(JSObject, Doc, JSObject, UpdateDecoderV1): void static","Yjs.readUpdateV2(JSObject, Doc, JSObject, UpdateDecoderV2): void static"]}
+{"id":"(module).relativePositionToJSON","status":"generated","ts":"relativePositionToJSON(rpos: RelativePosition) => any","java":["Yjs.relativePositionToJSON(RelativePosition): JSObject static"]}
+{"id":"(module).snapshot","status":"generated","ts":"snapshot(doc: Doc) => Snapshot","java":["Yjs.snapshot(Doc): Snapshot static"]}
+{"id":"(module).snapshotContainsUpdate","status":"generated","ts":"snapshotContainsUpdate(snapshot: Snapshot, update: Uint8Array) => boolean","java":["Yjs.snapshotContainsUpdate(Snapshot, Uint8Array): boolean static"]}
+{"id":"(module).transact","status":"generated","ts":"transact<T>(doc: Doc, f: (arg0: Transaction) => T, origin?: any, local?: boolean) => T","java":["Yjs.transact(Doc, YjsTransactF<T>): T static","Yjs.transact(Doc, YjsTransactF<T>, JSObject): T static","Yjs.transact(Doc, YjsTransactF<T>, JSObject, boolean): T static"]}
+{"id":"(module).tryGc","status":"generated","ts":"tryGc(ds: DeleteSet, store: StructStore, gcFilter: (arg0: Item) => boolean) => void","java":["Yjs.tryGc(DeleteSet, StructStore, YjsTryGcGcFilter): void static"]}
+{"id":"(module).typeListToArraySnapshot","status":"generated","ts":"typeListToArraySnapshot(type: AbstractType<any>, snapshot: Snapshot) => Array<any>","java":["Yjs.typeListToArraySnapshot(AbstractType<?>, Snapshot): JSArray<JSObject> static"]}
+{"id":"(module).typeMapGetAllSnapshot","status":"simplified","reasons":["union-in-type-argument"],"ts":"typeMapGetAllSnapshot(parent: AbstractType<any>, snapshot: Snapshot) => { [x: string]: { [x: string]: any } | number | null | Array<any> | string | Uint8Array | AbstractType<any> | undefined }","java":["Yjs.typeMapGetAllSnapshot(AbstractType<?>, Snapshot): JSRecord<JSObject> static"]}
+{"id":"(module).typeMapGetSnapshot","status":"generated","ts":"typeMapGetSnapshot(parent: AbstractType<any>, key: string, snapshot: Snapshot) => { [x: string]: any } | number | null | Array<any> | string | Uint8Array | AbstractType<any> | undefined","java":["Yjs.typeMapGetSnapshot(AbstractType<?>, String, Snapshot): AbstractTypeOrArrayOrNumberOrRecordOrStringOrUint8Array static"]}
+{"id":"AbsolutePosition","status":"generated","java":["teavmfans.ts.yjs.AbsolutePosition"],"line":60}
+{"id":"AbsolutePosition.assoc","status":"generated","ts":"assoc: number","java":["AbsolutePosition.assoc(): int","AbsolutePosition.assoc(int): void"]}
+{"id":"AbsolutePosition.index","status":"generated","ts":"index: number","java":["AbsolutePosition.index(): int","AbsolutePosition.index(int): void"]}
+{"id":"AbsolutePosition.new","status":"generated","ts":"new (type: AbstractType<any>, index: number, assoc?: number | undefined) => any","java":["AbsolutePosition(AbstractType<?>, int)","AbsolutePosition(AbstractType<?>, int, int)"]}
+{"id":"AbsolutePosition.type","status":"generated","ts":"type: AbstractType<any>","java":["AbsolutePosition.type(): AbstractType<JSObject>","AbsolutePosition.type(AbstractType<?>): void"]}
+{"id":"AbstractConnector","status":"simplified","reasons":["mapped-type"],"accepted":"the events are a type parameter of the base class","java":["teavmfans.ts.yjs.AbstractConnector"],"line":9}
+{"id":"AbstractConnector.awareness","status":"generated","ts":"awareness: any","java":["AbstractConnector.awareness(): JSObject","AbstractConnector.awareness(JSObject): void"]}
+{"id":"AbstractConnector.doc","status":"generated","ts":"doc: Doc","java":["AbstractConnector.doc(): Doc","AbstractConnector.doc(Doc): void"]}
+{"id":"AbstractConnector.new","status":"generated","ts":"new (ydoc: Doc, awareness: any) => any","java":["AbstractConnector(Doc, JSObject)"]}
+{"id":"AbstractContent","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.AbstractContent"],"line":152}
+{"id":"AbstractContent.copy","status":"generated","ts":"copy() => AbstractContent","java":["AbstractContent.copy(): AbstractContent"]}
+{"id":"AbstractContent.delete","status":"generated","ts":"delete(_transaction: Transaction) => void","java":["AbstractContent.delete(Transaction): void"]}
+{"id":"AbstractContent.gc","status":"generated","ts":"gc(_store: StructStore) => void","java":["AbstractContent.gc(StructStore): void"]}
+{"id":"AbstractContent.getContent","status":"generated","ts":"getContent() => Array<any>","java":["AbstractContent.getContent(): JSArray<JSObject>"]}
+{"id":"AbstractContent.getLength","status":"generated","ts":"getLength() => number","java":["AbstractContent.getLength(): int"]}
+{"id":"AbstractContent.getRef","status":"generated","ts":"getRef() => number","java":["AbstractContent.getRef(): int"]}
+{"id":"AbstractContent.integrate","status":"generated","ts":"integrate(_transaction: Transaction, _item: Item) => void","java":["AbstractContent.integrate(Transaction, Item): void"]}
+{"id":"AbstractContent.isCountable","status":"generated","ts":"isCountable() => boolean","java":["AbstractContent.isCountable(): boolean"]}
+{"id":"AbstractContent.mergeWith","status":"generated","ts":"mergeWith(_right: AbstractContent) => boolean","java":["AbstractContent.mergeWith(AbstractContent): boolean"]}
+{"id":"AbstractContent.splice","status":"generated","ts":"splice(_offset: number) => AbstractContent","java":["AbstractContent.splice(int): AbstractContent"]}
+{"id":"AbstractContent.write","status":"generated","ts":"write(_encoder: UpdateEncoderV1 | UpdateEncoderV2, _offset: number) => void","java":["AbstractContent.write(UpdateEncoderV1, int): void","AbstractContent.write(UpdateEncoderV2, int): void"]}
+{"id":"AbstractStruct","status":"generated","java":["teavmfans.ts.yjs.AbstractStruct"],"line":1}
+{"id":"AbstractStruct.deleted","status":"generated","ts":"get deleted(): boolean","java":["AbstractStruct.deleted(): boolean"]}
+{"id":"AbstractStruct.id","status":"generated","ts":"id: ID","java":["AbstractStruct.id(): ID","AbstractStruct.id(ID): void"]}
+{"id":"AbstractStruct.integrate","status":"generated","ts":"integrate(transaction: Transaction, offset: number) => void","java":["AbstractStruct.integrate(Transaction, int): void"]}
+{"id":"AbstractStruct.length","status":"generated","ts":"length: number","java":["AbstractStruct.length(): int","AbstractStruct.length(int): void"]}
+{"id":"AbstractStruct.mergeWith","status":"generated","ts":"mergeWith(right: AbstractStruct) => boolean","java":["AbstractStruct.mergeWith(AbstractStruct): boolean"]}
+{"id":"AbstractStruct.new","status":"generated","ts":"new (id: ID, length: number) => any","java":["AbstractStruct(ID, int)"]}
+{"id":"AbstractStruct.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number, encodingRef: number) => void","java":["AbstractStruct.write(UpdateEncoderV1, int, int): void","AbstractStruct.write(UpdateEncoderV2, int, int): void"]}
+{"id":"AbstractType","status":"generated","java":["teavmfans.ts.yjs.AbstractType"],"line":20}
+{"id":"AbstractType._callObserver","status":"generated","ts":"_callObserver(transaction: Transaction, _parentSubs: Set<null | string>) => void","java":["AbstractType._callObserver(Transaction, JSSet<JSString>): void"]}
+{"id":"AbstractType._copy","status":"generated","ts":"_copy() => AbstractType<EventType>","java":["AbstractType._copy(): AbstractType<TEventType>"]}
+{"id":"AbstractType._dEH","status":"generated","ts":"_dEH: EventHandler<Array<YEvent<any>>, Transaction>","java":["AbstractType._dEH(): EventHandler<JSArray<YEvent<JSObject>>, Transaction>","AbstractType._dEH(EventHandler<? extends JSArray<? extends YEvent<?>>, Transaction>): void"]}
+{"id":"AbstractType._eH","status":"generated","ts":"_eH: EventHandler<EventType, Transaction>","java":["AbstractType._eH(): EventHandler<TEventType, Transaction>","AbstractType._eH(EventHandler<TEventType, Transaction>): void"]}
+{"id":"AbstractType._first","status":"generated","ts":"get _first(): Item | null","java":["AbstractType._first(): Item"]}
+{"id":"AbstractType._integrate","status":"generated","ts":"_integrate(y: Doc, item: Item | null) => void","java":["AbstractType._integrate(Doc, Item): void"]}
+{"id":"AbstractType._item","status":"generated","ts":"_item: Item | null","java":["AbstractType._item(): Item","AbstractType._item(Item): void"]}
+{"id":"AbstractType._length","status":"generated","ts":"_length: number","java":["AbstractType._length(): int","AbstractType._length(int): void"]}
+{"id":"AbstractType._map","status":"generated","ts":"_map: Map<string, Item>","java":["AbstractType._map(): JSMap<JSString, Item>","AbstractType._map(JSMap<JSString, Item>): void"]}
+{"id":"AbstractType._searchMarker","status":"generated","ts":"_searchMarker: null | Array<ArraySearchMarker>","java":["AbstractType._searchMarker(): JSArray<ArraySearchMarker>","AbstractType._searchMarker(JSArray<ArraySearchMarker>): void"]}
+{"id":"AbstractType._start","status":"generated","ts":"_start: Item | null","java":["AbstractType._start(): Item","AbstractType._start(Item): void"]}
+{"id":"AbstractType._write","status":"generated","ts":"_write(_encoder: UpdateEncoderV1 | UpdateEncoderV2) => void","java":["AbstractType._write(UpdateEncoderV1): void","AbstractType._write(UpdateEncoderV2): void"]}
+{"id":"AbstractType.clone","status":"generated","ts":"clone() => AbstractType<EventType>","java":["AbstractType.clone(): AbstractType<TEventType>"]}
+{"id":"AbstractType.doc","status":"generated","ts":"doc: Doc | null","java":["AbstractType.doc(): Doc","AbstractType.doc(Doc): void"]}
+{"id":"AbstractType.observe","status":"generated","ts":"observe(f: (arg0: EventType, arg1: Transaction) => void) => void","java":["AbstractType.observe(AbstractTypeObserveF<TEventType>): void"]}
+{"id":"AbstractType.observeDeep","status":"generated","ts":"observeDeep(f: (arg0: Array<YEvent<any>>, arg1: Transaction) => void) => void","java":["AbstractType.observeDeep(AbstractTypeObserveDeepF): void"]}
+{"id":"AbstractType.parent","status":"generated","ts":"get parent(): AbstractType<any> | null","java":["AbstractType.parent(): AbstractType<JSObject>"]}
+{"id":"AbstractType.toJSON","status":"generated","ts":"toJSON() => any","java":["AbstractType.toJSON(): JSObject"]}
+{"id":"AbstractType.unobserve","status":"generated","ts":"unobserve(f: (arg0: EventType, arg1: Transaction) => void) => void","java":["AbstractType.unobserve(AbstractTypeObserveF<TEventType>): void"]}
+{"id":"AbstractType.unobserveDeep","status":"generated","ts":"unobserveDeep(f: (arg0: Array<YEvent<any>>, arg1: Transaction) => void) => void","java":["AbstractType.unobserveDeep(AbstractTypeObserveDeepF): void"]}
+{"id":"AbstractTypeObserveDeepF","status":"generated","ts":"(arg0: Array<YEvent<any>>, arg1: Transaction) => void","java":["teavmfans.ts.yjs.AbstractTypeObserveDeepF"]}
+{"id":"AbstractTypeObserveF","status":"generated","ts":"(arg0: EventType, arg1: Transaction) => void","java":["teavmfans.ts.yjs.AbstractTypeObserveF"]}
+{"id":"ArraySearchMarker","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.ArraySearchMarker"],"line":2}
+{"id":"ArraySearchMarker.index","status":"generated","ts":"index: number","java":["ArraySearchMarker.index(): int","ArraySearchMarker.index(int): void"]}
+{"id":"ArraySearchMarker.p","status":"generated","ts":"p: Item","java":["ArraySearchMarker.p(): Item","ArraySearchMarker.p(Item): void"]}
+{"id":"ArraySearchMarker.timestamp","status":"generated","ts":"timestamp: number","java":["ArraySearchMarker.timestamp(): int","ArraySearchMarker.timestamp(int): void"]}
+{"id":"CSS_Selector","status":"generated","ts":"string","line":239}
+{"id":"ContentAny","status":"generated","java":["teavmfans.ts.yjs.ContentAny"],"line":1}
+{"id":"ContentAny.arr","status":"generated","ts":"arr: Array<any>","java":["ContentAny.arr(): JSArray<JSObject>","ContentAny.arr(JSArray<?>): void"]}
+{"id":"ContentAny.copy","status":"generated","ts":"copy() => ContentAny","java":["ContentAny.copy(): ContentAny"]}
+{"id":"ContentAny.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentAny.delete(Transaction): void"]}
+{"id":"ContentAny.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentAny.gc(StructStore): void"]}
+{"id":"ContentAny.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentAny.getContent(): JSArray<JSObject>"]}
+{"id":"ContentAny.getLength","status":"generated","ts":"getLength() => number","java":["ContentAny.getLength(): int"]}
+{"id":"ContentAny.getRef","status":"generated","ts":"getRef() => number","java":["ContentAny.getRef(): int"]}
+{"id":"ContentAny.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentAny.integrate(Transaction, Item): void"]}
+{"id":"ContentAny.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentAny.isCountable(): boolean"]}
+{"id":"ContentAny.mergeWith","status":"generated","ts":"mergeWith(right: ContentAny) => boolean","java":["ContentAny.mergeWith(ContentAny): boolean"]}
+{"id":"ContentAny.new","status":"generated","ts":"new (arr: Array<any>) => any","java":["ContentAny(JSArray<?>)"]}
+{"id":"ContentAny.splice","status":"generated","ts":"splice(offset: number) => ContentAny","java":["ContentAny.splice(int): ContentAny"]}
+{"id":"ContentAny.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentAny.write(UpdateEncoderV1, int): void","ContentAny.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentBinary","status":"generated","java":["teavmfans.ts.yjs.ContentBinary"],"line":1}
+{"id":"ContentBinary.content","status":"generated","ts":"content: Uint8Array","java":["ContentBinary.content(): Uint8Array","ContentBinary.content(Uint8Array): void"]}
+{"id":"ContentBinary.copy","status":"generated","ts":"copy() => ContentBinary","java":["ContentBinary.copy(): ContentBinary"]}
+{"id":"ContentBinary.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentBinary.delete(Transaction): void"]}
+{"id":"ContentBinary.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentBinary.gc(StructStore): void"]}
+{"id":"ContentBinary.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentBinary.getContent(): JSArray<JSObject>"]}
+{"id":"ContentBinary.getLength","status":"generated","ts":"getLength() => number","java":["ContentBinary.getLength(): int"]}
+{"id":"ContentBinary.getRef","status":"generated","ts":"getRef() => number","java":["ContentBinary.getRef(): int"]}
+{"id":"ContentBinary.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentBinary.integrate(Transaction, Item): void"]}
+{"id":"ContentBinary.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentBinary.isCountable(): boolean"]}
+{"id":"ContentBinary.mergeWith","status":"generated","ts":"mergeWith(right: ContentBinary) => boolean","java":["ContentBinary.mergeWith(ContentBinary): boolean"]}
+{"id":"ContentBinary.new","status":"generated","ts":"new (content: Uint8Array) => any","java":["ContentBinary(Uint8Array)"]}
+{"id":"ContentBinary.splice","status":"generated","ts":"splice(offset: number) => ContentBinary","java":["ContentBinary.splice(int): ContentBinary"]}
+{"id":"ContentBinary.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentBinary.write(UpdateEncoderV1, int): void","ContentBinary.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentDeleted","status":"generated","java":["teavmfans.ts.yjs.ContentDeleted"],"line":1}
+{"id":"ContentDeleted.copy","status":"generated","ts":"copy() => ContentDeleted","java":["ContentDeleted.copy(): ContentDeleted"]}
+{"id":"ContentDeleted.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentDeleted.delete(Transaction): void"]}
+{"id":"ContentDeleted.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentDeleted.gc(StructStore): void"]}
+{"id":"ContentDeleted.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentDeleted.getContent(): JSArray<JSObject>"]}
+{"id":"ContentDeleted.getLength","status":"generated","ts":"getLength() => number","java":["ContentDeleted.getLength(): int"]}
+{"id":"ContentDeleted.getRef","status":"generated","ts":"getRef() => number","java":["ContentDeleted.getRef(): int"]}
+{"id":"ContentDeleted.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentDeleted.integrate(Transaction, Item): void"]}
+{"id":"ContentDeleted.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentDeleted.isCountable(): boolean"]}
+{"id":"ContentDeleted.len","status":"generated","ts":"len: number","java":["ContentDeleted.len(): int","ContentDeleted.len(int): void"]}
+{"id":"ContentDeleted.mergeWith","status":"generated","ts":"mergeWith(right: ContentDeleted) => boolean","java":["ContentDeleted.mergeWith(ContentDeleted): boolean"]}
+{"id":"ContentDeleted.new","status":"generated","ts":"new (len: number) => any","java":["ContentDeleted(int)"]}
+{"id":"ContentDeleted.splice","status":"generated","ts":"splice(offset: number) => ContentDeleted","java":["ContentDeleted.splice(int): ContentDeleted"]}
+{"id":"ContentDeleted.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentDeleted.write(UpdateEncoderV1, int): void","ContentDeleted.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentDoc","status":"generated","java":["teavmfans.ts.yjs.ContentDoc"],"line":4}
+{"id":"ContentDoc.copy","status":"generated","ts":"copy() => ContentDoc","java":["ContentDoc.copy(): ContentDoc"]}
+{"id":"ContentDoc.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentDoc.delete(Transaction): void"]}
+{"id":"ContentDoc.doc","status":"generated","ts":"doc: Doc","java":["ContentDoc.doc(): Doc","ContentDoc.doc(Doc): void"]}
+{"id":"ContentDoc.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentDoc.gc(StructStore): void"]}
+{"id":"ContentDoc.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentDoc.getContent(): JSArray<JSObject>"]}
+{"id":"ContentDoc.getLength","status":"generated","ts":"getLength() => number","java":["ContentDoc.getLength(): int"]}
+{"id":"ContentDoc.getRef","status":"generated","ts":"getRef() => number","java":["ContentDoc.getRef(): int"]}
+{"id":"ContentDoc.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentDoc.integrate(Transaction, Item): void"]}
+{"id":"ContentDoc.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentDoc.isCountable(): boolean"]}
+{"id":"ContentDoc.mergeWith","status":"generated","ts":"mergeWith(right: ContentDoc) => boolean","java":["ContentDoc.mergeWith(ContentDoc): boolean"]}
+{"id":"ContentDoc.new","status":"generated","ts":"new (doc: Doc) => any","java":["ContentDoc(Doc)"]}
+{"id":"ContentDoc.opts","status":"generated","ts":"opts: any","java":["ContentDoc.opts(): JSObject","ContentDoc.opts(JSObject): void"]}
+{"id":"ContentDoc.splice","status":"generated","ts":"splice(offset: number) => ContentDoc","java":["ContentDoc.splice(int): ContentDoc"]}
+{"id":"ContentDoc.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentDoc.write(UpdateEncoderV1, int): void","ContentDoc.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentEmbed","status":"generated","java":["teavmfans.ts.yjs.ContentEmbed"],"line":4}
+{"id":"ContentEmbed.copy","status":"generated","ts":"copy() => ContentEmbed","java":["ContentEmbed.copy(): ContentEmbed"]}
+{"id":"ContentEmbed.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentEmbed.delete(Transaction): void"]}
+{"id":"ContentEmbed.embed","status":"generated","ts":"embed: Object","java":["ContentEmbed.embed(): JSObject","ContentEmbed.embed(JSObject): void"]}
+{"id":"ContentEmbed.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentEmbed.gc(StructStore): void"]}
+{"id":"ContentEmbed.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentEmbed.getContent(): JSArray<JSObject>"]}
+{"id":"ContentEmbed.getLength","status":"generated","ts":"getLength() => number","java":["ContentEmbed.getLength(): int"]}
+{"id":"ContentEmbed.getRef","status":"generated","ts":"getRef() => number","java":["ContentEmbed.getRef(): int"]}
+{"id":"ContentEmbed.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentEmbed.integrate(Transaction, Item): void"]}
+{"id":"ContentEmbed.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentEmbed.isCountable(): boolean"]}
+{"id":"ContentEmbed.mergeWith","status":"generated","ts":"mergeWith(right: ContentEmbed) => boolean","java":["ContentEmbed.mergeWith(ContentEmbed): boolean"]}
+{"id":"ContentEmbed.new","status":"generated","ts":"new (embed: Object) => any","java":["ContentEmbed(JSObject)"]}
+{"id":"ContentEmbed.splice","status":"generated","ts":"splice(offset: number) => ContentEmbed","java":["ContentEmbed.splice(int): ContentEmbed"]}
+{"id":"ContentEmbed.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentEmbed.write(UpdateEncoderV1, int): void","ContentEmbed.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentFormat","status":"generated","java":["teavmfans.ts.yjs.ContentFormat"],"line":4}
+{"id":"ContentFormat.copy","status":"generated","ts":"copy() => ContentFormat","java":["ContentFormat.copy(): ContentFormat"]}
+{"id":"ContentFormat.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentFormat.delete(Transaction): void"]}
+{"id":"ContentFormat.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentFormat.gc(StructStore): void"]}
+{"id":"ContentFormat.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentFormat.getContent(): JSArray<JSObject>"]}
+{"id":"ContentFormat.getLength","status":"generated","ts":"getLength() => number","java":["ContentFormat.getLength(): int"]}
+{"id":"ContentFormat.getRef","status":"generated","ts":"getRef() => number","java":["ContentFormat.getRef(): int"]}
+{"id":"ContentFormat.integrate","status":"generated","ts":"integrate(_transaction: Transaction, item: Item) => void","java":["ContentFormat.integrate(Transaction, Item): void"]}
+{"id":"ContentFormat.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentFormat.isCountable(): boolean"]}
+{"id":"ContentFormat.key","status":"generated","ts":"key: string","java":["ContentFormat.key(): String","ContentFormat.key(String): void"]}
+{"id":"ContentFormat.mergeWith","status":"generated","ts":"mergeWith(_right: ContentFormat) => boolean","java":["ContentFormat.mergeWith(ContentFormat): boolean"]}
+{"id":"ContentFormat.new","status":"generated","ts":"new (key: string, value: Object) => any","java":["ContentFormat(String, JSObject)"]}
+{"id":"ContentFormat.splice","status":"generated","ts":"splice(_offset: number) => ContentFormat","java":["ContentFormat.splice(int): ContentFormat"]}
+{"id":"ContentFormat.value","status":"generated","ts":"value: Object","java":["ContentFormat.value(): JSObject","ContentFormat.value(JSObject): void"]}
+{"id":"ContentFormat.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentFormat.write(UpdateEncoderV1, int): void","ContentFormat.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentJSON","status":"generated","java":["teavmfans.ts.yjs.ContentJSON"],"line":4}
+{"id":"ContentJSON.arr","status":"generated","ts":"arr: Array<any>","java":["ContentJSON.arr(): JSArray<JSObject>","ContentJSON.arr(JSArray<?>): void"]}
+{"id":"ContentJSON.copy","status":"generated","ts":"copy() => ContentJSON","java":["ContentJSON.copy(): ContentJSON"]}
+{"id":"ContentJSON.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentJSON.delete(Transaction): void"]}
+{"id":"ContentJSON.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentJSON.gc(StructStore): void"]}
+{"id":"ContentJSON.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentJSON.getContent(): JSArray<JSObject>"]}
+{"id":"ContentJSON.getLength","status":"generated","ts":"getLength() => number","java":["ContentJSON.getLength(): int"]}
+{"id":"ContentJSON.getRef","status":"generated","ts":"getRef() => number","java":["ContentJSON.getRef(): int"]}
+{"id":"ContentJSON.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentJSON.integrate(Transaction, Item): void"]}
+{"id":"ContentJSON.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentJSON.isCountable(): boolean"]}
+{"id":"ContentJSON.mergeWith","status":"generated","ts":"mergeWith(right: ContentJSON) => boolean","java":["ContentJSON.mergeWith(ContentJSON): boolean"]}
+{"id":"ContentJSON.new","status":"generated","ts":"new (arr: Array<any>) => any","java":["ContentJSON(JSArray<?>)"]}
+{"id":"ContentJSON.splice","status":"generated","ts":"splice(offset: number) => ContentJSON","java":["ContentJSON.splice(int): ContentJSON"]}
+{"id":"ContentJSON.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentJSON.write(UpdateEncoderV1, int): void","ContentJSON.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentString","status":"generated","java":["teavmfans.ts.yjs.ContentString"],"line":4}
+{"id":"ContentString.copy","status":"generated","ts":"copy() => ContentString","java":["ContentString.copy(): ContentString"]}
+{"id":"ContentString.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentString.delete(Transaction): void"]}
+{"id":"ContentString.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentString.gc(StructStore): void"]}
+{"id":"ContentString.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentString.getContent(): JSArray<JSObject>"]}
+{"id":"ContentString.getLength","status":"generated","ts":"getLength() => number","java":["ContentString.getLength(): int"]}
+{"id":"ContentString.getRef","status":"generated","ts":"getRef() => number","java":["ContentString.getRef(): int"]}
+{"id":"ContentString.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentString.integrate(Transaction, Item): void"]}
+{"id":"ContentString.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentString.isCountable(): boolean"]}
+{"id":"ContentString.mergeWith","status":"generated","ts":"mergeWith(right: ContentString) => boolean","java":["ContentString.mergeWith(ContentString): boolean"]}
+{"id":"ContentString.new","status":"generated","ts":"new (str: string) => any","java":["ContentString(String)"]}
+{"id":"ContentString.splice","status":"generated","ts":"splice(offset: number) => ContentString","java":["ContentString.splice(int): ContentString"]}
+{"id":"ContentString.str","status":"generated","ts":"str: string","java":["ContentString.str(): String","ContentString.str(String): void"]}
+{"id":"ContentString.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentString.write(UpdateEncoderV1, int): void","ContentString.write(UpdateEncoderV2, int): void"]}
+{"id":"ContentType","status":"generated","java":["teavmfans.ts.yjs.ContentType"],"line":16}
+{"id":"ContentType.copy","status":"generated","ts":"copy() => ContentType","java":["ContentType.copy(): ContentType"]}
+{"id":"ContentType.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["ContentType.delete(Transaction): void"]}
+{"id":"ContentType.gc","status":"generated","ts":"gc(store: StructStore) => void","java":["ContentType.gc(StructStore): void"]}
+{"id":"ContentType.getContent","status":"generated","ts":"getContent() => Array<any>","java":["ContentType.getContent(): JSArray<JSObject>"]}
+{"id":"ContentType.getLength","status":"generated","ts":"getLength() => number","java":["ContentType.getLength(): int"]}
+{"id":"ContentType.getRef","status":"generated","ts":"getRef() => number","java":["ContentType.getRef(): int"]}
+{"id":"ContentType.integrate","status":"generated","ts":"integrate(transaction: Transaction, item: Item) => void","java":["ContentType.integrate(Transaction, Item): void"]}
+{"id":"ContentType.isCountable","status":"generated","ts":"isCountable() => boolean","java":["ContentType.isCountable(): boolean"]}
+{"id":"ContentType.mergeWith","status":"generated","ts":"mergeWith(right: ContentType) => boolean","java":["ContentType.mergeWith(ContentType): boolean"]}
+{"id":"ContentType.new","status":"generated","ts":"new (type: AbstractType<any>) => any","java":["ContentType(AbstractType<?>)"]}
+{"id":"ContentType.splice","status":"generated","ts":"splice(offset: number) => ContentType","java":["ContentType.splice(int): ContentType"]}
+{"id":"ContentType.type","status":"generated","ts":"type: AbstractType<any>","java":["ContentType.type(): AbstractType<JSObject>","ContentType.type(AbstractType<?>): void"]}
+{"id":"ContentType.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["ContentType.write(UpdateEncoderV1, int): void","ContentType.write(UpdateEncoderV2, int): void"]}
+{"id":"DSDecoderV1","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DSDecoderV1"],"line":1}
+{"id":"DSDecoderV1.readDsClock","status":"generated","ts":"readDsClock() => number","java":["DSDecoderV1.readDsClock(): int"]}
+{"id":"DSDecoderV1.readDsLen","status":"generated","ts":"readDsLen() => number","java":["DSDecoderV1.readDsLen(): int"]}
+{"id":"DSDecoderV1.resetDsCurVal","status":"generated","ts":"resetDsCurVal() => void","java":["DSDecoderV1.resetDsCurVal(): void"]}
+{"id":"DSDecoderV1.restDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#Decoder"],"ts":"restDecoder: Decoder","java":["DSDecoderV1.restDecoder(): JSObject","DSDecoderV1.restDecoder(JSObject): void"]}
+{"id":"DSDecoderV2","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DSDecoderV2"],"line":72}
+{"id":"DSDecoderV2.dsCurrVal","status":"skipped","reasons":["private"],"ts":"private dsCurrVal"}
+{"id":"DSDecoderV2.readDsClock","status":"generated","ts":"readDsClock() => number","java":["DSDecoderV2.readDsClock(): int"]}
+{"id":"DSDecoderV2.readDsLen","status":"generated","ts":"readDsLen() => number","java":["DSDecoderV2.readDsLen(): int"]}
+{"id":"DSDecoderV2.resetDsCurVal","status":"generated","ts":"resetDsCurVal() => void","java":["DSDecoderV2.resetDsCurVal(): void"]}
+{"id":"DSDecoderV2.restDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#Decoder"],"ts":"restDecoder: Decoder","java":["DSDecoderV2.restDecoder(): JSObject","DSDecoderV2.restDecoder(JSObject): void"]}
+{"id":"DSEncoderV1","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DSEncoderV1"],"line":1}
+{"id":"DSEncoderV1.resetDsCurVal","status":"generated","ts":"resetDsCurVal() => void","java":["DSEncoderV1.resetDsCurVal(): void"]}
+{"id":"DSEncoderV1.restEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#Encoder"],"ts":"restEncoder: Encoder","java":["DSEncoderV1.restEncoder(): JSObject","DSEncoderV1.restEncoder(JSObject): void"]}
+{"id":"DSEncoderV1.toUint8Array","status":"generated","ts":"toUint8Array() => Uint8Array","java":["DSEncoderV1.toUint8Array(): Uint8Array"]}
+{"id":"DSEncoderV1.writeDsClock","status":"generated","ts":"writeDsClock(clock: number) => void","java":["DSEncoderV1.writeDsClock(int): void"]}
+{"id":"DSEncoderV1.writeDsLen","status":"generated","ts":"writeDsLen(len: number) => void","java":["DSEncoderV1.writeDsLen(int): void"]}
+{"id":"DSEncoderV2","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DSEncoderV2"],"line":67}
+{"id":"DSEncoderV2.dsCurrVal","status":"generated","ts":"dsCurrVal: number","java":["DSEncoderV2.dsCurrVal(): int","DSEncoderV2.dsCurrVal(int): void"]}
+{"id":"DSEncoderV2.resetDsCurVal","status":"generated","ts":"resetDsCurVal() => void","java":["DSEncoderV2.resetDsCurVal(): void"]}
+{"id":"DSEncoderV2.restEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#Encoder"],"ts":"restEncoder: Encoder","java":["DSEncoderV2.restEncoder(): JSObject","DSEncoderV2.restEncoder(JSObject): void"]}
+{"id":"DSEncoderV2.toUint8Array","status":"generated","ts":"toUint8Array() => Uint8Array","java":["DSEncoderV2.toUint8Array(): Uint8Array"]}
+{"id":"DSEncoderV2.writeDsClock","status":"generated","ts":"writeDsClock(clock: number) => void","java":["DSEncoderV2.writeDsClock(int): void"]}
+{"id":"DSEncoderV2.writeDsLen","status":"generated","ts":"writeDsLen(len: number) => void","java":["DSEncoderV2.writeDsLen(int): void"]}
+{"id":"DeleteItem","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DeleteItem"],"line":1}
+{"id":"DeleteItem.clock","status":"generated","ts":"clock: number","java":["DeleteItem.clock(): int","DeleteItem.clock(int): void"]}
+{"id":"DeleteItem.len","status":"generated","ts":"len: number","java":["DeleteItem.len(): int","DeleteItem.len(int): void"]}
+{"id":"DeleteSet","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.DeleteSet"],"line":23}
+{"id":"DeleteSet.clients","status":"generated","ts":"clients: Map<number, Array<DeleteItem>>","java":["DeleteSet.clients(): JSMap<JSNumber, JSArray<DeleteItem>>","DeleteSet.clients(JSMap<JSNumber, JSArray<DeleteItem>>): void"]}
+{"id":"Doc","status":"simplified","reasons":["mapped-type"],"accepted":"the events are a type parameter of the base class","java":["teavmfans.ts.yjs.Doc"],"line":31}
+{"id":"Doc._item","status":"generated","ts":"_item: Item | null","java":["Doc._item(): Item","Doc._item(Item): void"]}
+{"id":"Doc._transaction","status":"generated","ts":"_transaction: Transaction | null","java":["Doc._transaction(): Transaction","Doc._transaction(Transaction): void"]}
+{"id":"Doc._transactionCleanups","status":"generated","ts":"_transactionCleanups: Array<Transaction>","java":["Doc._transactionCleanups(): JSArray<Transaction>","Doc._transactionCleanups(JSArray<Transaction>): void"]}
+{"id":"Doc.autoLoad","status":"generated","ts":"autoLoad: boolean","java":["Doc.autoLoad(): boolean","Doc.autoLoad(boolean): void"]}
+{"id":"Doc.clientID","status":"generated","ts":"clientID: number","java":["Doc.clientID(): double","Doc.clientID(double): void"]}
+{"id":"Doc.collectionid","status":"generated","ts":"collectionid: string | null","java":["Doc.collectionid(): String","Doc.collectionid(String): void"]}
+{"id":"Doc.gc","status":"generated","ts":"gc: boolean","java":["Doc.gc(): boolean","Doc.gc(boolean): void"]}
+{"id":"Doc.gcFilter","status":"generated","ts":"gcFilter: (arg0: Item) => boolean","java":["Doc.gcFilter(Item): boolean"]}
+{"id":"Doc.get","status":"simplified","reasons":["conditional-type"],"accepted":"the class given decides what comes back; getText, getMap and the others say it","ts":"get<Type extends { new (): AbstractType<any> }>(name: string, TypeConstructor?: Type) => InstanceType<Type>","java":["Doc.get(String): JSObject","Doc.get(String, TType): JSObject"]}
+{"id":"Doc.getArray","status":"generated","ts":"getArray<T_1>(name?: string | undefined) => YArray<T_1>","java":["Doc.getArray(): YArray<TT1>","Doc.getArray(String): YArray<TT1>"]}
+{"id":"Doc.getMap","status":"generated","ts":"getMap<T_2>(name?: string | undefined) => YMap<T_2>","java":["Doc.getMap(): YMap<TT2>","Doc.getMap(String): YMap<TT2>"]}
+{"id":"Doc.getSubdocGuids","status":"generated","ts":"getSubdocGuids() => Set<string>","java":["Doc.getSubdocGuids(): JSSet<JSString>"]}
+{"id":"Doc.getSubdocs","status":"generated","ts":"getSubdocs() => Set<Doc>","java":["Doc.getSubdocs(): JSSet<Doc>"]}
+{"id":"Doc.getText","status":"generated","ts":"getText(name?: string | undefined) => YText","java":["Doc.getText(): YText","Doc.getText(String): YText"]}
+{"id":"Doc.getXmlElement","status":"generated","ts":"getXmlElement(name?: string | undefined) => YXmlElement","java":["Doc.getXmlElement(): YXmlElement","Doc.getXmlElement(String): YXmlElement"]}
+{"id":"Doc.getXmlFragment","status":"generated","ts":"getXmlFragment(name?: string | undefined) => YXmlFragment","java":["Doc.getXmlFragment(): YXmlFragment","Doc.getXmlFragment(String): YXmlFragment"]}
+{"id":"Doc.guid","status":"generated","ts":"guid: string","java":["Doc.guid(): String","Doc.guid(String): void"]}
+{"id":"Doc.isDestroyed","status":"generated","ts":"isDestroyed: boolean","java":["Doc.isDestroyed(): boolean","Doc.isDestroyed(boolean): void"]}
+{"id":"Doc.isLoaded","status":"generated","ts":"isLoaded: boolean","java":["Doc.isLoaded(): boolean","Doc.isLoaded(boolean): void"]}
+{"id":"Doc.isSynced","status":"generated","ts":"isSynced: boolean","java":["Doc.isSynced(): boolean","Doc.isSynced(boolean): void"]}
+{"id":"Doc.load","status":"generated","ts":"load() => void","java":["Doc.load(): void"]}
+{"id":"Doc.meta","status":"generated","ts":"meta: any","java":["Doc.meta(): JSObject","Doc.meta(JSObject): void"]}
+{"id":"Doc.new","status":"generated","ts":"new ({guid,collectionid,gc,gcFilter,meta,autoLoad,shouldLoad}?: DocOpts) => any","java":["Doc()","Doc(DocOpts)"]}
+{"id":"Doc.off(\"afterAllTransactions\")","status":"generated","ts":"off(name: \"afterAllTransactions\", afterAllTransactions: (arg0: Doc, arg1: Array<Transaction>) => void) => void","java":["Doc.offAfterAllTransactions(DocEventsAfterAllTransactions): void"]}
+{"id":"Doc.off(\"afterTransaction\")","status":"generated","ts":"off(name: \"afterTransaction\", afterTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.offAfterTransaction(DocEventsAfterTransaction): void"]}
+{"id":"Doc.off(\"afterTransactionCleanup\")","status":"generated","ts":"off(name: \"afterTransactionCleanup\", afterTransactionCleanup: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.offAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void"]}
+{"id":"Doc.off(\"beforeAllTransactions\")","status":"generated","ts":"off(name: \"beforeAllTransactions\", beforeAllTransactions: (arg0: Doc) => void) => void","java":["Doc.offBeforeAllTransactions(DocEventsBeforeAllTransactions): void"]}
+{"id":"Doc.off(\"beforeObserverCalls\")","status":"generated","ts":"off(name: \"beforeObserverCalls\", beforeObserverCalls: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.offBeforeObserverCalls(DocEventsBeforeObserverCalls): void"]}
+{"id":"Doc.off(\"beforeTransaction\")","status":"generated","ts":"off(name: \"beforeTransaction\", beforeTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.offBeforeTransaction(DocEventsBeforeTransaction): void"]}
+{"id":"Doc.off(\"destroy\")","status":"generated","ts":"off(name: \"destroy\", destroy: (arg0: Doc) => void) => void","java":["Doc.offDestroy(DocEventsDestroy): void"]}
+{"id":"Doc.off(\"load\")","status":"generated","ts":"off(name: \"load\", load: (arg0: Doc) => void) => void","java":["Doc.offLoad(DocEventsLoad): void"]}
+{"id":"Doc.off(\"subdocs\")","status":"generated","ts":"off(name: \"subdocs\", subdocs: (arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void) => void","java":["Doc.offSubdocs(DocEventsSubdocs): void"]}
+{"id":"Doc.off(\"sync\")","status":"generated","ts":"off(name: \"sync\", sync: (arg0: boolean, arg1: Doc) => void) => void","java":["Doc.offSync(DocEventsSync): void"]}
+{"id":"Doc.off(\"update\")","status":"generated","ts":"off(name: \"update\", update: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.offUpdate(DocEventsUpdate): void"]}
+{"id":"Doc.off(\"updateV2\")","status":"generated","ts":"off(name: \"updateV2\", updateV2: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.offUpdateV2(DocEventsUpdateV2): void"]}
+{"id":"Doc.on(\"afterAllTransactions\")","status":"generated","ts":"on(name: \"afterAllTransactions\", afterAllTransactions: (arg0: Doc, arg1: Array<Transaction>) => void) => void","java":["Doc.onAfterAllTransactions(DocEventsAfterAllTransactions): void"]}
+{"id":"Doc.on(\"afterTransaction\")","status":"generated","ts":"on(name: \"afterTransaction\", afterTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onAfterTransaction(DocEventsAfterTransaction): void"]}
+{"id":"Doc.on(\"afterTransactionCleanup\")","status":"generated","ts":"on(name: \"afterTransactionCleanup\", afterTransactionCleanup: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void"]}
+{"id":"Doc.on(\"beforeAllTransactions\")","status":"generated","ts":"on(name: \"beforeAllTransactions\", beforeAllTransactions: (arg0: Doc) => void) => void","java":["Doc.onBeforeAllTransactions(DocEventsBeforeAllTransactions): void"]}
+{"id":"Doc.on(\"beforeObserverCalls\")","status":"generated","ts":"on(name: \"beforeObserverCalls\", beforeObserverCalls: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onBeforeObserverCalls(DocEventsBeforeObserverCalls): void"]}
+{"id":"Doc.on(\"beforeTransaction\")","status":"generated","ts":"on(name: \"beforeTransaction\", beforeTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onBeforeTransaction(DocEventsBeforeTransaction): void"]}
+{"id":"Doc.on(\"destroy\")","status":"generated","ts":"on(name: \"destroy\", destroy: (arg0: Doc) => void) => void","java":["Doc.onDestroy(DocEventsDestroy): void"]}
+{"id":"Doc.on(\"load\")","status":"generated","ts":"on(name: \"load\", load: (arg0: Doc) => void) => void","java":["Doc.onLoad(DocEventsLoad): void"]}
+{"id":"Doc.on(\"subdocs\")","status":"generated","ts":"on(name: \"subdocs\", subdocs: (arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void) => void","java":["Doc.onSubdocs(DocEventsSubdocs): void"]}
+{"id":"Doc.on(\"sync\")","status":"generated","ts":"on(name: \"sync\", sync: (arg0: boolean, arg1: Doc) => void) => void","java":["Doc.onSync(DocEventsSync): void"]}
+{"id":"Doc.on(\"update\")","status":"generated","ts":"on(name: \"update\", update: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.onUpdate(DocEventsUpdate): void"]}
+{"id":"Doc.on(\"updateV2\")","status":"generated","ts":"on(name: \"updateV2\", updateV2: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.onUpdateV2(DocEventsUpdateV2): void"]}
+{"id":"Doc.once(\"afterAllTransactions\")","status":"generated","ts":"once(name: \"afterAllTransactions\", afterAllTransactions: (arg0: Doc, arg1: Array<Transaction>) => void) => void","java":["Doc.onceAfterAllTransactions(DocEventsAfterAllTransactions): void"]}
+{"id":"Doc.once(\"afterTransaction\")","status":"generated","ts":"once(name: \"afterTransaction\", afterTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onceAfterTransaction(DocEventsAfterTransaction): void"]}
+{"id":"Doc.once(\"afterTransactionCleanup\")","status":"generated","ts":"once(name: \"afterTransactionCleanup\", afterTransactionCleanup: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onceAfterTransactionCleanup(DocEventsAfterTransactionCleanup): void"]}
+{"id":"Doc.once(\"beforeAllTransactions\")","status":"generated","ts":"once(name: \"beforeAllTransactions\", beforeAllTransactions: (arg0: Doc) => void) => void","java":["Doc.onceBeforeAllTransactions(DocEventsBeforeAllTransactions): void"]}
+{"id":"Doc.once(\"beforeObserverCalls\")","status":"generated","ts":"once(name: \"beforeObserverCalls\", beforeObserverCalls: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onceBeforeObserverCalls(DocEventsBeforeObserverCalls): void"]}
+{"id":"Doc.once(\"beforeTransaction\")","status":"generated","ts":"once(name: \"beforeTransaction\", beforeTransaction: (arg0: Transaction, arg1: Doc) => void) => void","java":["Doc.onceBeforeTransaction(DocEventsBeforeTransaction): void"]}
+{"id":"Doc.once(\"destroy\")","status":"generated","ts":"once(name: \"destroy\", destroy: (arg0: Doc) => void) => void","java":["Doc.onceDestroy(DocEventsDestroy): void"]}
+{"id":"Doc.once(\"load\")","status":"generated","ts":"once(name: \"load\", load: (arg0: Doc) => void) => void","java":["Doc.onceLoad(DocEventsLoad): void"]}
+{"id":"Doc.once(\"subdocs\")","status":"generated","ts":"once(name: \"subdocs\", subdocs: (arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void) => void","java":["Doc.onceSubdocs(DocEventsSubdocs): void"]}
+{"id":"Doc.once(\"sync\")","status":"generated","ts":"once(name: \"sync\", sync: (arg0: boolean, arg1: Doc) => void) => void","java":["Doc.onceSync(DocEventsSync): void"]}
+{"id":"Doc.once(\"update\")","status":"generated","ts":"once(name: \"update\", update: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.onceUpdate(DocEventsUpdate): void"]}
+{"id":"Doc.once(\"updateV2\")","status":"generated","ts":"once(name: \"updateV2\", updateV2: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void) => void","java":["Doc.onceUpdateV2(DocEventsUpdateV2): void"]}
+{"id":"Doc.share","status":"generated","ts":"share: Map<string, AbstractType<YEvent<any>>>","java":["Doc.share(): JSMap<JSString, AbstractType<YEvent<JSObject>>>","Doc.share(JSMap<JSString, ? extends AbstractType<? extends YEvent<?>>>): void"]}
+{"id":"Doc.shouldLoad","status":"generated","ts":"shouldLoad: boolean","java":["Doc.shouldLoad(): boolean","Doc.shouldLoad(boolean): void"]}
+{"id":"Doc.store","status":"generated","ts":"store: StructStore","java":["Doc.store(): StructStore","Doc.store(StructStore): void"]}
+{"id":"Doc.subdocs","status":"generated","ts":"subdocs: Set<Doc>","java":["Doc.subdocs(): JSSet<Doc>","Doc.subdocs(JSSet<Doc>): void"]}
+{"id":"Doc.toJSON","status":"generated","ts":"toJSON() => { [x: string]: any }","java":["Doc.toJSON(): JSRecord<JSObject>"]}
+{"id":"Doc.transact","status":"generated","ts":"transact<T>(f: (arg0: Transaction) => T, origin?: any) => T","java":["Doc.transact(DocTransactF<T>): T","Doc.transact(DocTransactF<T>, JSObject): T"]}
+{"id":"Doc.whenLoaded","status":"generated","ts":"whenLoaded: Promise<any>","java":["Doc.whenLoaded(): JSPromise<JSObject>","Doc.whenLoaded(JSPromise<?>): void"]}
+{"id":"Doc.whenSynced","status":"generated","ts":"whenSynced: Promise<any>","java":["Doc.whenSynced(): JSPromise<JSObject>","Doc.whenSynced(JSPromise<?>): void"]}
+{"id":"DocEvents","status":"generated","java":["teavmfans.ts.yjs.DocEvents"],"line":220}
+{"id":"DocEvents.afterAllTransactions","status":"generated","ts":"afterAllTransactions: (arg0: Doc, arg1: Array<Transaction>) => void","java":["DocEvents.afterAllTransactions(Doc, JSArray<Transaction>): void"]}
+{"id":"DocEvents.afterAllTransactions","status":"generated","ts":"afterAllTransactions: (arg0: Doc, arg1: Array<Transaction>) => void","java":["DocEvents.afterAllTransactions(DocEventsAfterAllTransactions): DocEvents"]}
+{"id":"DocEvents.afterTransaction","status":"generated","ts":"afterTransaction: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.afterTransaction(Transaction, Doc): void"]}
+{"id":"DocEvents.afterTransaction","status":"generated","ts":"afterTransaction: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.afterTransaction(DocEventsAfterTransaction): DocEvents"]}
+{"id":"DocEvents.afterTransactionCleanup","status":"generated","ts":"afterTransactionCleanup: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.afterTransactionCleanup(Transaction, Doc): void"]}
+{"id":"DocEvents.afterTransactionCleanup","status":"generated","ts":"afterTransactionCleanup: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.afterTransactionCleanup(DocEventsAfterTransactionCleanup): DocEvents"]}
+{"id":"DocEvents.beforeAllTransactions","status":"generated","ts":"beforeAllTransactions: (arg0: Doc) => void","java":["DocEvents.beforeAllTransactions(Doc): void"]}
+{"id":"DocEvents.beforeAllTransactions","status":"generated","ts":"beforeAllTransactions: (arg0: Doc) => void","java":["DocEvents.beforeAllTransactions(DocEventsBeforeAllTransactions): DocEvents"]}
+{"id":"DocEvents.beforeObserverCalls","status":"generated","ts":"beforeObserverCalls: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.beforeObserverCalls(Transaction, Doc): void"]}
+{"id":"DocEvents.beforeObserverCalls","status":"generated","ts":"beforeObserverCalls: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.beforeObserverCalls(DocEventsBeforeObserverCalls): DocEvents"]}
+{"id":"DocEvents.beforeTransaction","status":"generated","ts":"beforeTransaction: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.beforeTransaction(Transaction, Doc): void"]}
+{"id":"DocEvents.beforeTransaction","status":"generated","ts":"beforeTransaction: (arg0: Transaction, arg1: Doc) => void","java":["DocEvents.beforeTransaction(DocEventsBeforeTransaction): DocEvents"]}
+{"id":"DocEvents.destroy","status":"generated","ts":"destroy: (arg0: Doc) => void","java":["DocEvents.destroy(Doc): void"]}
+{"id":"DocEvents.destroy","status":"generated","ts":"destroy: (arg0: Doc) => void","java":["DocEvents.destroy(DocEventsDestroy): DocEvents"]}
+{"id":"DocEvents.load","status":"generated","ts":"load: (arg0: Doc) => void","java":["DocEvents.load(Doc): void"]}
+{"id":"DocEvents.load","status":"generated","ts":"load: (arg0: Doc) => void","java":["DocEvents.load(DocEventsLoad): DocEvents"]}
+{"id":"DocEvents.subdocs","status":"generated","ts":"subdocs: (arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void","java":["DocEvents.subdocs(DocEventsSubdocsArg0, Doc, Transaction): void"]}
+{"id":"DocEvents.subdocs","status":"generated","ts":"subdocs: (arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void","java":["DocEvents.subdocs(DocEventsSubdocs): DocEvents"]}
+{"id":"DocEvents.sync","status":"generated","ts":"sync: (arg0: boolean, arg1: Doc) => void","java":["DocEvents.sync(boolean, Doc): void"]}
+{"id":"DocEvents.sync","status":"generated","ts":"sync: (arg0: boolean, arg1: Doc) => void","java":["DocEvents.sync(DocEventsSync): DocEvents"]}
+{"id":"DocEvents.update","status":"generated","ts":"update: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["DocEvents.update(Uint8Array, JSObject, Doc, Transaction): void"]}
+{"id":"DocEvents.update","status":"generated","ts":"update: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["DocEvents.update(DocEventsUpdate): DocEvents"]}
+{"id":"DocEvents.updateV2","status":"generated","ts":"updateV2: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["DocEvents.updateV2(Uint8Array, JSObject, Doc, Transaction): void"]}
+{"id":"DocEvents.updateV2","status":"generated","ts":"updateV2: (arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["DocEvents.updateV2(DocEventsUpdateV2): DocEvents"]}
+{"id":"DocEventsAfterAllTransactions","status":"generated","ts":"(arg0: Doc, arg1: Array<Transaction>) => void","java":["teavmfans.ts.yjs.DocEventsAfterAllTransactions"]}
+{"id":"DocEventsAfterTransaction","status":"generated","ts":"(arg0: Transaction, arg1: Doc) => void","java":["teavmfans.ts.yjs.DocEventsAfterTransaction"]}
+{"id":"DocEventsAfterTransactionCleanup","status":"generated","ts":"(arg0: Transaction, arg1: Doc) => void","java":["teavmfans.ts.yjs.DocEventsAfterTransactionCleanup"]}
+{"id":"DocEventsBeforeAllTransactions","status":"generated","ts":"(arg0: Doc) => void","java":["teavmfans.ts.yjs.DocEventsBeforeAllTransactions"]}
+{"id":"DocEventsBeforeObserverCalls","status":"generated","ts":"(arg0: Transaction, arg1: Doc) => void","java":["teavmfans.ts.yjs.DocEventsBeforeObserverCalls"]}
+{"id":"DocEventsBeforeTransaction","status":"generated","ts":"(arg0: Transaction, arg1: Doc) => void","java":["teavmfans.ts.yjs.DocEventsBeforeTransaction"]}
+{"id":"DocEventsDestroy","status":"generated","ts":"(arg0: Doc) => void","java":["teavmfans.ts.yjs.DocEventsDestroy"]}
+{"id":"DocEventsLoad","status":"generated","ts":"(arg0: Doc) => void","java":["teavmfans.ts.yjs.DocEventsLoad"]}
+{"id":"DocEventsSubdocs","status":"generated","ts":"(arg0: { loaded: Set<Doc>; added: Set<Doc>; removed: Set<Doc> }, arg1: Doc, arg2: Transaction) => void","java":["teavmfans.ts.yjs.DocEventsSubdocs"]}
+{"id":"DocEventsSubdocsArg0","status":"generated","java":["teavmfans.ts.yjs.DocEventsSubdocsArg0"]}
+{"id":"DocEventsSubdocsArg0.added","status":"generated","ts":"added: Set<Doc>","java":["DocEventsSubdocsArg0.added(): JSSet<Doc>","DocEventsSubdocsArg0.added(JSSet<Doc>): DocEventsSubdocsArg0"]}
+{"id":"DocEventsSubdocsArg0.loaded","status":"generated","ts":"loaded: Set<Doc>","java":["DocEventsSubdocsArg0.loaded(): JSSet<Doc>","DocEventsSubdocsArg0.loaded(JSSet<Doc>): DocEventsSubdocsArg0"]}
+{"id":"DocEventsSubdocsArg0.removed","status":"generated","ts":"removed: Set<Doc>","java":["DocEventsSubdocsArg0.removed(): JSSet<Doc>","DocEventsSubdocsArg0.removed(JSSet<Doc>): DocEventsSubdocsArg0"]}
+{"id":"DocEventsSync","status":"generated","ts":"(arg0: boolean, arg1: Doc) => void","java":["teavmfans.ts.yjs.DocEventsSync"]}
+{"id":"DocEventsUpdate","status":"generated","ts":"(arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["teavmfans.ts.yjs.DocEventsUpdate"]}
+{"id":"DocEventsUpdateV2","status":"generated","ts":"(arg0: Uint8Array, arg1: any, arg2: Doc, arg3: Transaction) => void","java":["teavmfans.ts.yjs.DocEventsUpdateV2"]}
+{"id":"DocOpts","status":"generated","java":["teavmfans.ts.yjs.DocOpts"],"line":190}
+{"id":"DocOpts.autoLoad","status":"generated","ts":"autoLoad?: boolean | undefined","java":["DocOpts.autoLoad(): Boolean","DocOpts.autoLoad(boolean): DocOpts"]}
+{"id":"DocOpts.collectionid","status":"generated","ts":"collectionid?: string | null | undefined","java":["DocOpts.collectionid(): String","DocOpts.collectionid(String): DocOpts"]}
+{"id":"DocOpts.gc","status":"generated","ts":"gc?: boolean | undefined","java":["DocOpts.gc(): Boolean","DocOpts.gc(boolean): DocOpts"]}
+{"id":"DocOpts.gcFilter","status":"generated","ts":"gcFilter?: ((arg0: Item) => boolean) | undefined","java":["DocOpts.gcFilter(): DocOptsGcFilter","DocOpts.gcFilter(DocOptsGcFilter): DocOpts"]}
+{"id":"DocOpts.guid","status":"generated","ts":"guid?: string | undefined","java":["DocOpts.guid(): String","DocOpts.guid(String): DocOpts"]}
+{"id":"DocOpts.meta","status":"generated","ts":"meta?: any","java":["DocOpts.meta(): JSObject","DocOpts.meta(JSObject): DocOpts"]}
+{"id":"DocOpts.shouldLoad","status":"generated","ts":"shouldLoad?: boolean | undefined","java":["DocOpts.shouldLoad(): Boolean","DocOpts.shouldLoad(boolean): DocOpts"]}
+{"id":"DocOptsGcFilter","status":"generated","ts":"(arg0: Item) => boolean","java":["teavmfans.ts.yjs.DocOptsGcFilter"]}
+{"id":"DocTransactF","status":"generated","ts":"(arg0: Transaction) => T","java":["teavmfans.ts.yjs.DocTransactF"]}
+{"id":"EventHandler","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.EventHandler"],"line":8}
+{"id":"EventHandler.l","status":"simplified","reasons":["function-in-type-argument"],"ts":"l: ((arg0: ARG0, arg1: ARG1) => void)[]","java":["EventHandler.l(): JSArray<JSFunction>","EventHandler.l(JSArray<JSFunction>): void"]}
+{"id":"EventHandlerL","status":"generated","ts":"(arg0: ARG0, arg1: ARG1) => void","java":["teavmfans.ts.yjs.EventHandlerL"]}
+{"id":"GC","status":"generated","java":["teavmfans.ts.yjs.GC"],"line":5}
+{"id":"GC.delete","status":"generated","ts":"delete() => void","java":["GC.delete(): void"]}
+{"id":"GC.getMissing","status":"generated","ts":"getMissing(transaction: Transaction, store: StructStore) => null | number","java":["GC.getMissing(Transaction, StructStore): Double"]}
+{"id":"GC.mergeWith","status":"generated","ts":"mergeWith(right: GC) => boolean","java":["GC.mergeWith(GC): boolean"]}
+{"id":"GC.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["GC.write(UpdateEncoderV1, int): void","GC.write(UpdateEncoderV2, int): void"]}
+{"id":"ID","status":"generated","java":["teavmfans.ts.yjs.ID"],"line":1}
+{"id":"ID.client","status":"generated","ts":"client: number","java":["ID.client(): double","ID.client(double): void"]}
+{"id":"ID.clock","status":"generated","ts":"clock: number","java":["ID.clock(): int","ID.clock(int): void"]}
+{"id":"ID.new","status":"generated","ts":"new (client: number, clock: number) => any","java":["ID(double, double)"]}
+{"id":"Item","status":"generated","java":["teavmfans.ts.yjs.Item"],"line":11}
+{"id":"Item.content","status":"generated","ts":"content: AbstractContent","java":["Item.content(): AbstractContent","Item.content(AbstractContent): void"]}
+{"id":"Item.countable","status":"generated","ts":"get countable(): boolean","java":["Item.countable(): boolean"]}
+{"id":"Item.delete","status":"generated","ts":"delete(transaction: Transaction) => void","java":["Item.delete(Transaction): void"]}
+{"id":"Item.deleted","status":"generated","ts":"set deleted(arg: boolean)","java":["AbstractStruct.deleted(): boolean","Item.deleted(boolean): void"]}
+{"id":"Item.gc","status":"generated","ts":"gc(store: StructStore, parentGCd: boolean) => void","java":["Item.gc(StructStore, boolean): void"]}
+{"id":"Item.getMissing","status":"generated","ts":"getMissing(transaction: Transaction, store: StructStore) => null | number","java":["Item.getMissing(Transaction, StructStore): Double"]}
+{"id":"Item.info","status":"generated","ts":"info: number","java":["Item.info(): int","Item.info(int): void"]}
+{"id":"Item.keep","status":"generated","ts":"set keep(arg: boolean)","java":["Item.keep(): boolean","Item.keep(boolean): void"]}
+{"id":"Item.lastId","status":"generated","ts":"get lastId(): ID","java":["Item.lastId(): ID"]}
+{"id":"Item.left","status":"generated","ts":"left: Item | null","java":["Item.left(): Item","Item.left(Item): void"]}
+{"id":"Item.markDeleted","status":"generated","ts":"markDeleted() => void","java":["Item.markDeleted(): void"]}
+{"id":"Item.marker","status":"generated","ts":"set marker(arg: boolean)","java":["Item.marker(): boolean","Item.marker(boolean): void"]}
+{"id":"Item.mergeWith","status":"generated","ts":"mergeWith(right: Item) => boolean","java":["Item.mergeWith(Item): boolean"]}
+{"id":"Item.new","status":"generated","ts":"new (id: ID, left: Item | null, origin: ID | null, right: Item | null, rightOrigin: ID | null, parent: AbstractType<any> | ID | null, parentSub: string | null, content: AbstractContent) => any","java":["Item(ID, Item, ID, Item, ID, AbstractType<?>, String, AbstractContent)","Item(ID, Item, ID, Item, ID, ID, String, AbstractContent)"]}
+{"id":"Item.next","status":"generated","ts":"get next(): Item | null","java":["Item.next(): Item"]}
+{"id":"Item.origin","status":"generated","ts":"origin: ID | null","java":["Item.origin(): ID","Item.origin(ID): void"]}
+{"id":"Item.parent","status":"generated","ts":"parent: AbstractType<any> | ID | null","java":["Item.parent(): AbstractTypeOrID","Item.parent(AbstractType<?>): void","Item.parent(ID): void"]}
+{"id":"Item.parentSub","status":"generated","ts":"parentSub: string | null","java":["Item.parentSub(): String","Item.parentSub(String): void"]}
+{"id":"Item.prev","status":"generated","ts":"get prev(): Item | null","java":["Item.prev(): Item"]}
+{"id":"Item.redone","status":"generated","ts":"redone: ID | null","java":["Item.redone(): ID","Item.redone(ID): void"]}
+{"id":"Item.right","status":"generated","ts":"right: Item | null","java":["Item.right(): Item","Item.right(Item): void"]}
+{"id":"Item.rightOrigin","status":"generated","ts":"rightOrigin: ID | null","java":["Item.rightOrigin(): ID","Item.rightOrigin(ID): void"]}
+{"id":"Item.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["Item.write(UpdateEncoderV1, int): void","Item.write(UpdateEncoderV2, int): void"]}
+{"id":"ObfuscatorOptions","status":"generated","java":["teavmfans.ts.yjs.ObfuscatorOptions"],"line":72}
+{"id":"ObfuscatorOptions.formatting","status":"generated","ts":"formatting?: boolean | undefined","java":["ObfuscatorOptions.formatting(): Boolean","ObfuscatorOptions.formatting(boolean): ObfuscatorOptions"]}
+{"id":"ObfuscatorOptions.subdocs","status":"generated","ts":"subdocs?: boolean | undefined","java":["ObfuscatorOptions.subdocs(): Boolean","ObfuscatorOptions.subdocs(boolean): ObfuscatorOptions"]}
+{"id":"ObfuscatorOptions.yxml","status":"generated","ts":"yxml?: boolean | undefined","java":["ObfuscatorOptions.yxml(): Boolean","ObfuscatorOptions.yxml(boolean): ObfuscatorOptions"]}
+{"id":"ObservableV2","status":"simplified","reasons":["indexed-access","mapped-type","not-exported"],"accepted":"the events are a type parameter of the base class","java":["teavmfans.ts.yjs.ObservableV2"],"line":10}
+{"id":"ObservableV2._observers","status":"generated","ts":"_observers: Map<string, Set<any>>","java":["ObservableV2._observers(): JSMap<JSString, JSSet<JSObject>>","ObservableV2._observers(JSMap<JSString, ? extends JSSet<?>>): void"]}
+{"id":"ObservableV2.destroy","status":"generated","ts":"destroy() => void","java":["ObservableV2.destroy(): void"]}
+{"id":"ObservableV2.emit","status":"generated","ts":"emit<NAME extends keyof EVENTS & string>(name: NAME, args: Parameters<EVENTS[NAME]>) => void","java":["ObservableV2.emit(String, JSArray<?>): void"]}
+{"id":"ObservableV2.off","status":"simplified","reasons":["indexed-access"],"accepted":"Doc has typed ones: onUpdate(listener)","ts":"off<NAME extends keyof EVENTS & string>(name: NAME, f: EVENTS[NAME]) => void","java":["ObservableV2.off(String, JSObject): void"]}
+{"id":"ObservableV2.on","status":"simplified","reasons":["indexed-access"],"accepted":"Doc has typed ones: onUpdate(listener)","ts":"on<NAME extends keyof EVENTS & string>(name: NAME, f: EVENTS[NAME]) => EVENTS[NAME]","java":["ObservableV2.on(String, JSObject): JSObject"]}
+{"id":"ObservableV2.once","status":"simplified","reasons":["indexed-access"],"accepted":"Doc has typed ones: onUpdate(listener)","ts":"once<NAME extends keyof EVENTS & string>(name: NAME, f: EVENTS[NAME]) => void","java":["ObservableV2.once(String, JSObject): void"]}
+{"id":"PermanentUserData","status":"generated","java":["teavmfans.ts.yjs.PermanentUserData"],"line":1}
+{"id":"PermanentUserData.clients","status":"generated","ts":"clients: Map<number, string>","java":["PermanentUserData.clients(): JSMap<JSNumber, JSString>","PermanentUserData.clients(JSMap<JSNumber, JSString>): void"]}
+{"id":"PermanentUserData.doc","status":"generated","ts":"doc: Doc","java":["PermanentUserData.doc(): Doc","PermanentUserData.doc(Doc): void"]}
+{"id":"PermanentUserData.dss","status":"generated","ts":"dss: Map<string, DeleteSet>","java":["PermanentUserData.dss(): JSMap<JSString, DeleteSet>","PermanentUserData.dss(JSMap<JSString, DeleteSet>): void"]}
+{"id":"PermanentUserData.getUserByClientId","status":"generated","ts":"getUserByClientId(clientid: number) => any","java":["PermanentUserData.getUserByClientId(double): JSObject"]}
+{"id":"PermanentUserData.getUserByDeletedId","status":"generated","ts":"getUserByDeletedId(id: ID) => string | null","java":["PermanentUserData.getUserByDeletedId(ID): String"]}
+{"id":"PermanentUserData.new","status":"generated","ts":"new (doc: Doc, storeType?: YMap<any> | undefined) => any","java":["PermanentUserData(Doc)","PermanentUserData(Doc, YMap<?>)"]}
+{"id":"PermanentUserData.setUserMapping","status":"generated","ts":"setUserMapping(doc: Doc, clientid: number, userDescription: string, {filter}?: { filter?: ((arg0: Transaction, arg1: DeleteSet) => boolean) | undefined }) => void","java":["PermanentUserData.setUserMapping(Doc, double, String): void","PermanentUserData.setUserMapping(Doc, double, String, PermanentUserDataSetUserMappingOptions4): void"]}
+{"id":"PermanentUserData.yusers","status":"generated","ts":"yusers: YMap<any>","java":["PermanentUserData.yusers(): YMap<JSObject>","PermanentUserData.yusers(YMap<?>): void"]}
+{"id":"PermanentUserDataSetUserMappingOptions4","status":"generated","java":["teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4"]}
+{"id":"PermanentUserDataSetUserMappingOptions4.filter","status":"generated","ts":"filter?: ((arg0: Transaction, arg1: DeleteSet) => boolean) | undefined","java":["PermanentUserDataSetUserMappingOptions4.filter(): PermanentUserDataSetUserMappingOptions4Filter","PermanentUserDataSetUserMappingOptions4.filter(PermanentUserDataSetUserMappingOptions4Filter): PermanentUserDataSetUserMappingOptions4"]}
+{"id":"PermanentUserDataSetUserMappingOptions4Filter","status":"generated","ts":"(arg0: Transaction, arg1: DeleteSet) => boolean","java":["teavmfans.ts.yjs.PermanentUserDataSetUserMappingOptions4Filter"]}
+{"id":"RelativePosition","status":"generated","java":["teavmfans.ts.yjs.RelativePosition"],"line":25}
+{"id":"RelativePosition.assoc","status":"generated","ts":"assoc: number","java":["RelativePosition.assoc(): int","RelativePosition.assoc(int): void"]}
+{"id":"RelativePosition.item","status":"generated","ts":"item: ID | null","java":["RelativePosition.item(): ID","RelativePosition.item(ID): void"]}
+{"id":"RelativePosition.new","status":"generated","ts":"new (type: ID | null, tname: string | null, item: ID | null, assoc?: number) => any","java":["RelativePosition(ID, String, ID)","RelativePosition(ID, String, ID, int)"]}
+{"id":"RelativePosition.tname","status":"generated","ts":"tname: string | null","java":["RelativePosition.tname(): String","RelativePosition.tname(String): void"]}
+{"id":"RelativePosition.type","status":"generated","ts":"type: ID | null","java":["RelativePosition.type(): ID","RelativePosition.type(ID): void"]}
+{"id":"Skip","status":"generated","java":["teavmfans.ts.yjs.Skip"],"line":5}
+{"id":"Skip.delete","status":"generated","ts":"delete() => void","java":["Skip.delete(): void"]}
+{"id":"Skip.getMissing","status":"generated","ts":"getMissing(transaction: Transaction, store: StructStore) => null | number","java":["Skip.getMissing(Transaction, StructStore): Double"]}
+{"id":"Skip.mergeWith","status":"generated","ts":"mergeWith(right: Skip) => boolean","java":["Skip.mergeWith(Skip): boolean"]}
+{"id":"Skip.write","status":"generated","ts":"write(encoder: UpdateEncoderV1 | UpdateEncoderV2, offset: number) => void","java":["Skip.write(UpdateEncoderV1, int): void","Skip.write(UpdateEncoderV2, int): void"]}
+{"id":"Snapshot","status":"generated","java":["teavmfans.ts.yjs.Snapshot"],"line":1}
+{"id":"Snapshot.ds","status":"generated","ts":"ds: DeleteSet","java":["Snapshot.ds(): DeleteSet","Snapshot.ds(DeleteSet): void"]}
+{"id":"Snapshot.new","status":"generated","ts":"new (ds: DeleteSet, sv: Map<number, number>) => any","java":["Snapshot(DeleteSet, JSMap<JSNumber, JSNumber>)"]}
+{"id":"Snapshot.sv","status":"generated","ts":"sv: Map<number, number>","java":["Snapshot.sv(): JSMap<JSNumber, JSNumber>","Snapshot.sv(JSMap<JSNumber, JSNumber>): void"]}
+{"id":"StackItem","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.StackItem"],"line":1}
+{"id":"StackItem.deletions","status":"generated","ts":"deletions: DeleteSet","java":["StackItem.deletions(): DeleteSet","StackItem.deletions(DeleteSet): void"]}
+{"id":"StackItem.insertions","status":"generated","ts":"insertions: DeleteSet","java":["StackItem.insertions(): DeleteSet","StackItem.insertions(DeleteSet): void"]}
+{"id":"StackItem.meta","status":"generated","ts":"meta: Map<any, any>","java":["StackItem.meta(): JSMap<JSObject, JSObject>","StackItem.meta(JSMap<?, ?>): void"]}
+{"id":"StackItemEvent","status":"generated","java":["teavmfans.ts.yjs.StackItemEvent"],"line":176}
+{"id":"StackItemEvent.changedParentTypes","status":"generated","ts":"changedParentTypes: Map<AbstractType<YEvent<any>>, Array<YEvent<any>>>","java":["StackItemEvent.changedParentTypes(): JSMap<AbstractType<YEvent<JSObject>>, JSArray<YEvent<JSObject>>>","StackItemEvent.changedParentTypes(JSMap<? extends AbstractType<? extends YEvent<?>>, ? extends JSArray<? extends YEvent<?>>>): StackItemEvent"]}
+{"id":"StackItemEvent.origin","status":"generated","ts":"origin: any","java":["StackItemEvent.origin(): JSObject","StackItemEvent.origin(JSObject): StackItemEvent"]}
+{"id":"StackItemEvent.stackItem","status":"generated","ts":"stackItem: StackItem","java":["StackItemEvent.stackItem(): StackItem","StackItemEvent.stackItem(StackItem): StackItemEvent"]}
+{"id":"StackItemEvent.type","status":"generated","ts":"type: \"undo\" | \"redo\"","java":["StackItemEvent.type(): String","StackItemEvent.type(String): StackItemEvent"]}
+{"id":"StructStore","status":"simplified","reasons":["not-exported"],"java":["teavmfans.ts.yjs.StructStore"],"line":1}
+{"id":"StructStore.clients","status":"simplified","reasons":["union-in-type-argument"],"ts":"clients: Map<number, Array<GC | Item>>","java":["StructStore.clients(): JSMap<JSNumber, JSArray<JSObject>>","StructStore.clients(JSMap<JSNumber, ? extends JSArray<?>>): void"]}
+{"id":"StructStore.pendingDs","status":"generated","ts":"pendingDs: null | Uint8Array","java":["StructStore.pendingDs(): Uint8Array","StructStore.pendingDs(Uint8Array): void"]}
+{"id":"StructStore.pendingStructs","status":"generated","ts":"pendingStructs: { missing: Map<number, number>; update: Uint8Array } | null","java":["StructStore.pendingStructs(): StructStorePendingStructs","StructStore.pendingStructs(StructStorePendingStructs): void"]}
+{"id":"StructStorePendingStructs","status":"generated","java":["teavmfans.ts.yjs.StructStorePendingStructs"]}
+{"id":"StructStorePendingStructs.missing","status":"generated","ts":"missing: Map<number, number>","java":["StructStorePendingStructs.missing(): JSMap<JSNumber, JSNumber>","StructStorePendingStructs.missing(JSMap<JSNumber, JSNumber>): StructStorePendingStructs"]}
+{"id":"StructStorePendingStructs.update","status":"generated","ts":"update: Uint8Array","java":["StructStorePendingStructs.update(): Uint8Array","StructStorePendingStructs.update(Uint8Array): StructStorePendingStructs"]}
+{"id":"TextAttributes","status":"generated","ts":"Object","line":251}
+{"id":"Transaction","status":"generated","java":["teavmfans.ts.yjs.Transaction"],"line":26}
+{"id":"Transaction._mergeStructs","status":"generated","ts":"_mergeStructs: Array<AbstractStruct>","java":["Transaction._mergeStructs(): JSArray<AbstractStruct>","Transaction._mergeStructs(JSArray<AbstractStruct>): void"]}
+{"id":"Transaction._needFormattingCleanup","status":"generated","ts":"_needFormattingCleanup: boolean","java":["Transaction._needFormattingCleanup(): boolean","Transaction._needFormattingCleanup(boolean): void"]}
+{"id":"Transaction.afterState","status":"generated","ts":"afterState: Map<number, number>","java":["Transaction.afterState(): JSMap<JSNumber, JSNumber>","Transaction.afterState(JSMap<JSNumber, JSNumber>): void"]}
+{"id":"Transaction.beforeState","status":"generated","ts":"beforeState: Map<number, number>","java":["Transaction.beforeState(): JSMap<JSNumber, JSNumber>","Transaction.beforeState(JSMap<JSNumber, JSNumber>): void"]}
+{"id":"Transaction.changed","status":"generated","ts":"changed: Map<AbstractType<YEvent<any>>, Set<string | null>>","java":["Transaction.changed(): JSMap<AbstractType<YEvent<JSObject>>, JSSet<JSString>>","Transaction.changed(JSMap<? extends AbstractType<? extends YEvent<?>>, JSSet<JSString>>): void"]}
+{"id":"Transaction.changedParentTypes","status":"generated","ts":"changedParentTypes: Map<AbstractType<YEvent<any>>, Array<YEvent<any>>>","java":["Transaction.changedParentTypes(): JSMap<AbstractType<YEvent<JSObject>>, JSArray<YEvent<JSObject>>>","Transaction.changedParentTypes(JSMap<? extends AbstractType<? extends YEvent<?>>, ? extends JSArray<? extends YEvent<?>>>): void"]}
+{"id":"Transaction.deleteSet","status":"generated","ts":"deleteSet: DeleteSet","java":["Transaction.deleteSet(): DeleteSet","Transaction.deleteSet(DeleteSet): void"]}
+{"id":"Transaction.doc","status":"generated","ts":"doc: Doc","java":["Transaction.doc(): Doc","Transaction.doc(Doc): void"]}
+{"id":"Transaction.local","status":"generated","ts":"local: boolean","java":["Transaction.local(): boolean","Transaction.local(boolean): void"]}
+{"id":"Transaction.meta","status":"generated","ts":"meta: Map<any, any>","java":["Transaction.meta(): JSMap<JSObject, JSObject>","Transaction.meta(JSMap<?, ?>): void"]}
+{"id":"Transaction.new","status":"generated","ts":"new (doc: Doc, origin: any, local: boolean) => any","java":["Transaction(Doc, JSObject, boolean)"]}
+{"id":"Transaction.origin","status":"generated","ts":"origin: any","java":["Transaction.origin(): JSObject","Transaction.origin(JSObject): void"]}
+{"id":"Transaction.subdocsAdded","status":"generated","ts":"subdocsAdded: Set<Doc>","java":["Transaction.subdocsAdded(): JSSet<Doc>","Transaction.subdocsAdded(JSSet<Doc>): void"]}
+{"id":"Transaction.subdocsLoaded","status":"generated","ts":"subdocsLoaded: Set<Doc>","java":["Transaction.subdocsLoaded(): JSSet<Doc>","Transaction.subdocsLoaded(JSSet<Doc>): void"]}
+{"id":"Transaction.subdocsRemoved","status":"generated","ts":"subdocsRemoved: Set<Doc>","java":["Transaction.subdocsRemoved(): JSSet<Doc>","Transaction.subdocsRemoved(JSSet<Doc>): void"]}
+{"id":"UndoManager","status":"simplified","reasons":["mapped-type"],"accepted":"the events are a type parameter of the base class","java":["teavmfans.ts.yjs.UndoManager"],"line":42}
+{"id":"UndoManager.addToScope","status":"simplified","reasons":["union-in-type-argument"],"ts":"addToScope(ytypes: Array<AbstractType<any> | Doc> | AbstractType<any> | Doc) => void","java":["UndoManager.addToScope(JSArray<?>): void","UndoManager.addToScope(AbstractType<?>): void","UndoManager.addToScope(Doc): void"]}
+{"id":"UndoManager.addTrackedOrigin","status":"generated","ts":"addTrackedOrigin(origin: any) => void","java":["UndoManager.addTrackedOrigin(JSObject): void"]}
+{"id":"UndoManager.afterTransactionHandler","status":"generated","ts":"afterTransactionHandler: (transaction: Transaction) => void","java":["UndoManager.afterTransactionHandler(Transaction): void"]}
+{"id":"UndoManager.canRedo","status":"generated","ts":"canRedo() => boolean","java":["UndoManager.canRedo(): boolean"]}
+{"id":"UndoManager.canUndo","status":"generated","ts":"canUndo() => boolean","java":["UndoManager.canUndo(): boolean"]}
+{"id":"UndoManager.captureTimeout","status":"generated","ts":"captureTimeout: number","java":["UndoManager.captureTimeout(): int","UndoManager.captureTimeout(int): void"]}
+{"id":"UndoManager.captureTransaction","status":"generated","ts":"captureTransaction: (arg0: Transaction) => boolean","java":["UndoManager.captureTransaction(Transaction): boolean"]}
+{"id":"UndoManager.clear","status":"generated","ts":"clear(clearUndoStack?: boolean, clearRedoStack?: boolean) => void","java":["UndoManager.clear(): void","UndoManager.clear(boolean): void","UndoManager.clear(boolean, boolean): void"]}
+{"id":"UndoManager.currStackItem","status":"generated","ts":"currStackItem: StackItem | null","java":["UndoManager.currStackItem(): StackItem","UndoManager.currStackItem(StackItem): void"]}
+{"id":"UndoManager.deleteFilter","status":"generated","ts":"deleteFilter: (arg0: Item) => boolean","java":["UndoManager.deleteFilter(Item): boolean"]}
+{"id":"UndoManager.doc","status":"generated","ts":"doc: Doc","java":["UndoManager.doc(): Doc","UndoManager.doc(Doc): void"]}
+{"id":"UndoManager.ignoreRemoteMapChanges","status":"generated","ts":"ignoreRemoteMapChanges: boolean","java":["UndoManager.ignoreRemoteMapChanges(): boolean","UndoManager.ignoreRemoteMapChanges(boolean): void"]}
+{"id":"UndoManager.lastChange","status":"generated","ts":"lastChange: number","java":["UndoManager.lastChange(): double","UndoManager.lastChange(double): void"]}
+{"id":"UndoManager.new","status":"generated","ts":"new (typeScope: Doc | AbstractType<any> | Array<AbstractType<any>>, {captureTimeout,captureTransaction,deleteFilter,trackedOrigins,ignoreRemoteMapChanges,doc}?: UndoManagerOptions) => any","java":["UndoManager(Doc)","UndoManager(AbstractType<?>)","UndoManager(JSArray<? extends AbstractType<?>>)","UndoManager(Doc, UndoManagerOptions)","UndoManager(AbstractType<?>, UndoManagerOptions)","UndoManager(JSArray<? extends AbstractType<?>>, UndoManagerOptions)"]}
+{"id":"UndoManager.off(\"stack-cleared\")","status":"generated","ts":"off(name: \"stack-cleared\", stack-cleared: (arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void) => void","java":["UndoManager.offStackCleared(UndoManagerEVENTSStackCleared): void"]}
+{"id":"UndoManager.off(\"stack-item-added\")","status":"generated","ts":"off(name: \"stack-item-added\", stack-item-added: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.offStackItemAdded(UndoManagerEVENTSStackItemAdded): void"]}
+{"id":"UndoManager.off(\"stack-item-popped\")","status":"generated","ts":"off(name: \"stack-item-popped\", stack-item-popped: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.offStackItemPopped(UndoManagerEVENTSStackItemPopped): void"]}
+{"id":"UndoManager.off(\"stack-item-updated\")","status":"generated","ts":"off(name: \"stack-item-updated\", stack-item-updated: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.offStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void"]}
+{"id":"UndoManager.on(\"stack-cleared\")","status":"generated","ts":"on(name: \"stack-cleared\", stack-cleared: (arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void) => void","java":["UndoManager.onStackCleared(UndoManagerEVENTSStackCleared): void"]}
+{"id":"UndoManager.on(\"stack-item-added\")","status":"generated","ts":"on(name: \"stack-item-added\", stack-item-added: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onStackItemAdded(UndoManagerEVENTSStackItemAdded): void"]}
+{"id":"UndoManager.on(\"stack-item-popped\")","status":"generated","ts":"on(name: \"stack-item-popped\", stack-item-popped: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onStackItemPopped(UndoManagerEVENTSStackItemPopped): void"]}
+{"id":"UndoManager.on(\"stack-item-updated\")","status":"generated","ts":"on(name: \"stack-item-updated\", stack-item-updated: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void"]}
+{"id":"UndoManager.once(\"stack-cleared\")","status":"generated","ts":"once(name: \"stack-cleared\", stack-cleared: (arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void) => void","java":["UndoManager.onceStackCleared(UndoManagerEVENTSStackCleared): void"]}
+{"id":"UndoManager.once(\"stack-item-added\")","status":"generated","ts":"once(name: \"stack-item-added\", stack-item-added: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onceStackItemAdded(UndoManagerEVENTSStackItemAdded): void"]}
+{"id":"UndoManager.once(\"stack-item-popped\")","status":"generated","ts":"once(name: \"stack-item-popped\", stack-item-popped: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onceStackItemPopped(UndoManagerEVENTSStackItemPopped): void"]}
+{"id":"UndoManager.once(\"stack-item-updated\")","status":"generated","ts":"once(name: \"stack-item-updated\", stack-item-updated: (arg0: StackItemEvent, arg1: UndoManager) => void) => void","java":["UndoManager.onceStackItemUpdated(UndoManagerEVENTSStackItemUpdated): void"]}
+{"id":"UndoManager.redo","status":"generated","ts":"redo() => StackItem | null","java":["UndoManager.redo(): StackItem"]}
+{"id":"UndoManager.redoStack","status":"generated","ts":"redoStack: Array<StackItem>","java":["UndoManager.redoStack(): JSArray<StackItem>","UndoManager.redoStack(JSArray<StackItem>): void"]}
+{"id":"UndoManager.redoing","status":"generated","ts":"redoing: boolean","java":["UndoManager.redoing(): boolean","UndoManager.redoing(boolean): void"]}
+{"id":"UndoManager.removeTrackedOrigin","status":"generated","ts":"removeTrackedOrigin(origin: any) => void","java":["UndoManager.removeTrackedOrigin(JSObject): void"]}
+{"id":"UndoManager.scope","status":"simplified","reasons":["union-in-type-argument"],"ts":"scope: Array<AbstractType<any> | Doc>","java":["UndoManager.scope(): JSArray<JSObject>","UndoManager.scope(JSArray<?>): void"]}
+{"id":"UndoManager.stopCapturing","status":"generated","ts":"stopCapturing() => void","java":["UndoManager.stopCapturing(): void"]}
+{"id":"UndoManager.trackedOrigins","status":"generated","ts":"trackedOrigins: Set<any>","java":["UndoManager.trackedOrigins(): JSSet<JSObject>","UndoManager.trackedOrigins(JSSet<?>): void"]}
+{"id":"UndoManager.undo","status":"generated","ts":"undo() => StackItem | null","java":["UndoManager.undo(): StackItem"]}
+{"id":"UndoManager.undoStack","status":"generated","ts":"undoStack: Array<StackItem>","java":["UndoManager.undoStack(): JSArray<StackItem>","UndoManager.undoStack(JSArray<StackItem>): void"]}
+{"id":"UndoManager.undoing","status":"generated","ts":"undoing: boolean","java":["UndoManager.undoing(): boolean","UndoManager.undoing(boolean): void"]}
+{"id":"UndoManagerEVENTS","status":"generated","java":["teavmfans.ts.yjs.UndoManagerEVENTS"]}
+{"id":"UndoManagerEVENTS.stack-cleared","status":"generated","ts":"\"stack-cleared\": (arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void","java":["UndoManagerEVENTS.stack_cleared(UndoManagerEVENTSStackClearedArg0): void"]}
+{"id":"UndoManagerEVENTS.stack-cleared","status":"generated","ts":"\"stack-cleared\": (arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void","java":["UndoManagerEVENTS.stack_cleared(UndoManagerEVENTSStackCleared): UndoManagerEVENTS"]}
+{"id":"UndoManagerEVENTS.stack-item-added","status":"generated","ts":"\"stack-item-added\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_added(StackItemEvent, UndoManager): void"]}
+{"id":"UndoManagerEVENTS.stack-item-added","status":"generated","ts":"\"stack-item-added\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_added(UndoManagerEVENTSStackItemAdded): UndoManagerEVENTS"]}
+{"id":"UndoManagerEVENTS.stack-item-popped","status":"generated","ts":"\"stack-item-popped\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_popped(StackItemEvent, UndoManager): void"]}
+{"id":"UndoManagerEVENTS.stack-item-popped","status":"generated","ts":"\"stack-item-popped\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_popped(UndoManagerEVENTSStackItemPopped): UndoManagerEVENTS"]}
+{"id":"UndoManagerEVENTS.stack-item-updated","status":"generated","ts":"\"stack-item-updated\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_updated(StackItemEvent, UndoManager): void"]}
+{"id":"UndoManagerEVENTS.stack-item-updated","status":"generated","ts":"\"stack-item-updated\": (arg0: StackItemEvent, arg1: UndoManager) => void","java":["UndoManagerEVENTS.stack_item_updated(UndoManagerEVENTSStackItemUpdated): UndoManagerEVENTS"]}
+{"id":"UndoManagerEVENTSStackCleared","status":"generated","ts":"(arg0: { undoStackCleared: boolean; redoStackCleared: boolean }) => void","java":["teavmfans.ts.yjs.UndoManagerEVENTSStackCleared"]}
+{"id":"UndoManagerEVENTSStackClearedArg0","status":"generated","java":["teavmfans.ts.yjs.UndoManagerEVENTSStackClearedArg0"]}
+{"id":"UndoManagerEVENTSStackClearedArg0.redoStackCleared","status":"generated","ts":"redoStackCleared: boolean","java":["UndoManagerEVENTSStackClearedArg0.redoStackCleared(): boolean","UndoManagerEVENTSStackClearedArg0.redoStackCleared(boolean): UndoManagerEVENTSStackClearedArg0"]}
+{"id":"UndoManagerEVENTSStackClearedArg0.undoStackCleared","status":"generated","ts":"undoStackCleared: boolean","java":["UndoManagerEVENTSStackClearedArg0.undoStackCleared(): boolean","UndoManagerEVENTSStackClearedArg0.undoStackCleared(boolean): UndoManagerEVENTSStackClearedArg0"]}
+{"id":"UndoManagerEVENTSStackItemAdded","status":"generated","ts":"(arg0: StackItemEvent, arg1: UndoManager) => void","java":["teavmfans.ts.yjs.UndoManagerEVENTSStackItemAdded"]}
+{"id":"UndoManagerEVENTSStackItemPopped","status":"generated","ts":"(arg0: StackItemEvent, arg1: UndoManager) => void","java":["teavmfans.ts.yjs.UndoManagerEVENTSStackItemPopped"]}
+{"id":"UndoManagerEVENTSStackItemUpdated","status":"generated","ts":"(arg0: StackItemEvent, arg1: UndoManager) => void","java":["teavmfans.ts.yjs.UndoManagerEVENTSStackItemUpdated"]}
+{"id":"UndoManagerOptions","status":"generated","java":["teavmfans.ts.yjs.UndoManagerOptions"],"line":153}
+{"id":"UndoManagerOptions.captureTimeout","status":"generated","ts":"captureTimeout?: number | undefined","java":["UndoManagerOptions.captureTimeout(): Integer","UndoManagerOptions.captureTimeout(int): UndoManagerOptions"]}
+{"id":"UndoManagerOptions.captureTransaction","status":"generated","ts":"captureTransaction?: ((arg0: Transaction) => boolean) | undefined","java":["UndoManagerOptions.captureTransaction(): UndoManagerOptionsCaptureTransaction","UndoManagerOptions.captureTransaction(UndoManagerOptionsCaptureTransaction): UndoManagerOptions"]}
+{"id":"UndoManagerOptions.deleteFilter","status":"generated","ts":"deleteFilter?: ((arg0: Item) => boolean) | undefined","java":["UndoManagerOptions.deleteFilter(): UndoManagerOptionsDeleteFilter","UndoManagerOptions.deleteFilter(UndoManagerOptionsDeleteFilter): UndoManagerOptions"]}
+{"id":"UndoManagerOptions.doc","status":"generated","ts":"doc?: Doc | undefined","java":["UndoManagerOptions.doc(): Doc","UndoManagerOptions.doc(Doc): UndoManagerOptions"]}
+{"id":"UndoManagerOptions.ignoreRemoteMapChanges","status":"generated","ts":"ignoreRemoteMapChanges?: boolean | undefined","java":["UndoManagerOptions.ignoreRemoteMapChanges(): Boolean","UndoManagerOptions.ignoreRemoteMapChanges(boolean): UndoManagerOptions"]}
+{"id":"UndoManagerOptions.trackedOrigins","status":"generated","ts":"trackedOrigins?: Set<any> | undefined","java":["UndoManagerOptions.trackedOrigins(): JSSet<JSObject>","UndoManagerOptions.trackedOrigins(JSSet<?>): UndoManagerOptions"]}
+{"id":"UndoManagerOptionsCaptureTransaction","status":"generated","ts":"(arg0: Transaction) => boolean","java":["teavmfans.ts.yjs.UndoManagerOptionsCaptureTransaction"]}
+{"id":"UndoManagerOptionsDeleteFilter","status":"generated","ts":"(arg0: Item) => boolean","java":["teavmfans.ts.yjs.UndoManagerOptionsDeleteFilter"]}
+{"id":"UpdateDecoderV1","status":"generated","java":["teavmfans.ts.yjs.UpdateDecoderV1"],"line":17}
+{"id":"UpdateDecoderV1.readAny","status":"generated","ts":"readAny() => any","java":["UpdateDecoderV1.readAny(): JSObject"]}
+{"id":"UpdateDecoderV1.readBuf","status":"generated","ts":"readBuf() => Uint8Array","java":["UpdateDecoderV1.readBuf(): Uint8Array"]}
+{"id":"UpdateDecoderV1.readClient","status":"generated","ts":"readClient() => number","java":["UpdateDecoderV1.readClient(): double"]}
+{"id":"UpdateDecoderV1.readInfo","status":"generated","ts":"readInfo() => number","java":["UpdateDecoderV1.readInfo(): int"]}
+{"id":"UpdateDecoderV1.readJSON","status":"generated","ts":"readJSON() => any","java":["UpdateDecoderV1.readJSON(): JSObject"]}
+{"id":"UpdateDecoderV1.readKey","status":"generated","ts":"readKey() => string","java":["UpdateDecoderV1.readKey(): String"]}
+{"id":"UpdateDecoderV1.readLeftID","status":"generated","ts":"readLeftID() => ID","java":["UpdateDecoderV1.readLeftID(): ID"]}
+{"id":"UpdateDecoderV1.readLen","status":"generated","ts":"readLen() => number","java":["UpdateDecoderV1.readLen(): int"]}
+{"id":"UpdateDecoderV1.readParentInfo","status":"generated","ts":"readParentInfo() => boolean","java":["UpdateDecoderV1.readParentInfo(): boolean"]}
+{"id":"UpdateDecoderV1.readRightID","status":"generated","ts":"readRightID() => ID","java":["UpdateDecoderV1.readRightID(): ID"]}
+{"id":"UpdateDecoderV1.readString","status":"generated","ts":"readString() => string","java":["UpdateDecoderV1.readString(): String"]}
+{"id":"UpdateDecoderV1.readTypeRef","status":"generated","ts":"readTypeRef() => number","java":["UpdateDecoderV1.readTypeRef(): int"]}
+{"id":"UpdateDecoderV2","status":"generated","java":["teavmfans.ts.yjs.UpdateDecoderV2"],"line":92}
+{"id":"UpdateDecoderV2.clientDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#UintOptRleDecoder"],"ts":"clientDecoder: UintOptRleDecoder","java":["UpdateDecoderV2.clientDecoder(): JSObject","UpdateDecoderV2.clientDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.infoDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#RleDecoder"],"ts":"infoDecoder: RleDecoder<number>","java":["UpdateDecoderV2.infoDecoder(): JSObject","UpdateDecoderV2.infoDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.keyClockDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#IntDiffOptRleDecoder"],"ts":"keyClockDecoder: IntDiffOptRleDecoder","java":["UpdateDecoderV2.keyClockDecoder(): JSObject","UpdateDecoderV2.keyClockDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.keys","status":"generated","ts":"keys: Array<string>","java":["UpdateDecoderV2.keys(): JSArray<JSString>","UpdateDecoderV2.keys(JSArray<JSString>): void"]}
+{"id":"UpdateDecoderV2.leftClockDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#IntDiffOptRleDecoder"],"ts":"leftClockDecoder: IntDiffOptRleDecoder","java":["UpdateDecoderV2.leftClockDecoder(): JSObject","UpdateDecoderV2.leftClockDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.lenDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#UintOptRleDecoder"],"ts":"lenDecoder: UintOptRleDecoder","java":["UpdateDecoderV2.lenDecoder(): JSObject","UpdateDecoderV2.lenDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.parentInfoDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#RleDecoder"],"ts":"parentInfoDecoder: RleDecoder<number>","java":["UpdateDecoderV2.parentInfoDecoder(): JSObject","UpdateDecoderV2.parentInfoDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.readAny","status":"generated","ts":"readAny() => any","java":["UpdateDecoderV2.readAny(): JSObject"]}
+{"id":"UpdateDecoderV2.readBuf","status":"generated","ts":"readBuf() => Uint8Array","java":["UpdateDecoderV2.readBuf(): Uint8Array"]}
+{"id":"UpdateDecoderV2.readClient","status":"generated","ts":"readClient() => number","java":["UpdateDecoderV2.readClient(): double"]}
+{"id":"UpdateDecoderV2.readInfo","status":"generated","ts":"readInfo() => number","java":["UpdateDecoderV2.readInfo(): int"]}
+{"id":"UpdateDecoderV2.readJSON","status":"generated","ts":"readJSON() => any","java":["UpdateDecoderV2.readJSON(): JSObject"]}
+{"id":"UpdateDecoderV2.readKey","status":"generated","ts":"readKey() => string","java":["UpdateDecoderV2.readKey(): String"]}
+{"id":"UpdateDecoderV2.readLeftID","status":"generated","ts":"readLeftID() => ID","java":["UpdateDecoderV2.readLeftID(): ID"]}
+{"id":"UpdateDecoderV2.readLen","status":"generated","ts":"readLen() => number","java":["UpdateDecoderV2.readLen(): int"]}
+{"id":"UpdateDecoderV2.readParentInfo","status":"generated","ts":"readParentInfo() => boolean","java":["UpdateDecoderV2.readParentInfo(): boolean"]}
+{"id":"UpdateDecoderV2.readRightID","status":"generated","ts":"readRightID() => ID","java":["UpdateDecoderV2.readRightID(): ID"]}
+{"id":"UpdateDecoderV2.readString","status":"generated","ts":"readString() => string","java":["UpdateDecoderV2.readString(): String"]}
+{"id":"UpdateDecoderV2.readTypeRef","status":"generated","ts":"readTypeRef() => number","java":["UpdateDecoderV2.readTypeRef(): int"]}
+{"id":"UpdateDecoderV2.rightClockDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#IntDiffOptRleDecoder"],"ts":"rightClockDecoder: IntDiffOptRleDecoder","java":["UpdateDecoderV2.rightClockDecoder(): JSObject","UpdateDecoderV2.rightClockDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.stringDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#StringDecoder"],"ts":"stringDecoder: StringDecoder","java":["UpdateDecoderV2.stringDecoder(): JSObject","UpdateDecoderV2.stringDecoder(JSObject): void"]}
+{"id":"UpdateDecoderV2.typeRefDecoder","status":"simplified","reasons":["unresolved:lib0/decoding#UintOptRleDecoder"],"ts":"typeRefDecoder: UintOptRleDecoder","java":["UpdateDecoderV2.typeRefDecoder(): JSObject","UpdateDecoderV2.typeRefDecoder(JSObject): void"]}
+{"id":"UpdateEncoderV1","status":"generated","java":["teavmfans.ts.yjs.UpdateEncoderV1"],"line":14}
+{"id":"UpdateEncoderV1.writeAny","status":"generated","ts":"writeAny(any: any) => void","java":["UpdateEncoderV1.writeAny(JSObject): void"]}
+{"id":"UpdateEncoderV1.writeBuf","status":"generated","ts":"writeBuf(buf: Uint8Array) => void","java":["UpdateEncoderV1.writeBuf(Uint8Array): void"]}
+{"id":"UpdateEncoderV1.writeClient","status":"generated","ts":"writeClient(client: number) => void","java":["UpdateEncoderV1.writeClient(double): void"]}
+{"id":"UpdateEncoderV1.writeInfo","status":"generated","ts":"writeInfo(info: number) => void","java":["UpdateEncoderV1.writeInfo(int): void"]}
+{"id":"UpdateEncoderV1.writeJSON","status":"generated","ts":"writeJSON(embed: any) => void","java":["UpdateEncoderV1.writeJSON(JSObject): void"]}
+{"id":"UpdateEncoderV1.writeKey","status":"generated","ts":"writeKey(key: string) => void","java":["UpdateEncoderV1.writeKey(String): void"]}
+{"id":"UpdateEncoderV1.writeLeftID","status":"generated","ts":"writeLeftID(id: ID) => void","java":["UpdateEncoderV1.writeLeftID(ID): void"]}
+{"id":"UpdateEncoderV1.writeLen","status":"generated","ts":"writeLen(len: number) => void","java":["UpdateEncoderV1.writeLen(int): void"]}
+{"id":"UpdateEncoderV1.writeParentInfo","status":"generated","ts":"writeParentInfo(isYKey: boolean) => void","java":["UpdateEncoderV1.writeParentInfo(boolean): void"]}
+{"id":"UpdateEncoderV1.writeRightID","status":"generated","ts":"writeRightID(id: ID) => void","java":["UpdateEncoderV1.writeRightID(ID): void"]}
+{"id":"UpdateEncoderV1.writeString","status":"generated","ts":"writeString(s: string) => void","java":["UpdateEncoderV1.writeString(String): void"]}
+{"id":"UpdateEncoderV1.writeTypeRef","status":"generated","ts":"writeTypeRef(info: number) => void","java":["UpdateEncoderV1.writeTypeRef(int): void"]}
+{"id":"UpdateEncoderV2","status":"generated","java":["teavmfans.ts.yjs.UpdateEncoderV2"],"line":81}
+{"id":"UpdateEncoderV2.clientEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#UintOptRleEncoder"],"ts":"clientEncoder: UintOptRleEncoder","java":["UpdateEncoderV2.clientEncoder(): JSObject","UpdateEncoderV2.clientEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.infoEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#RleEncoder"],"ts":"infoEncoder: RleEncoder<number>","java":["UpdateEncoderV2.infoEncoder(): JSObject","UpdateEncoderV2.infoEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.keyClock","status":"generated","ts":"keyClock: number","java":["UpdateEncoderV2.keyClock(): int","UpdateEncoderV2.keyClock(int): void"]}
+{"id":"UpdateEncoderV2.keyClockEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#IntDiffOptRleEncoder"],"ts":"keyClockEncoder: IntDiffOptRleEncoder","java":["UpdateEncoderV2.keyClockEncoder(): JSObject","UpdateEncoderV2.keyClockEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.keyMap","status":"generated","ts":"keyMap: Map<string, number>","java":["UpdateEncoderV2.keyMap(): JSMap<JSString, JSNumber>","UpdateEncoderV2.keyMap(JSMap<JSString, JSNumber>): void"]}
+{"id":"UpdateEncoderV2.leftClockEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#IntDiffOptRleEncoder"],"ts":"leftClockEncoder: IntDiffOptRleEncoder","java":["UpdateEncoderV2.leftClockEncoder(): JSObject","UpdateEncoderV2.leftClockEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.lenEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#UintOptRleEncoder"],"ts":"lenEncoder: UintOptRleEncoder","java":["UpdateEncoderV2.lenEncoder(): JSObject","UpdateEncoderV2.lenEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.parentInfoEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#RleEncoder"],"ts":"parentInfoEncoder: RleEncoder<number>","java":["UpdateEncoderV2.parentInfoEncoder(): JSObject","UpdateEncoderV2.parentInfoEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.rightClockEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#IntDiffOptRleEncoder"],"ts":"rightClockEncoder: IntDiffOptRleEncoder","java":["UpdateEncoderV2.rightClockEncoder(): JSObject","UpdateEncoderV2.rightClockEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.stringEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#StringEncoder"],"ts":"stringEncoder: StringEncoder","java":["UpdateEncoderV2.stringEncoder(): JSObject","UpdateEncoderV2.stringEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.typeRefEncoder","status":"simplified","reasons":["unresolved:lib0/encoding#UintOptRleEncoder"],"ts":"typeRefEncoder: UintOptRleEncoder","java":["UpdateEncoderV2.typeRefEncoder(): JSObject","UpdateEncoderV2.typeRefEncoder(JSObject): void"]}
+{"id":"UpdateEncoderV2.writeAny","status":"generated","ts":"writeAny(any: any) => void","java":["UpdateEncoderV2.writeAny(JSObject): void"]}
+{"id":"UpdateEncoderV2.writeBuf","status":"generated","ts":"writeBuf(buf: Uint8Array) => void","java":["UpdateEncoderV2.writeBuf(Uint8Array): void"]}
+{"id":"UpdateEncoderV2.writeClient","status":"generated","ts":"writeClient(client: number) => void","java":["UpdateEncoderV2.writeClient(double): void"]}
+{"id":"UpdateEncoderV2.writeInfo","status":"generated","ts":"writeInfo(info: number) => void","java":["UpdateEncoderV2.writeInfo(int): void"]}
+{"id":"UpdateEncoderV2.writeJSON","status":"generated","ts":"writeJSON(embed: any) => void","java":["UpdateEncoderV2.writeJSON(JSObject): void"]}
+{"id":"UpdateEncoderV2.writeKey","status":"generated","ts":"writeKey(key: string) => void","java":["UpdateEncoderV2.writeKey(String): void"]}
+{"id":"UpdateEncoderV2.writeLeftID","status":"generated","ts":"writeLeftID(id: ID) => void","java":["UpdateEncoderV2.writeLeftID(ID): void"]}
+{"id":"UpdateEncoderV2.writeLen","status":"generated","ts":"writeLen(len: number) => void","java":["UpdateEncoderV2.writeLen(int): void"]}
+{"id":"UpdateEncoderV2.writeParentInfo","status":"generated","ts":"writeParentInfo(isYKey: boolean) => void","java":["UpdateEncoderV2.writeParentInfo(boolean): void"]}
+{"id":"UpdateEncoderV2.writeRightID","status":"generated","ts":"writeRightID(id: ID) => void","java":["UpdateEncoderV2.writeRightID(ID): void"]}
+{"id":"UpdateEncoderV2.writeString","status":"generated","ts":"writeString(s: string) => void","java":["UpdateEncoderV2.writeString(String): void"]}
+{"id":"UpdateEncoderV2.writeTypeRef","status":"generated","ts":"writeTypeRef(info: number) => void","java":["UpdateEncoderV2.writeTypeRef(int): void"]}
+{"id":"ValueTypes","status":"generated","ts":"Object | number | null | Array<any> | string | Uint8Array | AbstractType<any>","line":101}
+{"id":"YArray","status":"generated","java":["teavmfans.ts.yjs.YArray"],"line":15}
+{"id":"YArray.[Symbol.iterator]","status":"generated","ts":"[Symbol.iterator](): IterableIterator<T>","java":["teavmfans.ts2jso.runtime.JSIterable"]}
+{"id":"YArray._copy","status":"generated","ts":"_copy() => YArray<T>","java":["YArray._copy(): YArray<T>"]}
+{"id":"YArray._integrate","status":"generated","ts":"_integrate(y: Doc, item: Item) => void","java":["AbstractType._integrate(Doc, Item): void"]}
+{"id":"YArray._prelimContent","status":"skipped","reasons":["private"],"ts":"private _prelimContent"}
+{"id":"YArray._searchMarker","status":"generated","ts":"_searchMarker: Array<ArraySearchMarker>","java":["AbstractType._searchMarker(): JSArray<ArraySearchMarker>","AbstractType._searchMarker(JSArray<ArraySearchMarker>): void"]}
+{"id":"YArray.clone","status":"generated","ts":"clone() => YArray<T>","java":["YArray.clone(): YArray<T>"]}
+{"id":"YArray.delete","status":"generated","ts":"delete(index: number, length?: number) => void","java":["YArray.delete(int): void","YArray.delete(int, int): void"]}
+{"id":"YArray.forEach","status":"generated","ts":"forEach(f: (arg0: T, arg1: number, arg2: YArray<T>) => void) => void","java":["YArray.forEach(YArrayForEachF<T>): void"]}
+{"id":"YArray.get","status":"generated","ts":"get(index: number) => T","java":["YArray.get(int): T"]}
+{"id":"YArray.insert","status":"generated","ts":"insert(index: number, content: Array<T>) => void","java":["YArray.insert(int, JSArray<T>): void"]}
+{"id":"YArray.length","status":"generated","ts":"get length(): number","java":["YArray.length(): int"]}
+{"id":"YArray.map","status":"generated","ts":"map<M>(f: (arg0: T, arg1: number, arg2: YArray<T>) => M) => M[]","java":["YArray.map(YArrayMapF<T, M>): JSArray<M>"]}
+{"id":"YArray.push","status":"generated","ts":"push(content: Array<T>) => void","java":["YArray.push(JSArray<T>): void"]}
+{"id":"YArray.slice","status":"generated","ts":"slice(start?: number | undefined, end?: number | undefined) => Array<T>","java":["YArray.slice(): JSArray<T>","YArray.slice(int): JSArray<T>","YArray.slice(int, int): JSArray<T>"]}
+{"id":"YArray.toArray","status":"generated","ts":"toArray() => Array<T>","java":["YArray.toArray(): JSArray<T>"]}
+{"id":"YArray.toJSON","status":"generated","ts":"toJSON() => Array<any>","java":["YArray.toJSON(): JSArray<JSObject>"]}
+{"id":"YArray.unshift","status":"generated","ts":"unshift(content: Array<T>) => void","java":["YArray.unshift(JSArray<T>): void"]}
+{"id":"YArray::from","status":"generated","ts":"from<T_1 extends string | number | any[] | Uint8Array | { [x: string]: any } | null>(items: T_1[]) => YArray<T_1>","java":["YArray.from(JSArray<TT1>): YArray<TT1> static"]}
+{"id":"YArrayEvent","status":"generated","java":["teavmfans.ts.yjs.YArrayEvent"],"line":6}
+{"id":"YArrayEvent.new","status":"generated","ts":"new (target: YArray<T>, transaction: Transaction) => any","java":["YArrayEvent(YArray<T>, Transaction)"]}
+{"id":"YArrayForEachF","status":"generated","ts":"(arg0: T, arg1: number, arg2: YArray<T>) => void","java":["teavmfans.ts.yjs.YArrayForEachF"]}
+{"id":"YArrayMapF","status":"generated","ts":"(arg0: T, arg1: number, arg2: YArray<T>) => M","java":["teavmfans.ts.yjs.YArrayMapF"]}
+{"id":"YEvent","status":"generated","java":["teavmfans.ts.yjs.YEvent"],"line":5}
+{"id":"YEvent._changes","status":"generated","ts":"_changes: Object | null","java":["YEvent._changes(): JSObject","YEvent._changes(JSObject): void"]}
+{"id":"YEvent._delta","status":"generated","ts":"_delta: { insert?: string | object | any[] | AbstractType<any> | undefined; retain?: number | undefined; delete?: number | undefined; attributes?: { [x: string]: any } | undefined }[] | null","java":["YEvent._delta(): JSArray<YEventDelta>","YEvent._delta(JSArray<YEventDelta>): void"]}
+{"id":"YEvent._keys","status":"generated","ts":"_keys: Map<string, { action: \"add\" | \"update\" | \"delete\"; oldValue: any }> | null","java":["YEvent._keys(): JSMap<JSString, YEventKeys>","YEvent._keys(JSMap<JSString, YEventKeys>): void"]}
+{"id":"YEvent._path","status":"simplified","reasons":["union-in-type-argument"],"ts":"_path: Array<string | number> | null","java":["YEvent._path(): JSArray<JSObject>","YEvent._path(JSArray<?>): void"]}
+{"id":"YEvent.adds","status":"generated","ts":"adds(struct: AbstractStruct) => boolean","java":["YEvent.adds(AbstractStruct): boolean"]}
+{"id":"YEvent.changes","status":"generated","ts":"get changes(): { added: Set<Item>; deleted: Set<Item>; keys: Map<string, { action: \"add\" | \"update\" | \"delete\"; oldValue: any }>; delta: Array<{ insert?: Array<any> | string; delete?: number; retain?: number }> }","java":["YEvent.changes(): YEventChanges"]}
+{"id":"YEvent.currentTarget","status":"generated","ts":"currentTarget: AbstractType<any>","java":["YEvent.currentTarget(): AbstractType<JSObject>","YEvent.currentTarget(AbstractType<?>): void"]}
+{"id":"YEvent.deletes","status":"generated","ts":"deletes(struct: AbstractStruct) => boolean","java":["YEvent.deletes(AbstractStruct): boolean"]}
+{"id":"YEvent.delta","status":"generated","ts":"get delta(): { insert?: string | object | any[] | AbstractType<any> | undefined; retain?: number | undefined; delete?: number | undefined; attributes?: { [x: string]: any } | undefined }[]","java":["YEvent.delta(): JSArray<YEventDelta>"]}
+{"id":"YEvent.keys","status":"generated","ts":"get keys(): Map<string, { action: \"add\" | \"update\" | \"delete\"; oldValue: any }>","java":["YEvent.keys(): JSMap<JSString, YEventKeys>"]}
+{"id":"YEvent.new","status":"generated","ts":"new (target: T, transaction: Transaction) => any","java":["YEvent(T, Transaction)"]}
+{"id":"YEvent.path","status":"simplified","reasons":["union-in-type-argument"],"ts":"get path(): (string | number)[]","java":["YEvent.path(): JSArray<JSObject>"]}
+{"id":"YEvent.target","status":"generated","ts":"target: T","java":["YEvent.target(): T","YEvent.target(T): void"]}
+{"id":"YEvent.transaction","status":"generated","ts":"transaction: Transaction","java":["YEvent.transaction(): Transaction","YEvent.transaction(Transaction): void"]}
+{"id":"YEventChanges","status":"generated","java":["teavmfans.ts.yjs.YEventChanges"]}
+{"id":"YEventChanges.added","status":"generated","ts":"added: Set<Item>","java":["YEventChanges.added(): JSSet<Item>","YEventChanges.added(JSSet<Item>): YEventChanges"]}
+{"id":"YEventChanges.deleted","status":"generated","ts":"deleted: Set<Item>","java":["YEventChanges.deleted(): JSSet<Item>","YEventChanges.deleted(JSSet<Item>): YEventChanges"]}
+{"id":"YEventChanges.delta","status":"generated","ts":"delta: Array<{ insert?: Array<any> | string; delete?: number; retain?: number }>","java":["YEventChanges.delta(): JSArray<YEventChangesDelta>","YEventChanges.delta(JSArray<YEventChangesDelta>): YEventChanges"]}
+{"id":"YEventChanges.keys","status":"generated","ts":"keys: Map<string, { action: \"add\" | \"update\" | \"delete\"; oldValue: any }>","java":["YEventChanges.keys(): JSMap<JSString, YEventChangesKeys>","YEventChanges.keys(JSMap<JSString, YEventChangesKeys>): YEventChanges"]}
+{"id":"YEventChangesDelta","status":"generated","java":["teavmfans.ts.yjs.YEventChangesDelta"]}
+{"id":"YEventChangesDelta.delete","status":"generated","ts":"delete?: number","java":["YEventChangesDelta.delete(): Integer","YEventChangesDelta.delete(int): YEventChangesDelta"]}
+{"id":"YEventChangesDelta.insert","status":"generated","ts":"insert?: Array<any> | string","java":["YEventChangesDelta.insert(): ArrayOrString","YEventChangesDelta.insert(JSArray<?>): YEventChangesDelta","YEventChangesDelta.insert(String): YEventChangesDelta"]}
+{"id":"YEventChangesDelta.retain","status":"generated","ts":"retain?: number","java":["YEventChangesDelta.retain(): Integer","YEventChangesDelta.retain(int): YEventChangesDelta"]}
+{"id":"YEventChangesKeys","status":"generated","java":["teavmfans.ts.yjs.YEventChangesKeys"]}
+{"id":"YEventChangesKeys.action","status":"generated","ts":"action: \"add\" | \"update\" | \"delete\"","java":["YEventChangesKeys.action(): String","YEventChangesKeys.action(String): YEventChangesKeys"]}
+{"id":"YEventChangesKeys.oldValue","status":"generated","ts":"oldValue: any","java":["YEventChangesKeys.oldValue(): JSObject","YEventChangesKeys.oldValue(JSObject): YEventChangesKeys"]}
+{"id":"YEventDelta","status":"generated","java":["teavmfans.ts.yjs.YEventDelta"]}
+{"id":"YEventDelta.attributes","status":"generated","ts":"attributes?: { [x: string]: any } | undefined","java":["YEventDelta.attributes(): JSRecord<JSObject>","YEventDelta.attributes(JSRecord<?>): YEventDelta"]}
+{"id":"YEventDelta.delete","status":"generated","ts":"delete?: number | undefined","java":["YEventDelta.delete(): Integer","YEventDelta.delete(int): YEventDelta"]}
+{"id":"YEventDelta.insert","status":"generated","ts":"insert?: string | object | any[] | AbstractType<any> | undefined","java":["YEventDelta.insert(): JSObject","YEventDelta.insert(JSObject): YEventDelta"]}
+{"id":"YEventDelta.retain","status":"generated","ts":"retain?: number | undefined","java":["YEventDelta.retain(): Integer","YEventDelta.retain(int): YEventDelta"]}
+{"id":"YEventKeys","status":"generated","java":["teavmfans.ts.yjs.YEventKeys"]}
+{"id":"YEventKeys.action","status":"generated","ts":"action: \"add\" | \"update\" | \"delete\"","java":["YEventKeys.action(): String","YEventKeys.action(String): YEventKeys"]}
+{"id":"YEventKeys.oldValue","status":"generated","ts":"oldValue: any","java":["YEventKeys.oldValue(): JSObject","YEventKeys.oldValue(JSObject): YEventKeys"]}
+{"id":"YMap","status":"simplified","reasons":["tuple"],"java":["teavmfans.ts.yjs.YMap"],"line":22}
+{"id":"YMap.[Symbol.iterator]","status":"simplified","reasons":["tuple"],"ts":"[Symbol.iterator](): IterableIterator<[string, MapType]>","java":["teavmfans.ts2jso.runtime.JSIterable"]}
+{"id":"YMap._copy","status":"generated","ts":"_copy() => YMap<MapType>","java":["YMap._copy(): YMap<TMapType>"]}
+{"id":"YMap._integrate","status":"generated","ts":"_integrate(y: Doc, item: Item) => void","java":["AbstractType._integrate(Doc, Item): void"]}
+{"id":"YMap._prelimContent","status":"skipped","reasons":["private"],"ts":"private _prelimContent"}
+{"id":"YMap.clear","status":"generated","ts":"clear() => void","java":["YMap.clear(): void"]}
+{"id":"YMap.clone","status":"generated","ts":"clone() => YMap<MapType>","java":["YMap.clone(): YMap<TMapType>"]}
+{"id":"YMap.delete","status":"generated","ts":"delete(key: string) => void","java":["YMap.delete(String): void"]}
+{"id":"YMap.entries","status":"simplified","reasons":["tuple"],"ts":"entries() => IterableIterator<[string, MapType]>","java":["YMap.entries(): JSIterator<JSArray<JSObject>>"]}
+{"id":"YMap.forEach","status":"generated","ts":"forEach(f: (arg0: MapType, arg1: string, arg2: YMap<MapType>) => void) => void","java":["YMap.forEach(YMapForEachF<TMapType>): void"]}
+{"id":"YMap.get","status":"generated","ts":"get(key: string) => MapType | undefined","java":["YMap.get(String): TMapType"]}
+{"id":"YMap.has","status":"generated","ts":"has(key: string) => boolean","java":["YMap.has(String): boolean"]}
+{"id":"YMap.keys","status":"generated","ts":"keys() => IterableIterator<string>","java":["YMap.keys(): JSIterator<JSString>"]}
+{"id":"YMap.new","status":"simplified","reasons":["tuple"],"ts":"new (entries?: Iterable<readonly [string, any]> | undefined) => any","java":["YMap()","YMap(JSIterable<? extends JSArray<?>>)"]}
+{"id":"YMap.set","status":"generated","ts":"set<VAL extends MapType>(key: string, value: VAL) => VAL","java":["YMap.set(String, TVAL): TVAL"]}
+{"id":"YMap.size","status":"generated","ts":"get size(): number","java":["YMap.size(): int"]}
+{"id":"YMap.toJSON","status":"generated","ts":"toJSON() => { [x: string]: any }","java":["YMap.toJSON(): JSRecord<JSObject>"]}
+{"id":"YMap.values","status":"generated","ts":"values() => IterableIterator<MapType>","java":["YMap.values(): JSIterator<TMapType>"]}
+{"id":"YMapEvent","status":"generated","java":["teavmfans.ts.yjs.YMapEvent"],"line":6}
+{"id":"YMapEvent.keysChanged","status":"generated","ts":"keysChanged: Set<any>","java":["YMapEvent.keysChanged(): JSSet<JSObject>","YMapEvent.keysChanged(JSSet<?>): void"]}
+{"id":"YMapEvent.new","status":"generated","ts":"new (ymap: YMap<T>, transaction: Transaction, subs: Set<any>) => any","java":["YMapEvent(YMap<T>, Transaction, JSSet<?>)"]}
+{"id":"YMapForEachF","status":"generated","ts":"(arg0: MapType, arg1: string, arg2: YMap<MapType>) => void","java":["teavmfans.ts.yjs.YMapForEachF"]}
+{"id":"YText","status":"generated","java":["teavmfans.ts.yjs.YText"],"line":93}
+{"id":"YText._copy","status":"generated","ts":"_copy() => YText","java":["YText._copy(): YText"]}
+{"id":"YText._hasFormatting","status":"generated","ts":"_hasFormatting: boolean","java":["YText._hasFormatting(): boolean","YText._hasFormatting(boolean): void"]}
+{"id":"YText._integrate","status":"generated","ts":"_integrate(y: Doc, item: Item) => void","java":["AbstractType._integrate(Doc, Item): void"]}
+{"id":"YText._pending","status":"simplified","reasons":["function-in-type-argument"],"ts":"_pending: (() => void)[] | null","java":["YText._pending(): JSArray<JSFunction>","YText._pending(JSArray<JSFunction>): void"]}
+{"id":"YText.applyDelta","status":"generated","ts":"applyDelta(delta: Array<any>, {sanitize}?: { sanitize?: boolean | undefined }) => void","java":["YText.applyDelta(JSArray<?>): void","YText.applyDelta(JSArray<?>, YTextApplyDeltaOptions2): void"]}
+{"id":"YText.clone","status":"generated","ts":"clone() => YText","java":["YText.clone(): YText"]}
+{"id":"YText.delete","status":"generated","ts":"delete(index: number, length: number) => void","java":["YText.delete(int, int): void"]}
+{"id":"YText.format","status":"generated","ts":"format(index: number, length: number, attributes: TextAttributes) => void","java":["YText.format(int, int, JSObject): void"]}
+{"id":"YText.getAttribute","status":"generated","ts":"getAttribute(attributeName: string) => any","java":["YText.getAttribute(String): JSObject"]}
+{"id":"YText.getAttributes","status":"generated","ts":"getAttributes() => { [x: string]: any }","java":["YText.getAttributes(): JSRecord<JSObject>"]}
+{"id":"YText.insert","status":"generated","ts":"insert(index: number, text: string, attributes?: Object | undefined) => void","java":["YText.insert(int, String): void","YText.insert(int, String, JSObject): void"]}
+{"id":"YText.insertEmbed","status":"generated","ts":"insertEmbed(index: number, embed: Object | AbstractType<any>, attributes?: Object | undefined) => void","java":["YText.insertEmbed(int, JSObject): void","YText.insertEmbed(int, JSObject, JSObject): void"]}
+{"id":"YText.length","status":"generated","ts":"get length(): number","java":["YText.length(): int"]}
+{"id":"YText.new","status":"generated","ts":"new (string?: string | undefined) => any","java":["YText()","YText(String)"]}
+{"id":"YText.removeAttribute","status":"generated","ts":"removeAttribute(attributeName: string) => void","java":["YText.removeAttribute(String): void"]}
+{"id":"YText.setAttribute","status":"generated","ts":"setAttribute(attributeName: string, attributeValue: any) => void","java":["YText.setAttribute(String, JSObject): void"]}
+{"id":"YText.toDelta","status":"generated","ts":"toDelta(snapshot?: Snapshot | undefined, prevSnapshot?: Snapshot | undefined, computeYChange?: ((arg0: \"removed\" | \"added\", arg1: ID) => any) | undefined) => any","java":["YText.toDelta(): JSObject","YText.toDelta(Snapshot): JSObject","YText.toDelta(Snapshot, Snapshot): JSObject","YText.toDelta(Snapshot, Snapshot, YTextToDeltaComputeYChange): JSObject"]}
+{"id":"YText.toJSON","status":"skipped","reasons":["the same text as toString()"],"accepted":"not missed","ts":"() => string"}
+{"id":"YTextApplyDeltaOptions2","status":"generated","java":["teavmfans.ts.yjs.YTextApplyDeltaOptions2"]}
+{"id":"YTextApplyDeltaOptions2.sanitize","status":"generated","ts":"sanitize?: boolean | undefined","java":["YTextApplyDeltaOptions2.sanitize(): Boolean","YTextApplyDeltaOptions2.sanitize(boolean): YTextApplyDeltaOptions2"]}
+{"id":"YTextEvent","status":"generated","java":["teavmfans.ts.yjs.YTextEvent"],"line":49}
+{"id":"YTextEvent.childListChanged","status":"skipped","reasons":["private"],"ts":"private childListChanged"}
+{"id":"YTextEvent.delta","status":"generated","ts":"public get delta(): { insert?: string | object | AbstractType<any> | undefined; delete?: number | undefined; retain?: number | undefined; attributes?: { [x: string]: any } | undefined }[]","java":["YEvent.delta(): JSArray<YTextEventDelta>"]}
+{"id":"YTextEvent.keysChanged","status":"generated","ts":"keysChanged: Set<string>","java":["YTextEvent.keysChanged(): JSSet<JSString>","YTextEvent.keysChanged(JSSet<JSString>): void"]}
+{"id":"YTextEvent.new","status":"generated","ts":"new (ytext: YText, transaction: Transaction, subs: Set<any>) => any","java":["YTextEvent(YText, Transaction, JSSet<?>)"]}
+{"id":"YTextEventDelta","status":"generated","java":["teavmfans.ts.yjs.YTextEventDelta"]}
+{"id":"YTextEventDelta.attributes","status":"generated","ts":"attributes?: { [x: string]: any } | undefined","java":["YTextEventDelta.attributes(): JSRecord<JSObject>","YTextEventDelta.attributes(JSRecord<?>): YTextEventDelta"]}
+{"id":"YTextEventDelta.delete","status":"generated","ts":"delete?: number | undefined","java":["YTextEventDelta.delete(): Integer","YTextEventDelta.delete(int): YTextEventDelta"]}
+{"id":"YTextEventDelta.insert","status":"generated","ts":"insert?: string | object | AbstractType<any> | undefined","java":["YTextEventDelta.insert(): JSObject","YTextEventDelta.insert(JSObject): YTextEventDelta"]}
+{"id":"YTextEventDelta.retain","status":"generated","ts":"retain?: number | undefined","java":["YTextEventDelta.retain(): Integer","YTextEventDelta.retain(int): YTextEventDelta"]}
+{"id":"YTextPending","status":"generated","ts":"() => void","java":["teavmfans.ts.yjs.YTextPending"]}
+{"id":"YTextToDeltaComputeYChange","status":"generated","ts":"(arg0: \"removed\" | \"added\", arg1: ID) => any","java":["teavmfans.ts.yjs.YTextToDeltaComputeYChange"]}
+{"id":"YXmlElement","status":"simplified","reasons":["indexed-access"],"accepted":"its type parameter is the list of its attributes, see getAttribute","java":["teavmfans.ts.yjs.YXmlElement"],"line":13}
+{"id":"YXmlElement._copy","status":"generated","ts":"_copy() => YXmlElement","java":["YXmlElement._copy(): YXmlElement"]}
+{"id":"YXmlElement._prelimAttrs","status":"generated","ts":"_prelimAttrs: Map<string, any> | null","java":["YXmlElement._prelimAttrs(): JSMap<JSString, JSObject>","YXmlElement._prelimAttrs(JSMap<JSString, ?>): void"]}
+{"id":"YXmlElement.clone","status":"generated","ts":"clone() => YXmlElement<{ [key: string]: string }>","java":["YXmlElement.clone(): YXmlElement"]}
+{"id":"YXmlElement.getAttribute","status":"generated","ts":"getAttribute<KEY_1 extends keyof { [key: string]: string } & string>(attributeName: KEY_1) => { [key: string]: string }[KEY_1] | undefined","java":["YXmlElement.getAttribute(String): String"]}
+{"id":"YXmlElement.getAttributes","status":"generated","ts":"getAttributes(snapshot?: Snapshot | undefined) => { [Key in Extract<keyof { [key: string]: string }, string>]?: { [key: string]: string }[Key] | undefined }","java":["YXmlElement.getAttributes(): JSRecord<JSString>","YXmlElement.getAttributes(Snapshot): JSRecord<JSString>"]}
+{"id":"YXmlElement.hasAttribute","status":"generated","ts":"hasAttribute(attributeName: string) => boolean","java":["YXmlElement.hasAttribute(String): boolean"]}
+{"id":"YXmlElement.new","status":"generated","ts":"new (nodeName?: string) => any","java":["YXmlElement()","YXmlElement(String)"]}
+{"id":"YXmlElement.nextSibling","status":"generated","ts":"get nextSibling(): YXmlElement<{ [key: string]: string }> | YXmlText | null","java":["YXmlElement.nextSibling(): YXmlElementOrYXmlText"]}
+{"id":"YXmlElement.nodeName","status":"generated","ts":"nodeName: string","java":["YXmlElement.nodeName(): String","YXmlElement.nodeName(String): void"]}
+{"id":"YXmlElement.prevSibling","status":"generated","ts":"get prevSibling(): YXmlElement<{ [key: string]: string }> | YXmlText | null","java":["YXmlElement.prevSibling(): YXmlElementOrYXmlText"]}
+{"id":"YXmlElement.removeAttribute","status":"generated","ts":"removeAttribute(attributeName: string) => void","java":["YXmlElement.removeAttribute(String): void"]}
+{"id":"YXmlElement.setAttribute","status":"generated","ts":"setAttribute<KEY extends keyof { [key: string]: string } & string>(attributeName: KEY, attributeValue: { [key: string]: string }[KEY]) => void","java":["YXmlElement.setAttribute(String, String): void"]}
+{"id":"YXmlEvent","status":"simplified","reasons":["union-in-type-argument"],"java":["teavmfans.ts.yjs.YXmlEvent"],"line":5}
+{"id":"YXmlEvent.attributesChanged","status":"generated","ts":"attributesChanged: Set<string>","java":["YXmlEvent.attributesChanged(): JSSet<JSString>","YXmlEvent.attributesChanged(JSSet<JSString>): void"]}
+{"id":"YXmlEvent.childListChanged","status":"skipped","reasons":["private"],"ts":"private childListChanged"}
+{"id":"YXmlEvent.new","status":"generated","ts":"new (target: YXmlElement | YXmlText | YXmlFragment, subs: Set<string | null>, transaction: Transaction) => any","java":["YXmlEvent(YXmlElement, JSSet<JSString>, Transaction)","YXmlEvent(YXmlText, JSSet<JSString>, Transaction)","YXmlEvent(YXmlFragment, JSSet<JSString>, Transaction)"]}
+{"id":"YXmlFragment","status":"generated","java":["teavmfans.ts.yjs.YXmlFragment"],"line":63}
+{"id":"YXmlFragment._copy","status":"generated","ts":"_copy() => YXmlFragment","java":["YXmlFragment._copy(): YXmlFragment"]}
+{"id":"YXmlFragment._integrate","status":"generated","ts":"_integrate(y: Doc, item: Item) => void","java":["AbstractType._integrate(Doc, Item): void"]}
+{"id":"YXmlFragment._prelimContent","status":"generated","ts":"_prelimContent: Array<any> | null","java":["YXmlFragment._prelimContent(): JSArray<JSObject>","YXmlFragment._prelimContent(JSArray<?>): void"]}
+{"id":"YXmlFragment.clone","status":"generated","ts":"clone() => YXmlFragment","java":["YXmlFragment.clone(): YXmlFragment"]}
+{"id":"YXmlFragment.createTreeWalker","status":"generated","ts":"createTreeWalker(filter: (arg0: AbstractType<any>) => boolean) => YXmlTreeWalker","java":["YXmlFragment.createTreeWalker(YXmlFragmentCreateTreeWalkerFilter): YXmlTreeWalker"]}
+{"id":"YXmlFragment.delete","status":"generated","ts":"delete(index: number, length?: number | undefined) => void","java":["YXmlFragment.delete(int): void","YXmlFragment.delete(int, int): void"]}
+{"id":"YXmlFragment.firstChild","status":"generated","ts":"get firstChild(): YXmlElement<{ [key: string]: string }> | YXmlText | null","java":["YXmlFragment.firstChild(): YXmlElementOrYXmlText"]}
+{"id":"YXmlFragment.forEach","status":"generated","ts":"forEach(f: (arg0: YXmlElement | YXmlText, arg1: number, arg2: typeof self) => void) => void","java":["YXmlFragment.forEach(YXmlFragmentForEachF): void"]}
+{"id":"YXmlFragment.get","status":"generated","ts":"get(index: number) => YXmlElement | YXmlText","java":["YXmlFragment.get(int): YXmlFragmentInsertContent"]}
+{"id":"YXmlFragment.insert","status":"simplified","reasons":["union-in-type-argument"],"ts":"insert(index: number, content: Array<YXmlElement | YXmlText>) => void","java":["YXmlFragment.insert(int, JSArray<?>): void"]}
+{"id":"YXmlFragment.insertAfter","status":"simplified","reasons":["union-in-type-argument"],"ts":"insertAfter(ref: null | Item | YXmlElement | YXmlText, content: Array<YXmlElement | YXmlText>) => void","java":["YXmlFragment.insertAfter(Item, JSArray<?>): void","YXmlFragment.insertAfter(YXmlElement, JSArray<?>): void","YXmlFragment.insertAfter(YXmlText, JSArray<?>): void"]}
+{"id":"YXmlFragment.length","status":"generated","ts":"get length(): number","java":["YXmlFragment.length(): int"]}
+{"id":"YXmlFragment.new","status":"generated","ts":"new () => any","java":["YXmlFragment()"]}
+{"id":"YXmlFragment.push","status":"simplified","reasons":["union-in-type-argument"],"ts":"push(content: Array<YXmlElement | YXmlText>) => void","java":["YXmlFragment.push(JSArray<?>): void"]}
+{"id":"YXmlFragment.querySelector","status":"generated","ts":"querySelector(query: CSS_Selector) => YXmlElement | YXmlText | YXmlHook | null","java":["YXmlFragment.querySelector(String): YXmlElementOrYXmlHookOrYXmlText"]}
+{"id":"YXmlFragment.querySelectorAll","status":"simplified","reasons":["union-in-type-argument"],"ts":"querySelectorAll(query: CSS_Selector) => Array<YXmlElement | YXmlText | YXmlHook | null>","java":["YXmlFragment.querySelectorAll(String): JSArray<JSObject>"]}
+{"id":"YXmlFragment.slice","status":"simplified","reasons":["union-in-type-argument"],"ts":"slice(start?: number | undefined, end?: number | undefined) => Array<YXmlElement | YXmlText>","java":["YXmlFragment.slice(): JSArray<JSObject>","YXmlFragment.slice(int): JSArray<JSObject>","YXmlFragment.slice(int, int): JSArray<JSObject>"]}
+{"id":"YXmlFragment.toArray","status":"simplified","reasons":["union-in-type-argument"],"ts":"toArray() => Array<YXmlElement | YXmlText | YXmlHook>","java":["YXmlFragment.toArray(): JSArray<JSObject>"]}
+{"id":"YXmlFragment.toDOM","status":"generated","ts":"toDOM(_document?: Document | undefined, hooks?: { [x: string]: any } | undefined, binding?: any) => Node","java":["YXmlFragment.toDOM(): Node","YXmlFragment.toDOM(Document): Node","YXmlFragment.toDOM(Document, JSRecord<?>): Node","YXmlFragment.toDOM(Document, JSRecord<?>, JSObject): Node"]}
+{"id":"YXmlFragment.toJSON","status":"skipped","reasons":["the same text as toString()"],"accepted":"not missed","ts":"() => string"}
+{"id":"YXmlFragment.unshift","status":"simplified","reasons":["union-in-type-argument"],"ts":"unshift(content: Array<YXmlElement | YXmlText>) => void","java":["YXmlFragment.unshift(JSArray<?>): void"]}
+{"id":"YXmlFragmentCreateTreeWalkerFilter","status":"generated","ts":"(arg0: AbstractType<any>) => boolean","java":["teavmfans.ts.yjs.YXmlFragmentCreateTreeWalkerFilter"]}
+{"id":"YXmlFragmentForEachF","status":"simplified","reasons":["class-value","union-in-callback"],"ts":"(arg0: YXmlElement | YXmlText, arg1: number, arg2: typeof self) => void","java":["teavmfans.ts.yjs.YXmlFragmentForEachF"]}
+{"id":"YXmlHook","status":"generated","java":["teavmfans.ts.yjs.YXmlHook"],"line":6}
+{"id":"YXmlHook._copy","status":"generated","ts":"_copy() => YXmlHook","java":["YXmlHook._copy(): YXmlHook"]}
+{"id":"YXmlHook.clone","status":"generated","ts":"clone() => YXmlHook","java":["YXmlHook.clone(): YXmlHook"]}
+{"id":"YXmlHook.hookName","status":"generated","ts":"hookName: string","java":["YXmlHook.hookName(): String","YXmlHook.hookName(String): void"]}
+{"id":"YXmlHook.new","status":"generated","ts":"new (hookName: string) => any","java":["YXmlHook(String)"]}
+{"id":"YXmlHook.toDOM","status":"generated","ts":"toDOM(_document?: Document | undefined, hooks?: { [x: string]: any } | undefined, binding?: any) => Element","java":["YXmlHook.toDOM(): Element","YXmlHook.toDOM(Document): Element","YXmlHook.toDOM(Document, JSRecord<?>): Element","YXmlHook.toDOM(Document, JSRecord<?>, JSObject): Element"]}
+{"id":"YXmlText","status":"generated","java":["teavmfans.ts.yjs.YXmlText"],"line":5}
+{"id":"YXmlText._copy","status":"generated","ts":"_copy() => YXmlText","java":["YXmlText._copy(): YXmlText"]}
+{"id":"YXmlText.clone","status":"generated","ts":"clone() => YXmlText","java":["YXmlText.clone(): YXmlText"]}
+{"id":"YXmlText.nextSibling","status":"generated","ts":"get nextSibling(): YXmlElement<{ [key: string]: string }> | YXmlText | null","java":["YXmlText.nextSibling(): YXmlElementOrYXmlText"]}
+{"id":"YXmlText.prevSibling","status":"generated","ts":"get prevSibling(): YXmlElement<{ [key: string]: string }> | YXmlText | null","java":["YXmlText.prevSibling(): YXmlElementOrYXmlText"]}
+{"id":"YXmlText.toDOM","status":"generated","ts":"toDOM(_document?: Document | undefined, hooks?: { [x: string]: any } | undefined, binding?: any) => Text","java":["YXmlText.toDOM(): Text","YXmlText.toDOM(Document): Text","YXmlText.toDOM(Document, JSRecord<?>): Text","YXmlText.toDOM(Document, JSRecord<?>, JSObject): Text"]}
+{"id":"YXmlText.toString","status":"generated","ts":"toString() => any","java":["YXmlText.toString(): String"]}
+{"id":"YXmlTreeWalker","status":"simplified","reasons":["not-exported","union-in-type-argument"],"java":["teavmfans.ts.yjs.YXmlTreeWalker"],"line":29}
+{"id":"YXmlTreeWalker.[Symbol.iterator]","status":"generated","ts":"[Symbol.iterator](): YXmlTreeWalker","java":["teavmfans.ts2jso.runtime.JSIterable"]}
+{"id":"YXmlTreeWalker._currentNode","status":"generated","ts":"_currentNode: Item","java":["YXmlTreeWalker._currentNode(): Item","YXmlTreeWalker._currentNode(Item): void"]}
+{"id":"YXmlTreeWalker._filter","status":"generated","ts":"_filter: (arg0: AbstractType<any>) => boolean","java":["YXmlTreeWalker._filter(AbstractType<?>): boolean"]}
+{"id":"YXmlTreeWalker._firstCall","status":"generated","ts":"_firstCall: boolean","java":["YXmlTreeWalker._firstCall(): boolean","YXmlTreeWalker._firstCall(boolean): void"]}
+{"id":"YXmlTreeWalker._root","status":"generated","ts":"_root: YXmlElement<{ [key: string]: string }> | YXmlFragment","java":["YXmlTreeWalker._root(): YXmlElementOrYXmlFragment","YXmlTreeWalker._root(YXmlElement): void","YXmlTreeWalker._root(YXmlFragment): void"]}
+{"id":"YXmlTreeWalker.next","status":"simplified","reasons":["union-in-type-argument"],"ts":"next() => IteratorResult<YXmlElement | YXmlText | YXmlHook>","java":["YXmlTreeWalker.next(): JSIteratorResult<JSObject>"]}
+{"id":"YjsDecodeUpdate","status":"generated","java":["teavmfans.ts.yjs.YjsDecodeUpdate"]}
+{"id":"YjsDecodeUpdate.ds","status":"generated","ts":"ds: DeleteSet","java":["YjsDecodeUpdate.ds(): DeleteSet","YjsDecodeUpdate.ds(DeleteSet): YjsDecodeUpdate"]}
+{"id":"YjsDecodeUpdate.structs","status":"simplified","reasons":["union-in-type-argument"],"ts":"structs: (GC | Item | Skip)[]","java":["YjsDecodeUpdate.structs(): JSArray<JSObject>","YjsDecodeUpdate.structs(JSArray<?>): YjsDecodeUpdate"]}
+{"id":"YjsDecodeUpdateV2","status":"generated","java":["teavmfans.ts.yjs.YjsDecodeUpdateV2"]}
+{"id":"YjsDecodeUpdateV2.ds","status":"generated","ts":"ds: DeleteSet","java":["YjsDecodeUpdateV2.ds(): DeleteSet","YjsDecodeUpdateV2.ds(DeleteSet): YjsDecodeUpdateV2"]}
+{"id":"YjsDecodeUpdateV2.structs","status":"simplified","reasons":["union-in-type-argument"],"ts":"structs: (GC | Item | Skip)[]","java":["YjsDecodeUpdateV2.structs(): JSArray<JSObject>","YjsDecodeUpdateV2.structs(JSArray<?>): YjsDecodeUpdateV2"]}
+{"id":"YjsIterateDeletedStructsF","status":"simplified","reasons":["union-in-callback"],"ts":"(arg0: GC | Item) => void","java":["teavmfans.ts.yjs.YjsIterateDeletedStructsF"]}
+{"id":"YjsParseUpdateMeta","status":"generated","java":["teavmfans.ts.yjs.YjsParseUpdateMeta"]}
+{"id":"YjsParseUpdateMeta.from","status":"generated","ts":"from: Map<number, number>","java":["YjsParseUpdateMeta.from(): JSMap<JSNumber, JSNumber>","YjsParseUpdateMeta.from(JSMap<JSNumber, JSNumber>): YjsParseUpdateMeta"]}
+{"id":"YjsParseUpdateMeta.to","status":"generated","ts":"to: Map<number, number>","java":["YjsParseUpdateMeta.to(): JSMap<JSNumber, JSNumber>","YjsParseUpdateMeta.to(JSMap<JSNumber, JSNumber>): YjsParseUpdateMeta"]}
+{"id":"YjsParseUpdateMetaV2","status":"generated","java":["teavmfans.ts.yjs.YjsParseUpdateMetaV2"]}
+{"id":"YjsParseUpdateMetaV2.from","status":"generated","ts":"from: Map<number, number>","java":["YjsParseUpdateMetaV2.from(): JSMap<JSNumber, JSNumber>","YjsParseUpdateMetaV2.from(JSMap<JSNumber, JSNumber>): YjsParseUpdateMetaV2"]}
+{"id":"YjsParseUpdateMetaV2.to","status":"generated","ts":"to: Map<number, number>","java":["YjsParseUpdateMetaV2.to(): JSMap<JSNumber, JSNumber>","YjsParseUpdateMetaV2.to(JSMap<JSNumber, JSNumber>): YjsParseUpdateMetaV2"]}
+{"id":"YjsTransactF","status":"generated","ts":"(arg0: Transaction) => T","java":["teavmfans.ts.yjs.YjsTransactF"]}
+{"id":"YjsTryGcGcFilter","status":"generated","ts":"(arg0: Item) => boolean","java":["teavmfans.ts.yjs.YjsTryGcGcFilter"]}

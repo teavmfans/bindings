@@ -1,0 +1,21 @@
+{
+  "npm" : "yjs",
+  "version" : "13.6.33",
+  "integrity" : "sha512-q/UYvr1gOk4XII+Cu1CW2dINjYqJJFifTzogEaIARznrvX7uOlHsdTEXcnOBMuIsrCGEEKdNxi74kyMLZlKVfw==",
+  "together" : {
+    "lib0 0.2.121" : "sha512-w86wgI9XTeaTaqkl7SRAKE18in8zsPsYXmAEZZddCNj2LiqPk8x76w8ukr6Y4SroVdPJ35Bq2JqG+rJW3GR+tQ=="
+  },
+  "generator" : "0.1",
+  "patch" : "e4f4a85044bf62d9d27de4d355175abd324a8a07ad8c509ba3d8a16eeff8b79c",
+  "output" : "f79ca5f3ab565304134dfedd4bb841cc8e90c0b38db74c46d70e4ce877e27ff7",
+  "checked" : "f79ca5f3ab565304134dfedd4bb841cc8e90c0b38db74c46d70e4ce877e27ff7",
+  "files" : 121,
+  "score" : {
+    "generated" : 744,
+    "simplified" : 78,
+    "skipped" : 7,
+    "absent" : 0,
+    "conformance" : 368,
+    "tests" : 17
+  }
+}
