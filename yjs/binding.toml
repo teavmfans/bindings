@@ -15,6 +15,9 @@ allowed = ["unresolved:lib0/decoding#Decoder", "unresolved:lib0/decoding#IntDiff
 runtime = "bun"
 runtimeVersion = "1.5.0"
 
+# The same tests once more with TeaVM's WebAssembly backend.
+webassembly = true
+
 # What the library needs when it runs and has no binding.
 npmDependencies = { "isomorphic.js" = "0.2.5", "lib0" = "0.2.121" }
 

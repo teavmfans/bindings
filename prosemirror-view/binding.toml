@@ -13,6 +13,9 @@ allowed = []
 runtime = "bun"
 runtimeVersion = "1.5.0"
 
+# The same tests once more with TeaVM's WebAssembly backend.
+webassembly = true
+
 # The page the editor works on.
 happyDomVersion = "21.0.4"
 

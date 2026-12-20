@@ -12,5 +12,8 @@ allowed = []
 # Where the checks run: bun, by exact version, with the real library.
 runtime = "bun"
 runtimeVersion = "1.5.0"
+
+# The same tests once more with TeaVM's WebAssembly backend.
+webassembly = true
 # What the library needs when it runs and has no binding.
 npmDependencies = { "rope-sequence" = "1.3.4" }

@@ -12,3 +12,7 @@ allowed = []
 # Where the checks run: bun, by exact version, with the real library.
 runtime = "bun"
 runtimeVersion = "1.5.0"
+
+# The WebAssembly run is off: TeaVM's loader fails when a function that came from JavaScript is
+# given back to it, as in chainCommands(deleteSelection(), ...). Seen in TeaVM 0.17.0 and 0.18.0-dev-3.
+webassembly = false
